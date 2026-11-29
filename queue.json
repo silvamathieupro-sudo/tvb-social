@@ -1699,10 +1699,18 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
   "caption": "Applying for Fulbright? There is no single global deadline. Your country's Fulbright Commission or the U.S. Embassy runs the application and sets the dates, so check yours now.\n\nSend this to a friend planning a U.S. master's.\n\nLink in bio\n\n#fulbright #fulbrightscholarship #studyinusa #fullyfundedscholarship",
-  "fb_caption": "Applying for Fulbright? There is no single global deadline. Your country's Fulbright Commission or the U.S. Embassy runs the application and sets the dates, so check yours now.\n\nSend this to a friend planning a U.S. master's.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#fulbright #fulbrightscholarship #studyinusa #fullyfundedscholarship"
+  "fb_caption": "Applying for Fulbright? There is no single global deadline. Your country's Fulbright Commission or the U.S. Embassy runs the application and sets the dates, so check yours now.\n\nSend this to a friend planning a U.S. master's.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#fulbright #fulbrightscholarship #studyinusa #fullyfundedscholarship",
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18102755390452623",
+  "permalink": "https://www.instagram.com/reel/DgVGne7TZEk/",
+  "fb_id": "1673550514505777",
+  "published_at": "2026-11-29T15:01:07.340629+00:00"
  },
  {
   "id": "2026-11-29-paws-reel",
