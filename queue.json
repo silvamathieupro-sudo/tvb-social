@@ -576,11 +576,13 @@
    "What it lets you do: up to 12 months to job hunt, part-time work up to 20 hours a week, trial work up to 2 weeks per employer.",
    "Opportunity Card Kit (Chancenkarte). Link in bio."
   ],
-  "publish_at": "2026-11-21T17:00:00Z",
+  "publish_at": "2026-11-29T11:00:00Z",
   "story": false,
   "facebook": true,
-  "status": "hold",
-  "note": "En attente : « API access blocked » toujours renvoyé le 21/11 à 03:32 UTC malgré la vérification du compte développeur faite par Mathieu le 20/11. Ne repasser en pending qu'après un appel test réussi (reprise : 2 jours Facebook seulement)."
+  "status": "pending",
+  "note": "Rattrapage Facebook seulement (reprise après blocage), 29/11.",
+  "instagram": false,
+  "attempts": 0
  },
  {
   "id": "2026-11-21-reel-B",
@@ -1611,5 +1613,97 @@
   ],
   "fb_id": "1688529656111023",
   "published_at": "2026-11-28T21:01:11.636710+00:00"
+ },
+ {
+  "id": "2026-11-29-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-29/visa-A.mp4"
+  ],
+  "publish_at": "2026-11-29T13:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Moving to the Netherlands on DAFT? It asks for 3 things: US citizenship, registration with the Chamber of Commerce (KVK) and at least €4,500 invested in your business. First-time applicants register within 6 months of the permit.\n\nSave this before you apply.\n\nLink in bio\n\n#daft #dutchamericanfriendshiptreaty #movetothenetherlands #netherlandsvisa",
+  "fb_caption": "Moving to the Netherlands on DAFT? It asks for 3 things: US citizenship, registration with the Chamber of Commerce (KVK) and at least €4,500 invested in your business. First-time applicants register within 6 months of the permit.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#daft #dutchamericanfriendshiptreaty #movetothenetherlands #netherlandsvisa"
+ },
+ {
+  "id": "2026-11-29-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-11-29/car-visa-01.jpg",
+   "queue/2026-11-29/car-visa-02.jpg",
+   "queue/2026-11-29/car-visa-03.jpg",
+   "queue/2026-11-29/car-visa-04.jpg",
+   "queue/2026-11-29/car-visa-05.jpg",
+   "queue/2026-11-29/car-visa-06.jpg"
+  ],
+  "publish_at": "2026-11-29T17:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "UK fiancé(e) visa checklist: you must marry within 6 months, any previous marriage must have ended, and you need £29,000 a year in income (savings above £16,000 can cover a shortfall). No work or study while you wait.\n\nSave this before you apply.\n\nLink in bio\n\n#ukfianceevisa #fiancevisa #ukvisa #movingtotheuk",
+  "fb_caption": "UK fiancé(e) visa checklist: you must marry within 6 months, any previous marriage must have ended, and you need £29,000 a year in income (savings above £16,000 can cover a shortfall). No work or study while you wait.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#ukfianceevisa #fiancevisa #ukvisa #movingtotheuk",
+  "alt_text": [
+   "Cover: UK fiancé(e) visa, what you must prove.",
+   "The relationship: you will marry within 6 months of arrival, any previous marriages have ended, you intend to live together in the UK.",
+   "The money: £29,000 a year minimum gross income in most cases; savings above £16,000 can make up a shortfall.",
+   "Evidence people send: 6 months of payslips and bank statements, photos, messages and travel records, divorce or death certificates if needed.",
+   "While you wait: no work and no study during the engagement; after the wedding, apply to extend your stay.",
+   "UK Fiancé(e) Visa Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-11-29-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-29/visa-B.mp4"
+  ],
+  "publish_at": "2026-11-29T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Visa of the Day #12: Spain's residence for family members of Spanish citizens, a route in force since 20 May 2025. Expect to bring criminal record certificates from every country you lived in over the last 5 years.\n\nSend this to someone married to a Spaniard.\n\nLink in bio\n\n#spainvisa #movetospain #spainresidency #familyreunification",
+  "fb_caption": "Visa of the Day #12: Spain's residence for family members of Spanish citizens, a route in force since 20 May 2025. Expect to bring criminal record certificates from every country you lived in over the last 5 years.\n\nSend this to someone married to a Spaniard.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#spainvisa #movetospain #spainresidency #familyreunification"
+ },
+ {
+  "id": "2026-11-29-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-29/scholar.mp4"
+  ],
+  "publish_at": "2026-11-29T15:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Applying for Fulbright? There is no single global deadline. Your country's Fulbright Commission or the U.S. Embassy runs the application and sets the dates, so check yours now.\n\nSend this to a friend planning a U.S. master's.\n\nLink in bio\n\n#fulbright #fulbrightscholarship #studyinusa #fullyfundedscholarship",
+  "fb_caption": "Applying for Fulbright? There is no single global deadline. Your country's Fulbright Commission or the U.S. Embassy runs the application and sets the dates, so check yours now.\n\nSend this to a friend planning a U.S. master's.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#fulbright #fulbrightscholarship #studyinusa #fullyfundedscholarship"
+ },
+ {
+  "id": "2026-11-29-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-29/paws.mp4"
+  ],
+  "publish_at": "2026-11-29T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "fb_caption": "Moving your pet from Canada to Australia? Rabies vaccine and blood test first, then a 180-day wait from when the lab receives the sample, an import permit, and at least 10 days of quarantine in Mickleham.\n\nStart here: https://clearedpaws.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtoaustralia #pettravel"
  }
 ]
