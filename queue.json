@@ -1728,8 +1728,13 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
-  "fb_caption": "Moving your pet from Canada to Australia? Rabies vaccine and blood test first, then a 180-day wait from when the lab receives the sample, an import permit, and at least 10 days of quarantine in Mickleham.\n\nStart here: https://clearedpaws.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtoaustralia #pettravel"
+  "fb_caption": "Moving your pet from Canada to Australia? Rabies vaccine and blood test first, then a 180-day wait from when the lab receives the sample, an import permit, and at least 10 days of quarantine in Mickleham.\n\nStart here: https://clearedpaws.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtoaustralia #pettravel",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1758573335243648",
+  "published_at": "2026-11-29T21:01:09.316668+00:00"
  }
 ]
