@@ -546,11 +546,13 @@
   ],
   "caption": "K-1 fiancé(e) visa: the 90-day clock starts the day you are admitted to the US. You must marry the same citizen who filed Form I-129F within those 90 days, then file Form I-485.\n\nEngaged to a US citizen? Save this before you file.\n\nLink in bio\n\n#k1visa #fiancevisa #k1fiancevisa #usimmigration",
   "fb_caption": "K-1 fiancé(e) visa: the 90-day clock starts the day you are admitted to the US. You must marry the same citizen who filed Form I-129F within those 90 days, then file Form I-485.\n\nEngaged to a US citizen? Save this before you file.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#k1visa #fiancevisa #k1fiancevisa #usimmigration",
-  "publish_at": "2026-11-21T13:00:00Z",
-  "story": true,
+  "publish_at": "2026-11-30T11:00:00Z",
+  "story": false,
   "facebook": true,
-  "status": "hold",
-  "note": "En attente : « API access blocked » toujours renvoyé le 21/11 à 03:32 UTC malgré la vérification du compte développeur faite par Mathieu le 20/11. Ne repasser en pending qu'après un appel test réussi (reprise : 2 jours Facebook seulement)."
+  "status": "pending",
+  "note": "Rattrapage Facebook seulement (reprise après blocage), 30/11.",
+  "instagram": false,
+  "attempts": 0
  },
  {
   "id": "2026-11-21-carousel",
@@ -1741,5 +1743,124 @@
   ],
   "fb_id": "1758573335243648",
   "published_at": "2026-11-29T21:01:09.316668+00:00"
+ },
+ {
+  "id": "2026-11-30-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-30/visa-A.mp4"
+  ],
+  "publish_at": "2026-11-30T13:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Applying for an Australian partner visa with only photos of you together? The assessment covers 4 aspects: your finances, your household, your social life and your commitment. Show evidence for each.\n\nSend this to your partner.\n\nLink in bio\n\n#australianpartnervisa #partnervisa #820visa #movetoaustralia",
+  "fb_caption": "Applying for an Australian partner visa with only photos of you together? The assessment covers 4 aspects: your finances, your household, your social life and your commitment. Show evidence for each.\n\nSend this to your partner.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#australianpartnervisa #partnervisa #820visa #movetoaustralia"
+ },
+ {
+  "id": "2026-11-30-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-11-30/car-visa-01.jpg",
+   "queue/2026-11-30/car-visa-02.jpg",
+   "queue/2026-11-30/car-visa-03.jpg",
+   "queue/2026-11-30/car-visa-04.jpg",
+   "queue/2026-11-30/car-visa-05.jpg",
+   "queue/2026-11-30/car-visa-06.jpg"
+  ],
+  "publish_at": "2026-11-30T17:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Australia partner visa checklist: evidence for all 4 aspects of your relationship (finances, household, social life, commitment), Form 888 statements from people aged 18+, and the permanent stage 2 years after you apply.\n\nSave this before you lodge.\n\nLink in bio\n\n#australianpartnervisa #partnervisa #form888 #movetoaustralia",
+  "fb_caption": "Australia partner visa checklist: evidence for all 4 aspects of your relationship (finances, household, social life, commitment), Form 888 statements from people aged 18+, and the permanent stage 2 years after you apply.\n\nSave this before you lodge.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#australianpartnervisa #partnervisa #form888 #movetoaustralia",
+  "alt_text": [
+   "Cover: Australia partner visa, prove all 4 aspects of your relationship.",
+   "Finances and household: joint accounts, bills, loans or leases; wills or super naming each other; how you live and share the housework.",
+   "Social life and commitment: invitations and photos as a couple; a signed statement of your history; records of contact when apart.",
+   "Form 888: statements from witnesses aged 18 or over who know you both and your relationship history; you may be asked for up to 3.",
+   "Then the permanent stage: temporary partner visa holders can be assessed for the permanent visa 2 years after they applied.",
+   "Australia Partner Visa Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-11-30-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-30/visa-B.mp4"
+  ],
+  "publish_at": "2026-11-30T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "Visa of the Day #13: the UK partner extension (FLR(M)). Partners already in the UK on a family visa can extend for a further 30 months, and you apply before your current permission expires.\n\nSave this for your renewal date.\n\nLink in bio\n\n#flrm #ukspousevisa #spousevisaextension #ukpartnervisa",
+  "fb_caption": "Visa of the Day #13: the UK partner extension (FLR(M)). Partners already in the UK on a family visa can extend for a further 30 months, and you apply before your current permission expires.\n\nSave this for your renewal date.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#flrm #ukspousevisa #spousevisaextension #ukpartnervisa"
+ },
+ {
+  "id": "2026-11-30-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-30/scholar.mp4"
+  ],
+  "publish_at": "2026-11-30T15:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "What does an Australia Awards Scholarship actually pay for? Full tuition fees, a return economy flight, health cover, a one-off establishment allowance and a fortnightly contribution to living expenses.\n\nSave this for your application.\n\nLink in bio\n\n#australiaawards #studyinaustralia #fullyfundedscholarship #scholarships",
+  "fb_caption": "What does an Australia Awards Scholarship actually pay for? Full tuition fees, a return economy flight, health cover, a one-off establishment allowance and a fortnightly contribution to living expenses.\n\nSave this for your application.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#australiaawards #studyinaustralia #fullyfundedscholarship #scholarships"
+ },
+ {
+  "id": "2026-11-30-scholar-carousel",
+  "account": "scholar",
+  "type": "carousel",
+  "media": [
+   "queue/2026-11-30/car-scholar-01.jpg",
+   "queue/2026-11-30/car-scholar-02.jpg",
+   "queue/2026-11-30/car-scholar-03.jpg",
+   "queue/2026-11-30/car-scholar-04.jpg",
+   "queue/2026-11-30/car-scholar-05.jpg"
+  ],
+  "publish_at": "2026-11-30T19:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "caption": "3 fully funded scholarship deadlines to set now: Commonwealth Shared closes 8 December 2026, Gates Cambridge on 8 December or 6 January depending on your course, and Clarendon follows your Oxford course deadline.\n\nSend this to a friend applying to the UK.\n\nLink in bio\n\n#gatescambridge #commonwealthscholarship #clarendonscholarship #studyinuk",
+  "fb_caption": "3 fully funded scholarship deadlines to set now: Commonwealth Shared closes 8 December 2026, Gates Cambridge on 8 December or 6 January depending on your course, and Clarendon follows your Oxford course deadline.\n\nSend this to a friend applying to the UK.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#gatescambridge #commonwealthscholarship #clarendonscholarship #studyinuk",
+  "alt_text": [
+   "Cover: fully funded scholarships closing in December, some as early as 8 December.",
+   "Commonwealth Shared Scholarships: deadline 8 December 2026 at 16:00 GMT, one-year Master's in the UK.",
+   "Gates Cambridge: 8 December 2026 or 6 January 2027 depending on the course.",
+   "Clarendon at Oxford: apply to your course by its December or January deadline, no separate form.",
+   "Gates Cambridge Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-11-30-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-11-30/paws.mp4"
+  ],
+  "publish_at": "2026-11-30T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story.",
+  "fb_caption": "Moving your pet from the UK to Singapore? Your dog or cat must be at least 12 weeks old at export, and you need the dog or cat licence before the import licence.\n\nStart here: https://clearedpaws.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtosingapore #pettravel"
  }
 ]
