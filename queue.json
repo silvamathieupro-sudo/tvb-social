@@ -2019,8 +2019,13 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
-  "fb_caption": "Flying with your pet over the holidays? Sedatives are not recommended for air travel: they can lower blood pressure and affect temperature control. Talk to your vet before you fly.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #flyingwithpets #petrelocation"
+  "fb_caption": "Flying with your pet over the holidays? Sedatives are not recommended for air travel: they can lower blood pressure and affect temperature control. Talk to your vet before you fly.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #flyingwithpets #petrelocation",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "3101872350229717",
+  "published_at": "2026-12-01T21:01:11.752632+00:00"
  }
 ]
