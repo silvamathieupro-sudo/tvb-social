@@ -1921,10 +1921,18 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
   "caption": "Retiring to Ireland on Stamp 0? You need €50,000 a year in income per person, plus access to a lump sum for sudden major expenses, verified by an Irish accountant.\n\nSave this before you apply.\n\nLink in bio\n\n#stamp0 #retireinireland #movetoireland #irelandvisa",
-  "fb_caption": "Retiring to Ireland on Stamp 0? You need €50,000 a year in income per person, plus access to a lump sum for sudden major expenses, verified by an Irish accountant.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#stamp0 #retireinireland #movetoireland #irelandvisa"
+  "fb_caption": "Retiring to Ireland on Stamp 0? You need €50,000 a year in income per person, plus access to a lump sum for sudden major expenses, verified by an Irish accountant.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#stamp0 #retireinireland #movetoireland #irelandvisa",
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18019064570986332",
+  "permalink": "https://www.instagram.com/reel/DgaCkZNiapb/",
+  "fb_id": "2471001770307902",
+  "published_at": "2026-12-01T13:01:13.596102+00:00"
  },
  {
   "id": "2026-12-01-carousel",
