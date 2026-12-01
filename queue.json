@@ -426,12 +426,13 @@
   ],
   "caption": "Visa of the Day #3: Ireland's short stay C visa covers visits of up to 90 days, and you can apply up to 3 months before you travel.\n\nThe officer also wants to see strong ties to home. Save this before you book.\n\nLink in bio\n\n#irelandvisa #visitireland #shortstayvisa #irishvisa",
   "fb_caption": "Visa of the Day #3: Ireland's short stay C visa covers visits of up to 90 days, and you can apply up to 3 months before you travel.\n\nThe officer also wants to see strong ties to home. Save this before you book.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#irelandvisa #visitireland #shortstayvisa #irishvisa",
-  "publish_at": "2026-11-20T23:00:00Z",
+  "publish_at": "2026-12-01T11:00:00Z",
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "hold",
-  "note": "En attente : compte développeur Meta de Mathieu à vérifier (activité inhabituelle, constaté le 20/11). Ne repasser en pending qu'après la vérification et un appel test réussi."
+  "status": "pending",
+  "note": "Rattrapage Facebook seulement (reprise après blocage), 01/12.",
+  "attempts": 0
  },
  {
   "id": "2026-11-20-scholar-reel",
@@ -1903,5 +1904,97 @@
   ],
   "fb_id": "29857384517232251",
   "published_at": "2026-11-30T21:01:08.498069+00:00"
+ },
+ {
+  "id": "2026-12-01-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-01/visa-A.mp4"
+  ],
+  "publish_at": "2026-12-01T13:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
+  "caption": "Retiring to Ireland on Stamp 0? You need €50,000 a year in income per person, plus access to a lump sum for sudden major expenses, verified by an Irish accountant.\n\nSave this before you apply.\n\nLink in bio\n\n#stamp0 #retireinireland #movetoireland #irelandvisa",
+  "fb_caption": "Retiring to Ireland on Stamp 0? You need €50,000 a year in income per person, plus access to a lump sum for sudden major expenses, verified by an Irish accountant.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#stamp0 #retireinireland #movetoireland #irelandvisa"
+ },
+ {
+  "id": "2026-12-01-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-12-01/car-visa-01.jpg",
+   "queue/2026-12-01/car-visa-02.jpg",
+   "queue/2026-12-01/car-visa-03.jpg",
+   "queue/2026-12-01/car-visa-04.jpg",
+   "queue/2026-12-01/car-visa-05.jpg",
+   "queue/2026-12-01/car-visa-06.jpg"
+  ],
+  "publish_at": "2026-12-01T17:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
+  "caption": "Netherlands partner visa checklist: a sponsor with Dutch nationality or a residence permit, income of €2,337 gross a month (1 July to 31 December 2026), the civic integration exam abroad, Appendix 7601 and translated documents.\n\nSave this before you apply.\n\nLink in bio\n\n#netherlandsvisa #partnervisa #mvv #movetothenetherlands",
+  "fb_caption": "Netherlands partner visa checklist: a sponsor with Dutch nationality or a residence permit, income of €2,337 gross a month (1 July to 31 December 2026), the civic integration exam abroad, Appendix 7601 and translated documents.\n\nSave this before you apply.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#netherlandsvisa #partnervisa #mvv #movetothenetherlands",
+  "alt_text": [
+   "Cover: Netherlands partner visa, what to prepare.",
+   "The sponsor in the Netherlands: Dutch nationality or a Dutch residence permit, and independent, lasting, sufficient income.",
+   "Sponsor income: 2,337 euros gross a month, required from 1 July to 31 December 2026, holiday allowance excluded.",
+   "The partner abroad: civic integration exam abroad or exemption, antecedents certificate Appendix 7601, foreign documents stamped and translated.",
+   "TB test only if indicated: the partner books a GGD appointment within 3 months of receiving the permit.",
+   "Netherlands Partner Visa Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-12-01-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-01/visa-B.mp4"
+  ],
+  "publish_at": "2026-12-01T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
+  "caption": "Visa of the Day #14: Australia's National Innovation visa (subclass 858), a permanent, invitation-only visa for exceptional talent. Submit an expression of interest first; once invited, you have 60 days to apply.\n\nSend this to someone with a standout track record.\n\nLink in bio\n\n#nationalinnovationvisa #858visa #australiapr #movetoaustralia",
+  "fb_caption": "Visa of the Day #14: Australia's National Innovation visa (subclass 858), a permanent, invitation-only visa for exceptional talent. Submit an expression of interest first; once invited, you have 60 days to apply.\n\nSend this to someone with a standout track record.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#nationalinnovationvisa #858visa #australiapr #movetoaustralia"
+ },
+ {
+  "id": "2026-12-01-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-01/scholar.mp4"
+  ],
+  "publish_at": "2026-12-01T15:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
+  "caption": "Türkiye Bursları opens on 10 January and closes on 20 February. Interviews run April to June and results come in early August, so start your documents now.\n\nSave this for January.\n\nLink in bio\n\n#turkiyeburslari #turkiyescholarships #studyinturkey #fullyfundedscholarship",
+  "fb_caption": "Türkiye Bursları opens on 10 January and closes on 20 February. Interviews run April to June and results come in early August, so start your documents now.\n\nSave this for January.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#turkiyeburslari #turkiyescholarships #studyinturkey #fullyfundedscholarship"
+ },
+ {
+  "id": "2026-12-01-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-01/paws.mp4"
+  ],
+  "publish_at": "2026-12-01T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Reprise : 25/11-01/12, 1 post Instagram par jour et par compte, sans story (dernier jour).",
+  "fb_caption": "Flying with your pet over the holidays? Sedatives are not recommended for air travel: they can lower blood pressure and affect temperature control. Talk to your vet before you fly.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #flyingwithpets #petrelocation"
  }
 ]
