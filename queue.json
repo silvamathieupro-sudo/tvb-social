@@ -430,9 +430,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rattrapage Facebook seulement (reprise après blocage), 01/12.",
-  "attempts": 0
+  "attempts": 0,
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1457758653092809",
+  "published_at": "2026-12-01T11:01:19.780148+00:00"
  },
  {
   "id": "2026-11-20-scholar-reel",
