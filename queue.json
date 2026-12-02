@@ -2114,10 +2114,15 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Visa of the Day #15: Germany's freelance visa, for freelancers who want to work with clients in Germany. If you are older than 45, you must also prove adequate pension provision.\n\nSend this to a freelancer eyeing Germany.\n\nLink in bio\n\n#germanyfreelancevisa #freiberufler #movetogermany #germanyvisa",
-  "fb_caption": "Visa of the Day #15: Germany's freelance visa, for freelancers who want to work with clients in Germany. If you are older than 45, you must also prove adequate pension provision.\n\nSend this to a freelancer eyeing Germany.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanyfreelancevisa #freiberufler #movetogermany #germanyvisa"
+  "fb_caption": "Visa of the Day #15: Germany's freelance visa, for freelancers who want to work with clients in Germany. If you are older than 45, you must also prove adequate pension provision.\n\nSend this to a freelancer eyeing Germany.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanyfreelancevisa #freiberufler #movetogermany #germanyvisa",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1980244759602534",
+  "published_at": "2026-12-02T23:01:10.241868+00:00"
  },
  {
   "id": "2026-12-02-scholar-reel",
