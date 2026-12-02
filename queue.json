@@ -2082,8 +2082,8 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
-  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "status": "published",
+  "note": "erreur à la publication mais post en ligne : POST 17841450740797891/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":",
   "caption": "France spouse visa checklist: full marriage certificate (transcribed in France if you married abroad), your passport, your spouse's proof of French nationality. The visa is free, and you validate it within 3 months of arrival.\n\nSave this before your appointment.\n\nLink in bio\n\n#francespousevisa #conjointdefrancais #movetofrance #francevisa",
   "fb_caption": "France spouse visa checklist: full marriage certificate (transcribed in France if you married abroad), your passport, your spouse's proof of French nationality. The visa is free, and you validate it within 3 months of arrival.\n\nSave this before your appointment.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#francespousevisa #conjointdefrancais #movetofrance #francevisa",
   "alt_text": [
@@ -2093,7 +2093,15 @@
    "Visa fee: long-stay visas for spouses of French nationals are issued free of charge.",
    "After you arrive: validate your long-stay visa online within 3 months of entering France.",
    "France Spouse Visa Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18441993973196689",
+  "permalink": "https://www.instagram.com/p/DgdCy0dG51L/",
+  "fb_id": "1257088404148096_122132210991402806",
+  "published_at": "2026-12-02T17:01:16.251364+00:00"
  },
  {
   "id": "2026-12-02-reel-B",
