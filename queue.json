@@ -411,11 +411,13 @@
    "The detail that trips people up: consulate checklists also ask for a document proving that income is available in Portugal, on top of proof of the income itself.",
    "Portugal D7 Passive Income Visa Kit. Link in bio."
   ],
-  "publish_at": "2026-11-20T18:00:00Z",
+  "publish_at": "2026-12-02T11:00:00Z",
   "story": false,
   "facebook": true,
-  "status": "hold",
-  "note": "En attente : compte développeur Meta de Mathieu à vérifier (activité inhabituelle, constaté le 20/11). Ne repasser en pending qu'après la vérification et un appel test réussi."
+  "status": "pending",
+  "note": "Rattrapage Facebook seulement (reprise après blocage), 02/12.",
+  "instagram": false,
+  "attempts": 0
  },
  {
   "id": "2026-11-20-reel-B",
@@ -2032,5 +2034,97 @@
   ],
   "fb_id": "3101872350229717",
   "published_at": "2026-12-01T21:01:11.752632+00:00"
+ },
+ {
+  "id": "2026-12-02-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-02/visa-A.mp4"
+  ],
+  "publish_at": "2026-12-02T13:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Student visas in Europe, ranked by the money you must show each month: Germany €992, France €877.50 (applications since 1 August 2026), Spain €600 (100% of IPREM).\n\nSave this before you pick a country.\n\nLink in bio\n\n#studentvisa #studyineurope #studyingermany #studyinfrance",
+  "fb_caption": "Student visas in Europe, ranked by the money you must show each month: Germany €992, France €877.50 (applications since 1 August 2026), Spain €600 (100% of IPREM).\n\nSave this before you pick a country.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#studentvisa #studyineurope #studyingermany #studyinfrance"
+ },
+ {
+  "id": "2026-12-02-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-12-02/car-visa-01.jpg",
+   "queue/2026-12-02/car-visa-02.jpg",
+   "queue/2026-12-02/car-visa-03.jpg",
+   "queue/2026-12-02/car-visa-04.jpg",
+   "queue/2026-12-02/car-visa-05.jpg",
+   "queue/2026-12-02/car-visa-06.jpg"
+  ],
+  "publish_at": "2026-12-02T17:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "France spouse visa checklist: full marriage certificate (transcribed in France if you married abroad), your passport, your spouse's proof of French nationality. The visa is free, and you validate it within 3 months of arrival.\n\nSave this before your appointment.\n\nLink in bio\n\n#francespousevisa #conjointdefrancais #movetofrance #francevisa",
+  "fb_caption": "France spouse visa checklist: full marriage certificate (transcribed in France if you married abroad), your passport, your spouse's proof of French nationality. The visa is free, and you validate it within 3 months of arrival.\n\nSave this before your appointment.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#francespousevisa #conjointdefrancais #movetofrance #francevisa",
+  "alt_text": [
+   "Cover: France spouse visa, the documents for spouses of French nationals.",
+   "The marriage: full copy of the marriage certificate, transcribed in France if married abroad, no polygamy.",
+   "Identity: your valid passport, your spouse's French ID card or nationality certificate, spouse still holds French nationality.",
+   "Visa fee: long-stay visas for spouses of French nationals are issued free of charge.",
+   "After you arrive: validate your long-stay visa online within 3 months of entering France.",
+   "France Spouse Visa Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-12-02-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-02/visa-B.mp4"
+  ],
+  "publish_at": "2026-12-02T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Visa of the Day #15: Germany's freelance visa, for freelancers who want to work with clients in Germany. If you are older than 45, you must also prove adequate pension provision.\n\nSend this to a freelancer eyeing Germany.\n\nLink in bio\n\n#germanyfreelancevisa #freiberufler #movetogermany #germanyvisa",
+  "fb_caption": "Visa of the Day #15: Germany's freelance visa, for freelancers who want to work with clients in Germany. If you are older than 45, you must also prove adequate pension provision.\n\nSend this to a freelancer eyeing Germany.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanyfreelancevisa #freiberufler #movetogermany #germanyvisa"
+ },
+ {
+  "id": "2026-12-02-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-02/scholar.mp4"
+  ],
+  "publish_at": "2026-12-02T15:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Erasmus Mundus Joint Masters: apply directly to the programme, check its own deadline, and know that scholars get €1,400 a month with no tuition to pay.\n\nSend this to a friend applying to Europe.\n\nLink in bio\n\n#erasmusmundus #erasmusmundusscholarship #studyineurope #fullyfundedscholarship",
+  "fb_caption": "Erasmus Mundus Joint Masters: apply directly to the programme, check its own deadline, and know that scholars get €1,400 a month with no tuition to pay.\n\nSend this to a friend applying to Europe.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#erasmusmundus #erasmusmundusscholarship #studyineurope #fullyfundedscholarship"
+ },
+ {
+  "id": "2026-12-02-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-02/paws.mp4"
+  ],
+  "publish_at": "2026-12-02T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "fb_caption": "Moving your pet from the UK to the UAE? The rabies vaccine must be given at least 21 days before travel, and the UAE import permit is valid for 30 days.\n\nStart here: https://clearedpaws.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtodubai #pettravel"
  }
 ]
