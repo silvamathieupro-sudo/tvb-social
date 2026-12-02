@@ -2156,8 +2156,13 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving your pet from the UK to the UAE? The rabies vaccine must be given at least 21 days before travel, and the UAE import permit is valid for 30 days.\n\nStart here: https://clearedpaws.com/kits/uk-to-uae?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtodubai #pettravel"
+  "fb_caption": "Moving your pet from the UK to the UAE? The rabies vaccine must be given at least 21 days before travel, and the UAE import permit is valid for 30 days.\n\nStart here: https://clearedpaws.com/kits/uk-to-uae?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#petrelocation #movingtodubai #pettravel",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1181121737785826",
+  "published_at": "2026-12-02T21:01:11.582573+00:00"
  }
 ]
