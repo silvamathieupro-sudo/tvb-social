@@ -2051,10 +2051,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Student visas in Europe, ranked by the money you must show each month: Germany €992, France €877.50 (applications since 1 August 2026), Spain €600 (100% of IPREM).\n\nSave this before you pick a country.\n\nLink in bio\n\n#studentvisa #studyineurope #studyingermany #studyinfrance",
-  "fb_caption": "Student visas in Europe, ranked by the money you must show each month: Germany €992, France €877.50 (applications since 1 August 2026), Spain €600 (100% of IPREM).\n\nSave this before you pick a country.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#studentvisa #studyineurope #studyingermany #studyinfrance"
+  "fb_caption": "Student visas in Europe, ranked by the money you must show each month: Germany €992, France €877.50 (applications since 1 August 2026), Spain €600 (100% of IPREM).\n\nSave this before you pick a country.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#studentvisa #studyineurope #studyingermany #studyinfrance",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18159740968522953",
+  "permalink": "https://www.instagram.com/reel/DgcnRowpQjQ/",
+  "story_id": "17984876700121411",
+  "fb_id": "2391177725065665",
+  "published_at": "2026-12-02T13:01:11.895177+00:00"
  },
  {
   "id": "2026-12-02-carousel",
