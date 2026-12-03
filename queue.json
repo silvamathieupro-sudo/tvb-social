@@ -2188,7 +2188,7 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "partial",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Spain's non-lucrative visa needs €2,400 a month for the main applicant (400% of IPREM), plus €600 for each family member you bring.\n\nSave this before you start your file.\n\nLink in bio\n\n#spainvisa #nonlucrativevisa #movetospain #retireinspain",
   "fb_caption": "Spain's non-lucrative visa needs €2,400 a month for the main applicant (400% of IPREM), plus €600 for each family member you bring.\n\nSave this before you start your file.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#spainvisa #nonlucrativevisa #movetospain #retireinspain",
@@ -2197,10 +2197,10 @@
   ],
   "fb_id": "2202534843947832",
   "errors": {
-   "ig": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"APNnMcx1RWjG0oTM8zA",
-   "story": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"AcekxC6MJqlb076UjV8"
+   "ig": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"Ay8A9kCVqEaifA1l_W0",
+   "story": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"ATxzAKaZBGDr5SamLhJ"
   },
-  "attempts": 2
+  "attempts": 3
  },
  {
   "id": "2026-12-03-scholar-reel",
