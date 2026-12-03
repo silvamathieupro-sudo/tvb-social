@@ -2243,8 +2243,8 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
-  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "status": "published",
+  "note": "erreur à la publication mais post en ligne : POST 17841450740797891/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":",
   "caption": "Germany student visa checklist: admission letter, passport, CV and motivation letter, then a blocked account with €11,904 for year one (€992 a month), opened before you apply.\n\nSave this and tick it off.\n\nLink in bio\n\n#germanystudentvisa #studyingermany #blockedaccount #studentvisa",
   "fb_caption": "Germany student visa checklist: admission letter, passport, CV and motivation letter, then a blocked account with €11,904 for year one (€992 a month), opened before you apply.\n\nSave this and tick it off.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanystudentvisa #studyingermany #blockedaccount #studentvisa",
   "alt_text": [
@@ -2253,7 +2253,15 @@
    "Blocked account: 11,904 euros for year one, which is 992 euros a month. Open it before you apply; the confirmation must show the amount paid in and the monthly amount.",
    "Also prepare: proof of language skills, health insurance from entry, school and university certificates.",
    "Germany Student Visa Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18017516060765264",
+  "permalink": "https://www.instagram.com/p/DgfnlknDeSX/",
+  "fb_id": "1257088404148096_122132381463402806",
+  "published_at": "2026-12-03T17:01:19.319491+00:00"
  },
  {
   "id": "2026-12-03-scholar-carousel",
