@@ -2279,7 +2279,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "The documents almost every scholarship asks for, with Oxford's graduate rules as the example: translated transcripts, a statement within the word limit, references (usually 3) and a CV only if the course asks.\n\nSave this for your next application.\n\nLink in bio\n\n#scholarshipapplication #oxford #clarendonscholarship #studyabroad",
   "fb_caption": "The documents almost every scholarship asks for, with Oxford's graduate rules as the example: translated transcripts, a statement within the word limit, references (usually 3) and a CV only if the course asks.\n\nSave this for your next application.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#scholarshipapplication #oxford #clarendonscholarship #studyabroad",
@@ -2290,7 +2290,15 @@
    "3, References: usually 3 referees. Oxford treats an application as ready once two references are in; the third may be requested later.",
    "4, CV: only if the course asks. Most Oxford courses do not require a CV.",
    "Oxford and Clarendon Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18005236038058003",
+  "permalink": "https://www.instagram.com/p/Dgf1Uy6CV5s/",
+  "fb_id": "1513418011847330_122115257313544487",
+  "published_at": "2026-12-03T19:01:13.826066+00:00"
  },
  {
   "id": "2026-12-03-paws-reel",
