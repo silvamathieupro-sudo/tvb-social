@@ -2197,10 +2197,10 @@
   ],
   "fb_id": "2202534843947832",
   "errors": {
-   "ig": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"AuxufsXTwa2_K5Y6WYN",
-   "story": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"AOx1yuqwZ9PGMbaMXG7"
+   "ig": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"APNnMcx1RWjG0oTM8zA",
+   "story": "POST 17841450740797891/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841450740797891' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"AcekxC6MJqlb076UjV8"
   },
-  "attempts": 1
+  "attempts": 2
  },
  {
   "id": "2026-12-03-scholar-reel",
