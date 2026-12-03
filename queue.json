@@ -383,11 +383,13 @@
   ],
   "caption": "Canada visitor visa myth: you need an invitation letter. IRCC lists it as optional, and most visitors get up to 6 months per entry.\n\nVisiting family for Christmas? Send this to the person planning the trip.\n\nLink in bio\n\n#canadavisitorvisa #canadavisa #visitcanada #trv",
   "fb_caption": "Canada visitor visa myth: you need an invitation letter. IRCC lists it as optional, and most visitors get up to 6 months per entry.\n\nVisiting family for Christmas? Send this to the person planning the trip.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#canadavisitorvisa #canadavisa #visitcanada #trv",
-  "publish_at": "2026-11-20T13:00:00Z",
-  "story": true,
+  "publish_at": "2026-12-03T11:00:00Z",
+  "story": false,
   "facebook": true,
-  "status": "hold",
-  "note": "En attente : compte développeur Meta de Mathieu à vérifier (activité inhabituelle, constaté le 20/11). Ne repasser en pending qu'après la vérification et un appel test réussi."
+  "status": "pending",
+  "note": "Rattrapage Facebook seulement (reprise après blocage), 03/12.",
+  "instagram": false,
+  "attempts": 0
  },
  {
   "id": "2026-11-20-carousel",
@@ -2169,5 +2171,124 @@
   ],
   "fb_id": "1181121737785826",
   "published_at": "2026-12-02T21:01:11.582573+00:00"
+ },
+ {
+  "id": "2026-12-03-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-03/visa-A.mp4"
+  ],
+  "publish_at": "2026-12-03T13:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Spain's non-lucrative visa needs €2,400 a month for the main applicant (400% of IPREM), plus €600 for each family member you bring.\n\nSave this before you start your file.\n\nLink in bio\n\n#spainvisa #nonlucrativevisa #movetospain #retireinspain",
+  "fb_caption": "Spain's non-lucrative visa needs €2,400 a month for the main applicant (400% of IPREM), plus €600 for each family member you bring.\n\nSave this before you start your file.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#spainvisa #nonlucrativevisa #movetospain #retireinspain"
+ },
+ {
+  "id": "2026-12-03-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-03/scholar.mp4"
+  ],
+  "publish_at": "2026-12-03T15:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Chevening myth: you can stay and work in the UK afterwards. Fact: Chevening scholars must return to their home country for at least 2 years after the award ends.\n\nSend this to a friend applying to Chevening.\n\nLink in bio\n\n#chevening #cheveningscholarship #studyinuk #fullyfundedscholarship",
+  "fb_caption": "Chevening myth: you can stay and work in the UK afterwards. Fact: Chevening scholars must return to their home country for at least 2 years after the award ends.\n\nSend this to a friend applying to Chevening.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#chevening #cheveningscholarship #studyinuk #fullyfundedscholarship"
+ },
+ {
+  "id": "2026-12-03-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-12-03/car-visa-01.jpg",
+   "queue/2026-12-03/car-visa-02.jpg",
+   "queue/2026-12-03/car-visa-03.jpg",
+   "queue/2026-12-03/car-visa-04.jpg",
+   "queue/2026-12-03/car-visa-05.jpg"
+  ],
+  "publish_at": "2026-12-03T17:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Germany student visa checklist: admission letter, passport, CV and motivation letter, then a blocked account with €11,904 for year one (€992 a month), opened before you apply.\n\nSave this and tick it off.\n\nLink in bio\n\n#germanystudentvisa #studyingermany #blockedaccount #studentvisa",
+  "fb_caption": "Germany student visa checklist: admission letter, passport, CV and motivation letter, then a blocked account with €11,904 for year one (€992 a month), opened before you apply.\n\nSave this and tick it off.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanystudentvisa #studyingermany #blockedaccount #studentvisa",
+  "alt_text": [
+   "Cover: Germany student visa, the documents. Swipe, save, tick them off.",
+   "Admission and identity: admission letter from a German university, valid passport, CV and motivation letter.",
+   "Blocked account: 11,904 euros for year one, which is 992 euros a month. Open it before you apply; the confirmation must show the amount paid in and the monthly amount.",
+   "Also prepare: proof of language skills, health insurance from entry, school and university certificates.",
+   "Germany Student Visa Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-12-03-scholar-carousel",
+  "account": "scholar",
+  "type": "carousel",
+  "media": [
+   "queue/2026-12-03/car-scholar-01.jpg",
+   "queue/2026-12-03/car-scholar-02.jpg",
+   "queue/2026-12-03/car-scholar-03.jpg",
+   "queue/2026-12-03/car-scholar-04.jpg",
+   "queue/2026-12-03/car-scholar-05.jpg",
+   "queue/2026-12-03/car-scholar-06.jpg"
+  ],
+  "publish_at": "2026-12-03T19:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "The documents almost every scholarship asks for, with Oxford's graduate rules as the example: translated transcripts, a statement within the word limit, references (usually 3) and a CV only if the course asks.\n\nSave this for your next application.\n\nLink in bio\n\n#scholarshipapplication #oxford #clarendonscholarship #studyabroad",
+  "fb_caption": "The documents almost every scholarship asks for, with Oxford's graduate rules as the example: translated transcripts, a statement within the word limit, references (usually 3) and a CV only if the course asks.\n\nSave this for your next application.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#scholarshipapplication #oxford #clarendonscholarship #studyabroad",
+  "alt_text": [
+   "Cover: the documents almost every scholarship asks for, with examples from Oxford's graduate application guide.",
+   "1, Transcripts: translated if not in English. Oxford rejects non-English transcripts uploaded without a translation.",
+   "2, Statement of purpose: within the word limit. A statement that significantly exceeds the permitted length is removed from the application.",
+   "3, References: usually 3 referees. Oxford treats an application as ready once two references are in; the third may be requested later.",
+   "4, CV: only if the course asks. Most Oxford courses do not require a CV.",
+   "Oxford and Clarendon Kit. Link in bio."
+  ]
+ },
+ {
+  "id": "2026-12-03-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-03/paws.mp4"
+  ],
+  "publish_at": "2026-12-03T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "fb_caption": "Flying your pet from the USA to the EU? Your pet must arrive within 10 days of the date USDA APHIS endorses the EU health certificate, so do not get it endorsed weeks early.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtoeurope"
+ },
+ {
+  "id": "2026-12-03-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-03/visa-B.mp4"
+  ],
+  "publish_at": "2026-12-03T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Visa of the Day #16: France's long-stay visitor visa covers stays of 3 to 12 months, and you validate it online after you arrive. You need sufficient resources and health insurance, and you cannot work in France on it.\n\nSend this to someone planning a year in France.\n\nLink in bio\n\n#francevisa #visiteur #movetofrance #longstayvisa",
+  "fb_caption": "Visa of the Day #16: France's long-stay visitor visa covers stays of 3 to 12 months, and you validate it online after you arrive. You need sufficient resources and health insurance, and you cannot work in France on it.\n\nSend this to someone planning a year in France.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#francevisa #visiteur #movetofrance #longstayvisa"
  }
 ]
