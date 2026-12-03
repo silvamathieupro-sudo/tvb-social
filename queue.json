@@ -2311,9 +2311,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Flying your pet from the USA to the EU? Your pet must arrive within 10 days of the date USDA APHIS endorses the EU health certificate, so do not get it endorsed weeks early.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtoeurope"
+  "fb_caption": "Flying your pet from the USA to the EU? Your pet must arrive within 10 days of the date USDA APHIS endorses the EU health certificate, so do not get it endorsed weeks early.\n\nStart here: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtoeurope",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1553056326655854",
+  "published_at": "2026-12-03T21:01:12.862734+00:00"
  },
  {
   "id": "2026-12-03-reel-B",
