@@ -2213,10 +2213,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Chevening myth: you can stay and work in the UK afterwards. Fact: Chevening scholars must return to their home country for at least 2 years after the award ends.\n\nSend this to a friend applying to Chevening.\n\nLink in bio\n\n#chevening #cheveningscholarship #studyinuk #fullyfundedscholarship",
-  "fb_caption": "Chevening myth: you can stay and work in the UK afterwards. Fact: Chevening scholars must return to their home country for at least 2 years after the award ends.\n\nSend this to a friend applying to Chevening.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#chevening #cheveningscholarship #studyinuk #fullyfundedscholarship"
+  "fb_caption": "Chevening myth: you can stay and work in the UK afterwards. Fact: Chevening scholars must return to their home country for at least 2 years after the award ends.\n\nSend this to a friend applying to Chevening.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#chevening #cheveningscholarship #studyinuk #fullyfundedscholarship",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18119819282048566",
+  "permalink": "https://www.instagram.com/reel/DgfZ0RmhS6X/",
+  "story_id": "18176888776457504",
+  "fb_id": "1644161369937496",
+  "published_at": "2026-12-03T15:01:18.036029+00:00"
  },
  {
   "id": "2026-12-03-carousel",
