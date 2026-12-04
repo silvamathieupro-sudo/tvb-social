@@ -2352,10 +2352,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "2 myths about France's Talent visa: it is not only for employees with a job offer (founders and investors can apply too), and the multi-year card lasts up to 4 years.\n\nSend this to someone planning a career move to France.\n\nLink in bio\n\n#francetalentvisa #passeporttalent #movetofrance #francevisa",
-  "fb_caption": "2 myths about France's Talent visa: it is not only for employees with a job offer (founders and investors can apply too), and the multi-year card lasts up to 4 years.\n\nSend this to someone planning a career move to France.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#francetalentvisa #passeporttalent #movetofrance #francevisa"
+  "fb_caption": "2 myths about France's Talent visa: it is not only for employees with a job offer (founders and investors can apply too), and the multi-year card lasts up to 4 years.\n\nSend this to someone planning a career move to France.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#francetalentvisa #passeporttalent #movetofrance #francevisa",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18120897461608080",
+  "permalink": "https://www.instagram.com/reel/Dghw3tWNcyv/",
+  "story_id": "18117785393269907",
+  "fb_id": "1510293290990941",
+  "published_at": "2026-12-04T13:01:13.653903+00:00"
  },
  {
   "id": "2026-12-04-scholar-reel",
