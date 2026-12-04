@@ -2441,9 +2441,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving a pet from the USA? Japan and Australia both need at least 180 days after the rabies blood test, while the UK needs 21 days after the rabies vaccine. Start early.\n\nStart here: https://clearedpaws.com/kits/usa-to-japan?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtojapan"
+  "fb_caption": "Moving a pet from the USA? Japan and Australia both need at least 180 days after the rabies blood test, while the UK needs 21 days after the rabies vaccine. Start early.\n\nStart here: https://clearedpaws.com/kits/usa-to-japan?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtojapan",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2172531733340589",
+  "published_at": "2026-12-04T21:01:13.389637+00:00"
  },
  {
   "id": "2026-12-04-reel-B",
