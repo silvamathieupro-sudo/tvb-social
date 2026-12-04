@@ -2378,10 +2378,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Quick quiz: how much does the DAAD EPOS scholarship pay master's students each month? The answer is €992 a month, plus insurance cover.\n\nSave this before you shortlist your EPOS courses.\n\nLink in bio\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarship",
-  "fb_caption": "Quick quiz: how much does the DAAD EPOS scholarship pay master's students each month? The answer is €992 a month, plus insurance cover.\n\nSave this before you shortlist your EPOS courses.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarship"
+  "fb_caption": "Quick quiz: how much does the DAAD EPOS scholarship pay master's students each month? The answer is €992 a month, plus insurance cover.\n\nSave this before you shortlist your EPOS courses.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarship",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18163551769508712",
+  "permalink": "https://www.instagram.com/reel/Dgh-mjKzRT-/",
+  "story_id": "18139948141676520",
+  "fb_id": "1743865280433156",
+  "published_at": "2026-12-04T15:01:12.200809+00:00"
  },
  {
   "id": "2026-12-04-carousel",
