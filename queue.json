@@ -2508,10 +2508,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "3 scholarships with a 'go home' rule: Fulbright on a J-1, Chevening and Australia Awards all ask for 2 years back in your home country. With Australia Awards, skipping it can mean repaying the full cost.\n\nSend this to a friend applying this year.\n\nLink in bio\n\n#fulbright #chevening #australiaawards #fullyfundedscholarship",
-  "fb_caption": "3 scholarships with a 'go home' rule: Fulbright on a J-1, Chevening and Australia Awards all ask for 2 years back in your home country. With Australia Awards, skipping it can mean repaying the full cost.\n\nSend this to a friend applying this year.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#fulbright #chevening #australiaawards #fullyfundedscholarship"
+  "fb_caption": "3 scholarships with a 'go home' rule: Fulbright on a J-1, Chevening and Australia Awards all ask for 2 years back in your home country. With Australia Awards, skipping it can mean repaying the full cost.\n\nSend this to a friend applying this year.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#fulbright #chevening #australiaawards #fullyfundedscholarship",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18108841634634050",
+  "permalink": "https://www.instagram.com/reel/DgkjaW7AW5X/",
+  "story_id": "18114058832572435",
+  "fb_id": "2366781090819775",
+  "published_at": "2026-12-05T15:01:20.363475+00:00"
  },
  {
   "id": "2026-12-05-carousel",
