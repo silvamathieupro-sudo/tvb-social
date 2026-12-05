@@ -2571,9 +2571,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving a pet from Australia to Europe? Microchip first, rabies vaccine from 12 weeks old, wait 21 days, then the EU health certificate.\n\nStart here: https://clearedpaws.com/kits/australia-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtoeurope"
+  "fb_caption": "Moving a pet from Australia to Europe? Microchip first, rabies vaccine from 12 weeks old, wait 21 days, then the EU health certificate.\n\nStart here: https://clearedpaws.com/kits/australia-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtoeurope",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1519550113413739",
+  "published_at": "2026-12-05T21:01:12.430796+00:00"
  },
  {
   "id": "2026-12-05-reel-B",
