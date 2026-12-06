@@ -2669,8 +2669,8 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
-  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "status": "published",
+  "note": "erreur à la publication mais post en ligne : POST 17841450740797891/media_publish -> 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":",
   "caption": "Canada super visa checklist for parents and grandparents: a letter of invitation, proof of your host's minimum income, health insurance valid 1 year with at least $100,000 coverage, your medical exam and your host's status proof.\n\nSave this and tick it off.\n\nLink in bio\n\n#canadasupervisa #supervisa #canadaimmigration #parentsandgrandparents",
   "fb_caption": "Canada super visa checklist for parents and grandparents: a letter of invitation, proof of your host's minimum income, health insurance valid 1 year with at least $100,000 coverage, your medical exam and your host's status proof.\n\nSave this and tick it off.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#canadasupervisa #supervisa #canadaimmigration #parentsandgrandparents",
   "alt_text": [
@@ -2680,7 +2680,15 @@
    "3, Health insurance: valid for at least 1 year from entry, covering health care, hospitalization and repatriation, with at least 100,000 dollars emergency coverage.",
    "Also include: proof of your medical exam, and proof that your host is a Canadian citizen or permanent resident.",
    "Canada Super Visa Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18040484951903738",
+  "permalink": "https://www.instagram.com/p/DgnV-lWicnY/",
+  "fb_id": "1257088404148096_122132884785402806",
+  "published_at": "2026-12-06T17:01:15.215356+00:00"
  },
  {
   "id": "2026-12-06-paws-reel",
