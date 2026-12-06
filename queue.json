@@ -2701,9 +2701,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Flying your dog from the USA to the UK? Microchip first, then the rabies vaccine, wait at least 21 days, and get a tapeworm treatment 1 to 5 days before you land.\n\nStart here: https://clearedpaws.com/kits/usa-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtotheuk"
+  "fb_caption": "Flying your dog from the USA to the UK? Microchip first, then the rabies vaccine, wait at least 21 days, and get a tapeworm treatment 1 to 5 days before you land.\n\nStart here: https://clearedpaws.com/kits/usa-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #petrelocation #movingtotheuk",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1713830240367919",
+  "published_at": "2026-12-06T21:01:18.700095+00:00"
  },
  {
   "id": "2026-12-06-reel-B",
