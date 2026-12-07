@@ -2768,10 +2768,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "The number behind Stanford's Knight-Hennessy Scholars: up to 100 graduate students a year, fully funded (tuition, room and board, a stipend and more) for up to 3 years.\n\nSave this for your shortlist.\n\nLink in bio\n\n#knighthennessy #stanford #fullyfundedscholarship #gradschool",
-  "fb_caption": "The number behind Stanford's Knight-Hennessy Scholars: up to 100 graduate students a year, fully funded (tuition, room and board, a stipend and more) for up to 3 years.\n\nSave this for your shortlist.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#knighthennessy #stanford #fullyfundedscholarship #gradschool"
+  "fb_caption": "The number behind Stanford's Knight-Hennessy Scholars: up to 100 graduate students a year, fully funded (tuition, room and board, a stipend and more) for up to 3 years.\n\nSave this for your shortlist.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#knighthennessy #stanford #fullyfundedscholarship #gradschool",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18174125791466540",
+  "permalink": "https://www.instagram.com/reel/DgptFkCA2d8/",
+  "story_id": "17873167551662366",
+  "fb_id": "1043010418849968",
+  "published_at": "2026-12-07T15:01:18.168491+00:00"
  },
  {
   "id": "2026-12-07-carousel",
