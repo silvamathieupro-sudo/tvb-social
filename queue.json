@@ -2866,9 +2866,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Quick quiz for pet owners moving to Hawaii: under the 5-Day-or-Less program, your pet can arrive 30 days after the lab receives the rabies blood sample, provided the FAVN test passes.\n\nStart here: https://clearedpaws.com/kits/usa-to-hawaii?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #movingtohawaii #petrelocation"
+  "fb_caption": "Quick quiz for pet owners moving to Hawaii: under the 5-Day-or-Less program, your pet can arrive 30 days after the lab receives the rabies blood sample, provided the FAVN test passes.\n\nStart here: https://clearedpaws.com/kits/usa-to-hawaii?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #movingtohawaii #petrelocation",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2838010923267478",
+  "published_at": "2026-12-07T21:01:16.098967+00:00"
  },
  {
   "id": "2026-12-07-reel-B",
