@@ -2835,7 +2835,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Fully funded master's in Asia, side by side: MEXT pays ¥144,000 a month, the Chinese Government Scholarship CNY 3,000 a month, and Global Korea covers tuition plus a year of Korean.\n\nSave this for your scholarship shortlist.\n\nLink in bio\n\n#mextscholarship #cscscholarship #gksscholarship #studyinasia",
   "fb_caption": "Fully funded master's in Asia, side by side: MEXT pays ¥144,000 a month, the Chinese Government Scholarship CNY 3,000 a month, and Global Korea covers tuition plus a year of Korean.\n\nSave this for your scholarship shortlist.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#mextscholarship #cscscholarship #gksscholarship #studyinasia",
@@ -2845,7 +2845,15 @@
    "China, Chinese Government Scholarship: 3,000 yuan a month for master's students, with tuition, a free dorm or housing subsidy, and comprehensive medical insurance.",
    "Korea, Global Korea Scholarship: covers tuition, a year of Korean language training, airfare, insurance and a monthly allowance. Check this cycle's amounts on Study in Korea.",
    "MEXT Embassy Recommendation Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "17906606121376702",
+  "permalink": "https://www.instagram.com/p/DgqIgzfDztH/",
+  "fb_id": "1513418011847330_122116479495544487",
+  "published_at": "2026-12-07T19:01:24.459465+00:00"
  },
  {
   "id": "2026-12-07-paws-reel",
