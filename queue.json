@@ -2933,20 +2933,21 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Stipendium Hungaricum countdown: last cycle the online application opened on 17 November and closed on 15 January at 2 p.m. CET, before checks and nominations.\n\nSave this for your scholarship calendar.\n\nLink in bio\n\n#stipendiumhungaricum #studyinhungary #fullyfundedscholarship #scholarships",
   "fb_caption": "Stipendium Hungaricum countdown: last cycle the online application opened on 17 November and closed on 15 January at 2 p.m. CET, before checks and nominations.\n\nSave this for your scholarship calendar.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#stipendiumhungaricum #studyinhungary #fullyfundedscholarship #scholarships",
   "done": [
    "story",
-   "fb"
+   "fb",
+   "ig"
   ],
   "story_id": "18651206899020844",
   "fb_id": "4765092597058708",
-  "errors": {
-   "ig": "POST 17841467311335357/media_publish -> 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A4GQetb1gvPWRFB0H9i3Lnj\"}}"
-  },
-  "attempts": 1
+  "attempts": 1,
+  "media_id": "18085625135373798",
+  "permalink": "https://www.instagram.com/reel/DgsTSgaICNj/",
+  "published_at": "2026-12-08T15:14:22.033592+00:00"
  },
  {
   "id": "2026-12-08-carousel",
