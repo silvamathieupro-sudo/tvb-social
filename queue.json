@@ -3125,9 +3125,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Flying from Canada to the UK with pets? You cannot bring more than 5 pets into Great Britain unless they are going to a show or competition. Step-by-step kit: https://clearedpaws.com/kits/canada-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post"
+  "fb_caption": "Flying from Canada to the UK with pets? You cannot bring more than 5 pets into Great Britain unless they are going to a show or competition. Step-by-step kit: https://clearedpaws.com/kits/canada-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2376885493165486",
+  "published_at": "2026-12-09T21:01:13.160459+00:00"
  },
  {
   "id": "2026-12-09-reel-B",
