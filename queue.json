@@ -3062,10 +3062,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Missed the 8 December Gates Cambridge deadline? Some courses close on 6 January 2027 at 11:59 pm UK time. Panels meet on 22 and 23 January, offers go out by early February.\n\nSave this and check your course deadline.\n\nLink in bio\n\n#gatescambridge #cambridge #fullyfundedscholarship #gradschool",
-  "fb_caption": "Missed the 8 December Gates Cambridge deadline? Some courses close on 6 January 2027 at 11:59 pm UK time. Panels meet on 22 and 23 January, offers go out by early February.\n\nSave this and check your course deadline.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#gatescambridge #cambridge #fullyfundedscholarship #gradschool"
+  "fb_caption": "Missed the 8 December Gates Cambridge deadline? Some courses close on 6 January 2027 at 11:59 pm UK time. Panels meet on 22 and 23 January, offers go out by early February.\n\nSave this and check your course deadline.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#gatescambridge #cambridge #fullyfundedscholarship #gradschool",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18010747601791767",
+  "permalink": "https://www.instagram.com/reel/Dgu4Ct_zLIA/",
+  "story_id": "18139585897775764",
+  "fb_id": "1526945442612103",
+  "published_at": "2026-12-09T15:14:00.053519+00:00"
  },
  {
   "id": "2026-12-09-carousel",
