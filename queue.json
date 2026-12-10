@@ -3292,9 +3292,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "UK to the EU with a pet? Your animal health certificate is valid for entry into the EU for 10 days after your vet issues it, then 4 months for onward travel and your return. Step-by-step kit: https://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post"
+  "fb_caption": "UK to the EU with a pet? Your animal health certificate is valid for entry into the EU for 10 days after your vet issues it, then 4 months for onward travel and your return. Step-by-step kit: https://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1983984165903509",
+  "published_at": "2026-12-10T21:01:12.821978+00:00"
  },
  {
   "id": "2026-12-10-reel-B",
