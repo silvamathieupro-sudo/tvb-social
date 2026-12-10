@@ -3166,10 +3166,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Joining your spouse in Germany? The usual language requirement is A1, basic German, not B1 or C1. Some exceptions apply, for example when your spouse holds an EU Blue Card.\n\nSend this to your partner.\n\nLink in bio\n\n#germanyvisa #familyreunion #spousevisa #goetheA1",
-  "fb_caption": "Joining your spouse in Germany? The usual language requirement is A1, basic German, not B1 or C1. Some exceptions apply, for example when your spouse holds an EU Blue Card.\n\nSend this to your partner.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanyvisa #familyreunion #spousevisa #goetheA1"
+  "fb_caption": "Joining your spouse in Germany? The usual language requirement is A1, basic German, not B1 or C1. Some exceptions apply, for example when your spouse holds an EU Blue Card.\n\nSend this to your partner.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#germanyvisa #familyreunion #spousevisa #goetheA1",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18234383857328748",
+  "permalink": "https://www.instagram.com/reel/DgxNo53o6VC/",
+  "story_id": "18232671355340772",
+  "fb_id": "1481807079963078",
+  "published_at": "2026-12-10T13:01:12.362184+00:00"
  },
  {
   "id": "2026-12-10-scholar-reel",
