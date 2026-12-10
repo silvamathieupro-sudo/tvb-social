@@ -3192,10 +3192,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "You don't need Chinese for the Chinese Government Scholarship. HSK is for Chinese-taught programs; English-taught master's and PhD applicants show IELTS or TOEFL as their university asks.\n\nSend this to a friend.\n\nLink in bio\n\n#chinesegovernmentscholarship #cscscholarship #studyinchina #fullyfundedscholarship",
-  "fb_caption": "You don't need Chinese for the Chinese Government Scholarship. HSK is for Chinese-taught programs; English-taught master's and PhD applicants show IELTS or TOEFL as their university asks.\n\nSend this to a friend.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#chinesegovernmentscholarship #cscscholarship #studyinchina #fullyfundedscholarship"
+  "fb_caption": "You don't need Chinese for the Chinese Government Scholarship. HSK is for Chinese-taught programs; English-taught master's and PhD applicants show IELTS or TOEFL as their university asks.\n\nSend this to a friend.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#chinesegovernmentscholarship #cscscholarship #studyinchina #fullyfundedscholarship",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18111532940461286",
+  "permalink": "https://www.instagram.com/reel/DgxbYHwQNtZ/",
+  "story_id": "18108370013016829",
+  "fb_id": "2541494819706766",
+  "published_at": "2026-12-10T15:01:14.458885+00:00"
  },
  {
   "id": "2026-12-10-carousel",
