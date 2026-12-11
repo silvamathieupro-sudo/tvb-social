@@ -3359,10 +3359,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Quick quiz: how many statements does Gates Cambridge want? One Gates Cambridge statement. PhD applicants also add a research proposal, and someone writes a Gates Cambridge reference.\n\nSave this for your application.\n\nLink in bio\n\n#gatescambridge #cambridge #fullyfundedscholarship #phdlife",
-  "fb_caption": "Quick quiz: how many statements does Gates Cambridge want? One Gates Cambridge statement. PhD applicants also add a research proposal, and someone writes a Gates Cambridge reference.\n\nSave this for your application.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#gatescambridge #cambridge #fullyfundedscholarship #phdlife"
+  "fb_caption": "Quick quiz: how many statements does Gates Cambridge want? One Gates Cambridge statement. PhD applicants also add a research proposal, and someone writes a Gates Cambridge reference.\n\nSave this for your application.\n\nhttps://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#gatescambridge #cambridge #fullyfundedscholarship #phdlife",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18063392705562323",
+  "permalink": "https://www.instagram.com/reel/Dg0AK8fCjBL/",
+  "story_id": "17924498328242796",
+  "fb_id": "1810794066817229",
+  "published_at": "2026-12-11T15:01:12.939277+00:00"
  },
  {
   "id": "2026-12-11-carousel",
