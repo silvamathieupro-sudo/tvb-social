@@ -3390,7 +3390,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Irish citizenship by naturalisation checklist: identity proofs worth 150 points, residence proofs for every year claimed, certified copies with the certification form, and an online application.\n\nSave this and tick it off.\n\nLink in bio\n\n#irishcitizenship #irelandnaturalisation #movetoireland #irishimmigration",
   "fb_caption": "Irish citizenship by naturalisation checklist: identity proofs worth 150 points, residence proofs for every year claimed, certified copies with the certification form, and an online application.\n\nSave this and tick it off.\n\nhttps://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#irishcitizenship #irelandnaturalisation #movetoireland #irishimmigration",
@@ -3401,7 +3401,15 @@
    "Also check: 3, five years reckonable residence. 4, copies properly certified. 5, certification form uploaded.",
    "6, How to apply: online portal. Apply through the Online Form Portal; the Minister keeps full discretion.",
    "Ireland Naturalisation Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18133736476900976",
+  "permalink": "https://www.instagram.com/p/Dg0N7uUDBbz/",
+  "fb_id": "1257088404148096_122133654447402806",
+  "published_at": "2026-12-11T17:01:10.045232+00:00"
  },
  {
   "id": "2026-12-11-paws-reel",
