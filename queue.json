@@ -3422,9 +3422,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Cats vs dogs for EU travel: both need a microchip, a rabies vaccine and a health certificate, but dogs also need tapeworm treatment before Ireland, Finland, Malta or Norway. Step-by-step kit: https://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post"
+  "fb_caption": "Cats vs dogs for EU travel: both need a microchip, a rabies vaccine and a health certificate, but dogs also need tapeworm treatment before Ireland, Finland, Malta or Norway. Step-by-step kit: https://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2111087369556221",
+  "published_at": "2026-12-11T21:01:11.894460+00:00"
  },
  {
   "id": "2026-12-11-reel-B",
