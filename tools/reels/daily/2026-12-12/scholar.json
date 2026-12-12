@@ -1,0 +1,9 @@
+{"brand":"scholar","out":"out/2026-12-12/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Master's level, per month","text":"Asia's top scholarships, ranked by stipend","emph":["stipend"],
+  "say":"Asian scholarships, ranked by monthly stipend."},
+ {"type":"point","title":"Monthly stipend, master's level","rows":[["#1 GKS","KRW 1.38M, about €960"],["#2 MEXT","¥144,000, about €820"],["#3 CSC","CNY 3,000, about €410"]],
+  "reveal":["Two,","Three,"],
+  "say":"Number one, Korea's GKS: about €960 a month. Two, Japan's MEXT: about €820. Three, China's CSC: about €410.",
+  "tts":"Number one, Korea's G K S: about nine hundred and sixty euros a month. Two, Japan's MEXT: about eight hundred and twenty. Three, China's C S C: about four hundred and ten."},
+ {"type":"cta","kit":"MEXT Embassy Recommendation Kit","say":"The MEXT kit is at scholardossier.com"}
+]}

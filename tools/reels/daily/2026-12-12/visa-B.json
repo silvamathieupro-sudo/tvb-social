@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-12/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #25","text":"The UK Global Talent visa","emph":["Global","Talent"],
+  "say":"Visa of the day: the UK Global Talent visa."},
+ {"type":"stat","eyebrow":"Cost to apply","value":"£766","label":"£561 endorsement + £205 visa, for up to 5 years at a time",
+  "say":"It is for leaders and rising leaders in research, arts and digital tech. Applying costs £766, for up to five years at a time.",
+  "tts":"It is for leaders and rising leaders in research, arts and digital tech. Applying costs seven hundred and sixty six pounds, for up to five years at a time."},
+ {"type":"cta","kit":"UK Global Talent Visa Kit","say":"UK Global Talent Visa Kit at getvisablueprint.com"}
+]}

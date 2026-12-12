@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-12/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Ireland Join Family visa","text":"Joining your spouse in Ireland: the timeline","emph":["timeline"],
+  "say":"Joining your Irish spouse? Here is the timeline."},
+ {"type":"timeline","title":"Spouse of an Irish citizen","items":[["Apply","Online, for a long stay D visa"],["Fee","None for spouses of Irish citizens"],["Target","A decision within 6 months"],["Arrive","Register with immigration"]],
+  "reveal":["spouse,","target","land,"],
+  "say":"Apply online for a long stay D visa. As a spouse, you pay no visa fee. The target is a decision within six months. Once you land, register with immigration."},
+ {"type":"cta","kit":"Ireland Join Family Visa Kit","say":"The Ireland Join Family Kit is at getvisablueprint.com"}
+]}

@@ -1,0 +1,57 @@
+{
+ "brand": "visa",
+ "out_dir": "out/2026-12-12",
+ "prefix": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "The checklist",
+   "title": "Germany freelance visa documents",
+   "emph": [
+    "freelance"
+   ],
+   "sub": "From an official German mission checklist. Swipe and save."
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Your freelance plan",
+   "fact": "Letters of intent",
+   "body": "A detailed description of your planned freelance work, backed by fee contracts or letters of intent from clients."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Your background",
+   "fact": "CV + proof",
+   "body": "Your CV and proof of qualifications: degree, training or experience certificates, reference letters."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Money",
+   "fact": "Capital + forecast",
+   "body": "Proof of available capital and a revenue forecast for the business."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "title": "Health cover",
+   "fact": "Health insurance",
+   "body": "The checklist asks for proof of health insurance. The German Embassy in Bern notes the self-employed generally need private cover."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "title": "Aged 45 or over?",
+   "fact": "Pension proof",
+   "body": "Show adequate retirement provision. The India mission's checklist asks for a €1,280.06 monthly pension at 67, or €187,682 in assets."
+  },
+  {
+   "type": "cta",
+   "kit": "Germany Freelance Visa Kit",
+   "rows": [],
+   "line": "Link in bio"
+  }
+ ]
+}

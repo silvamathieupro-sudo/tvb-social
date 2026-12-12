@@ -1,0 +1,9 @@
+{"brand":"paws","out":"out/2026-12-12/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"UK to Australia","text":"3 steps for UK pets moving to Australia","emph":["3","steps"],
+  "say":"UK to Australia with a pet? Three steps."},
+ {"type":"point","title":"UK pets to Australia","rows":[["1","Rabies vaccine, then the RNATT blood test"],["2","Import permit and a quarantine booking"],["3","UK identity check: minimum quarantine 10 days, not 30"]],
+  "reveal":["Two:","Three:"],
+  "say":"One: rabies vaccine, then the RNATT blood test. Two: import permit and quarantine booking. Three: a UK identity check cuts the minimum quarantine from thirty days to ten.",
+  "tts":"One: rabies vaccine, then the R N A T T blood test. Two: import permit and quarantine booking. Three: a UK identity check cuts the minimum quarantine from thirty days to ten."},
+ {"type":"cta","kit":"UK to Australia Kit","say":"UK to Australia Kit at clearedpaws.com"}
+]}

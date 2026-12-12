@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="Scholar Dossier">
+<rect width="140" height="140" rx="30" fill="#1E3557"/>
+<g transform="translate(14 15) scale(1.12)">
+  <path fill="#FFFFFF" d="M8 30a7 7 0 0 1 7-7h22l9 9h39a7 7 0 0 1 7 7v40a7 7 0 0 1-7 7H15a7 7 0 0 1-7-7z"/>
+  <rect fill="#1E3557" x="20" y="48" width="42" height="6" rx="3"/>
+  <rect fill="#1E3557" x="20" y="60" width="34" height="6" rx="3"/>
+  <rect fill="#1E3557" x="20" y="72" width="26" height="6" rx="3"/>
+  <path fill="#D8962B" d="M68 12h14v40l-7-6-7 6z"/>
+</g>
+</svg>
