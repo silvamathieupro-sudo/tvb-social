@@ -1,0 +1,8 @@
+{"brand":"scholar","out":"out/2026-12-13/scholar-reel.mp4","scenes":[
+ {"type":"hook","style":"bold","eyebrow":"Recommendation letters","text":"Recommendation letters: don't do this","emph":["don't"],
+  "say":"Recommendation letters: don't make this mistake."},
+ {"type":"compare","title":"Choosing a Rhodes referee","bad":["Mistake","A family friend who knows you well"],"good":["Better","Someone who taught or supervised you, briefed with your CV and transcript"],
+  "reveal":"Instead,",
+  "say":"Rhodes says referees should not normally be friends, peers or relatives. Instead, pick someone who taught or supervised you, and send them your CV and transcript."},
+ {"type":"cta","kit":"Rhodes Scholarship Kit","say":"The Rhodes Scholarship Kit is at scholardossier.com"}
+]}

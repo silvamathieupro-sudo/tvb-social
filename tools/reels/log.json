@@ -60,8 +60,27 @@
    "paws": "UK to Australia, 3 étapes (kits/uk-to-australia)",
    "scholar": "GKS > MEXT > CSC par allocation mensuelle, taux BCE du 10/12 ; kit GKS absent du site, CTA vers kits/mext-embassy",
    "pin_planned": "paws (346 mod 3 = 1)",
+   "shorts": [
+    "sHczfxeFBYg",
+    "99Hc-aPQDCM",
+    "ZcG1O6au1MQ",
+    "MLpfkQ7cGEc"
+   ],
+   "pin": "892909063660780408"
+  },
+  "2026-12-13": {
+   "reel-A": "France student visa 3 étapes (student-visa-kit)",
+   "reel-B": "Visa of the Day #26 K-1, 90 jours (usa/k1-fiance-visa-kit)",
+   "carousel": "DAFT, exigences IND (netherlands/daft-visa-kit)",
+   "paws": "USA vers NZ, chats, compte à rebours (kits/usa-to-new-zealand)",
+   "scholar": "Lettres de recommandation Rhodes, erreur vs bon (kits/rhodes)",
+   "pin": "dimanche, pas d'épingle",
    "shorts": [],
-   "pin": null
+   "ig_12": {
+    "reel-A": "Dg2XWFDz7W2",
+    "scholar-reel": "Dg2lDXahQLM",
+    "carousel": "Dg2ywMyDmPG"
+   }
   }
  }
 }

@@ -1,0 +1,57 @@
+{
+ "brand": "visa",
+ "out_dir": "out/2026-12-13",
+ "prefix": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "The checklist",
+   "title": "Netherlands DAFT visa: what the IND asks for",
+   "emph": [
+    "DAFT"
+   ],
+   "sub": "First application under the Dutch-American Friendship Treaty. Swipe and save."
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "Nationality",
+   "fact": "US citizens",
+   "body": "The treaty route is open to US nationals (a similar treaty covers Japanese nationals). Your passport is the starting point."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Investment",
+   "fact": "€4,500 minimum",
+   "body": "For most business forms, the IND requires a minimum investment of €4,500 in your business."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "The right form",
+   "fact": "9531 or 7524",
+   "body": "The IND lists two forms for this permit: 9531 (admission and residence) and 7524 (purpose of residence). Check which one fits your situation."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "title": "After approval",
+   "fact": "6 months",
+   "body": "Register with the Chamber of Commerce (KVK) and make the investment within 6 months of the decision letter date, or the IND may revoke your permit."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "title": "Extensions",
+   "fact": "Annual accounts",
+   "body": "To extend a treaty permit, the IND asks for the annual accounts and a balance sheet or income statement."
+  },
+  {
+   "type": "cta",
+   "kit": "Netherlands DAFT Visa Kit",
+   "rows": [],
+   "line": "Link in bio"
+  }
+ ]
+}

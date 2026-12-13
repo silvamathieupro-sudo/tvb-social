@@ -1,0 +1,9 @@
+{"brand":"visa","out":"out/2026-12-13/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"France student visa","text":"3 steps before your French student visa","emph":["3","steps"],
+  "say":"Studying in France? Three visa steps."},
+ {"type":"point","title":"Student visa for France","rows":[["1","Études en France countries: apply on that platform first"],["2","Request your VLS-TS student visa"],["3","Validate it online within 3 months of arrival"]],
+  "reveal":["Two:","Three:"],
+  "say":"One: in the 46 Études en France countries, apply through that platform first. Two: request your VLS-TS student visa. Three: validate it online within three months of arriving.",
+  "tts":"One: in the forty six Études en France countries, apply through that platform first. Two: request your V L S T S student visa. Three: validate it online within three months of arriving."},
+ {"type":"cta","kit":"French Student Visa Kit","say":"The French Student Visa Kit is at getvisablueprint.com"}
+]}

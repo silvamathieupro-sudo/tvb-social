@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-13/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #26","text":"The US K-1 fiancé(e) visa","emph":["K-1"],
+  "say":"Visa of the day: the US K-1 fiancé visa."},
+ {"type":"stat","eyebrow":"After entry","value":"90 days","label":"to marry your U.S. citizen fiancé(e). K-1 status cannot be extended.",
+  "say":"It lets the fiancé of a U.S. citizen enter to marry. You have 90 days after entry to marry, and K-1 status cannot be extended.",
+  "tts":"It lets the fiancé of a U.S. citizen enter to marry. You have ninety days after entry to marry, and K one status cannot be extended."},
+ {"type":"cta","kit":"USA K-1 Fiancé(e) Visa Kit","say":"USA K-1 Fiancé Visa Kit at getvisablueprint.com","tts":"USA K one Fiancé Visa Kit at getvisablueprint.com"}
+]}

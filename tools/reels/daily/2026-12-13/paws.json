@@ -1,0 +1,9 @@
+{"brand":"paws","out":"out/2026-12-13/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to New Zealand","text":"Your cat's countdown to New Zealand","emph":["countdown"],
+  "say":"US cat moving to New Zealand? The countdown."},
+ {"type":"timeline","title":"US cats to New Zealand","items":[["6 to 12 months before","Primary rabies vaccine"],["3+ months before","RNATT blood test, 0.5 IU/ml or more"],["2 days before","Final vet exam"],["On arrival","At least 10 days of quarantine"]],
+  "reveal":["least","Two","Then"],
+  "say":"Primary rabies vaccine six to twelve months out. At least three months before, the RNATT blood test. Two days before, the final vet exam. Then at least ten days of quarantine.",
+  "tts":"Primary rabies vaccine six to twelve months out. At least three months before, the R N A T T blood test. Two days before, the final vet exam. Then at least ten days of quarantine."},
+ {"type":"cta","kit":"USA to New Zealand Kit","say":"USA to New Zealand Kit at clearedpaws.com"}
+]}
