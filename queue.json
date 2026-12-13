@@ -3686,9 +3686,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving your cat from the US to New Zealand? The official countdown.\n\n6 to 12 months before travel: primary rabies vaccine (after the microchip).\nAt least 3 months before: RNATT blood test, result 0.5 IU/ml or more.\n2 days before: final vet exam.\nOn arrival: at least 10 days of quarantine in an MPI-approved facility.\n\nThe US mainland is a Category 3 country for New Zealand. Save this and start early.\n\nhttps://clearedpaws.com/kits/usa-to-new-zealand?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToNewZealand #CatsOfInstagram"
+  "fb_caption": "Moving your cat from the US to New Zealand? The official countdown.\n\n6 to 12 months before travel: primary rabies vaccine (after the microchip).\nAt least 3 months before: RNATT blood test, result 0.5 IU/ml or more.\n2 days before: final vet exam.\nOn arrival: at least 10 days of quarantine in an MPI-approved facility.\n\nThe US mainland is a Category 3 country for New Zealand. Save this and start early.\n\nhttps://clearedpaws.com/kits/usa-to-new-zealand?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToNewZealand #CatsOfInstagram",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1203127892377525",
+  "published_at": "2026-12-13T21:01:15.017837+00:00"
  },
  {
   "id": "2026-12-13-reel-B",
