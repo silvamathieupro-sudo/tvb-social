@@ -3857,9 +3857,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Quick quiz for dog owners: when does the tapeworm treatment for Finland, Ireland, Malta or Norway have to happen?\n\nAnswer: a vet must give it no less than 24 hours and no more than 5 days (120 hours) before you arrive, and record it in the animal health certificate or pet passport (gov.uk). Treated at 1pm on Monday? You can arrive after 1pm on Tuesday, but not after 1pm on Saturday.\n\nSave this before you book the vet.\n\nhttps://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #DogTravel #TravelWithDogs"
+  "fb_caption": "Quick quiz for dog owners: when does the tapeworm treatment for Finland, Ireland, Malta or Norway have to happen?\n\nAnswer: a vet must give it no less than 24 hours and no more than 5 days (120 hours) before you arrive, and record it in the animal health certificate or pet passport (gov.uk). Treated at 1pm on Monday? You can arrive after 1pm on Tuesday, but not after 1pm on Saturday.\n\nSave this before you book the vet.\n\nhttps://clearedpaws.com/kits/uk-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #DogTravel #TravelWithDogs",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2558843437933965",
+  "published_at": "2026-12-14T21:01:18.714073+00:00"
  },
  {
   "id": "2026-12-14-reel-B",
