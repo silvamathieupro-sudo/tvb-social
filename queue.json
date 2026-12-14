@@ -3825,7 +3825,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Scholarship deadlines in January 2027, checked on the official sites today.\n\n1. Gates Cambridge: 6 January 2027 for courses with a January funding deadline (11:59pm UK time)\n2. Oxford and Clarendon: apply by your course's December or January deadline to be considered automatically\n3. Stipendium Hungaricum 2027/2028: 15 January 2027, 2 p.m. CET\n4. Türkiye Bursları: the general application period runs 10 January to 20 February\n\nSave this and send it to a friend who is still deciding. Link in bio.\n\n#ScholarshipDeadlines #GatesCambridge #StipendiumHungaricum #TurkiyeBurslari",
   "fb_caption": "Scholarship deadlines in January 2027, checked on the official sites today.\n\n1. Gates Cambridge: 6 January 2027 for courses with a January funding deadline (11:59pm UK time)\n2. Oxford and Clarendon: apply by your course's December or January deadline to be considered automatically\n3. Stipendium Hungaricum 2027/2028: 15 January 2027, 2 p.m. CET\n4. Türkiye Bursları: the general application period runs 10 January to 20 February\n\nSave this and send it to a friend who is still deciding. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ScholarshipDeadlines #GatesCambridge #StipendiumHungaricum #TurkiyeBurslari",
@@ -3836,7 +3836,15 @@
    "3, Stipendium Hungaricum: 15 Jan 2027. Deadline for 2027/2028 applications: 15 January 2027, 2 p.m. Central European Time.",
    "4, Türkiye Bursları: Opens 10 Jan. The general application period runs 10 January to 20 February. Start your documents now.",
    "Türkiye Bursları Kit. Link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18039873896887549",
+  "permalink": "https://www.instagram.com/p/Dg8KEeRjjHL/",
+  "fb_id": "1513418011847330_122118545313544487",
+  "published_at": "2026-12-14T19:01:13.713328+00:00"
  },
  {
   "id": "2026-12-14-paws-reel",
