@@ -3753,10 +3753,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "The Oxford funding number nobody tells you: just over 45% of new grad students got full or partial funding (2023-24).\n\nFor most Oxford scholarships, including Clarendon, you do not fill in a separate form. You are considered automatically if you apply to your course by its December or January deadline. Miss that deadline and you miss most of the funding.\n\nSave this and send it to a friend applying to Oxford. Link in bio.\n\n#OxfordUniversity #ClarendonScholarship #FullyFunded #GradSchool",
-  "fb_caption": "The Oxford funding number nobody tells you: just over 45% of new grad students got full or partial funding (2023-24).\n\nFor most Oxford scholarships, including Clarendon, you do not fill in a separate form. You are considered automatically if you apply to your course by its December or January deadline. Miss that deadline and you miss most of the funding.\n\nSave this and send it to a friend applying to Oxford. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#OxfordUniversity #ClarendonScholarship #FullyFunded #GradSchool"
+  "fb_caption": "The Oxford funding number nobody tells you: just over 45% of new grad students got full or partial funding (2023-24).\n\nFor most Oxford scholarships, including Clarendon, you do not fill in a separate form. You are considered automatically if you apply to your course by its December or January deadline. Miss that deadline and you miss most of the funding.\n\nSave this and send it to a friend applying to Oxford. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#OxfordUniversity #ClarendonScholarship #FullyFunded #GradSchool",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "17921307810469629",
+  "permalink": "https://www.instagram.com/reel/Dg7ukpsgJkE/",
+  "story_id": "17995101789092705",
+  "fb_id": "2657317541344239",
+  "published_at": "2026-12-14T15:01:21.336867+00:00"
  },
  {
   "id": "2026-12-14-carousel",
