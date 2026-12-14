@@ -1,0 +1,10 @@
+{"brand":"visa","out_dir":"out/2026-12-14","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"Form I-751: the marriage evidence USCIS lists","emph":["I-751"],"sub":"Removing conditions on a marriage green card. Swipe and save."},
+ {"type":"item","n":1,"title":"File on time","fact":"90-day window","body":"A joint I-751 is filed in the 90 days immediately before the second anniversary of your conditional residence."},
+ {"type":"item","n":2,"title":"Joint property","fact":"Shared ownership","body":"Documents showing joint ownership of property, such as a deed or mortgage in both names."},
+ {"type":"item","n":3,"title":"A shared home","fact":"Joint lease","body":"A lease showing joint tenancy of a common residence."},
+ {"type":"item","n":4,"title":"Shared money","fact":"Commingled finances","body":"Documents showing commingling of financial resources, such as joint accounts and joint tax returns."},
+ {"type":"item","n":5,"title":"Children","fact":"Birth certificates","body":"Birth certificates of children born to the marriage, if you have any."},
+ {"type":"item","n":6,"title":"People who know you","fact":"Affidavits","body":"Affidavits from third parties who know your marriage is genuine, backed by other evidence."},
+ {"type":"cta","kit":"USA Removal of Conditions Kit (I-751)","rows":[],"line":"Link in bio"}
+]}

@@ -1,0 +1,8 @@
+{"brand":"scholar","out_dir":"out/2026-12-14","prefix":"scholar-carousel","slides":[
+ {"type":"cover","eyebrow":"Scholarship radar","title":"Scholarship deadlines in January 2027","emph":["January"],"sub":"Checked on the official sites on 14 December 2026. Swipe and save."},
+ {"type":"item","n":1,"title":"Gates Cambridge","fact":"6 Jan 2027","body":"For courses with a January funding deadline (others closed on 8 December 2026). 11:59pm UK time. Check your course in the Cambridge Course Directory."},
+ {"type":"item","n":2,"title":"Oxford and Clarendon","fact":"Dec or Jan deadline","body":"Apply to your course by its December or January deadline and you are automatically considered for Clarendon. No separate form."},
+ {"type":"item","n":3,"title":"Stipendium Hungaricum","fact":"15 Jan 2027","body":"Deadline for 2027/2028 applications: 15 January 2027, 2 p.m. Central European Time."},
+ {"type":"item","n":4,"title":"Türkiye Bursları","fact":"Opens 10 Jan","body":"The general application period runs 10 January to 20 February. Start your documents now."},
+ {"type":"cta","kit":"Türkiye Bursları Kit","rows":[],"line":"Link in bio"}
+]}

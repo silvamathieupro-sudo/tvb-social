@@ -1,0 +1,9 @@
+{"brand":"paws","out":"out/2026-12-14/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"UK to EU","text":"Quick quiz: the tapeworm treatment window","emph":["tapeworm"],
+  "say":"Quick quiz for dog owners heading to Ireland."},
+ {"type":"quiz","question":"Dogs going to Finland, Ireland, Malta or Norway need tapeworm treatment:","options":["Up to 30 days before","24 to 120 hours before","At the border"],"answer":1,
+  "reveal":"Answer:",
+  "say":"Your dog needs tapeworm treatment before Finland, Ireland, Malta or Norway. When? Answer: 24 to 120 hours before you arrive.",
+  "tts":"Your dog needs tapeworm treatment before Finland, Ireland, Malta or Norway. When? Answer: twenty four to one hundred and twenty hours before you arrive."},
+ {"type":"cta","kit":"UK to EU Kit","say":"The UK to EU Kit is at clearedpaws.com"}
+]}

@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-14/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #27","text":"Canada's Super Visa","emph":["Super","Visa"],
+  "say":"Visa of the day: Canada's Super Visa."},
+ {"type":"stat","eyebrow":"Per entry","value":"5 years","label":"for parents and grandparents of Canadians, with at least $100,000 of health insurance",
+  "say":"It is for parents and grandparents of Canadian citizens and permanent residents. They can stay up to five years per entry, with at least $100,000 of health insurance.",
+  "tts":"It is for parents and grandparents of Canadian citizens and permanent residents. They can stay up to five years per entry, with at least one hundred thousand dollars of health insurance."},
+ {"type":"cta","kit":"Canada Super Visa Kit","say":"Canada Super Visa Kit at getvisablueprint.com"}
+]}

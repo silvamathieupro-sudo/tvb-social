@@ -22,7 +22,7 @@ message = daily/message_template.txt avec {DATE} remplacé. Vérifier d'abord av
 Feuille https://claude.ai/artifact/X2kYkbQ6KHMdNJPJgqqhbD (lecture seule) via Claude_Docs read :
 ref node e623646a-6a4d, container project X2kYkbQ6KHMdNJPJgqqhbD, engine workbook,
 payload readCells sheet « Plan 30 jours » A1:L91 et « Séries et carrousels » A1:I75.
-Le plan s'arrête au 17/12/2026. Renouvellement (le 14/12) : écrire plan/plan_30j.json et plan/extra_30j.json pour le 18/12 au 16/01,
+Plan 18/12/2026-16/01/2027 dans plan/plan_30j.json et plan/extra_30j.json (créé le 14/12, rotation des kits, angle choisi le jour même). Prochain renouvellement le 13/01/2027 : écrire plan/plan_30j.json et plan/extra_30j.json pour le 17/01 au 15/02,
 même structure (3 comptes par jour ; formats en rotation : classement, chiffre-choc, liste, quiz, erreur-vs-bon, mythe, compte-à-rebours ;
 Visa of the Day #31 et suivants ; carrousels The checklist chaque jour ; Scholarship radar lundi et jeudi), kits pris dans les sitemaps
 (getvisablueprint.com/sitemap.xml, clearedpaws.com/sitemap.xml, scholardossier.com/sitemap.xml). Ne pas écrire dans la feuille.

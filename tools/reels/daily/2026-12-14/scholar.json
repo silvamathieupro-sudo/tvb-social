@@ -1,0 +1,8 @@
+{"brand":"scholar","out":"out/2026-12-14/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Oxford funding","text":"The Oxford funding number nobody tells you","emph":["number"],
+  "say":"The Oxford funding number nobody tells you."},
+ {"type":"stat","eyebrow":"New grad students, 2023-24","value":"45%+","label":"got full or partial funding. Apply by your course's December or January deadline.",
+  "say":"In 2023-24, just over 45% of new Oxford graduate students got full or partial funding. Apply by your course's December or January deadline.",
+  "tts":"In twenty twenty three, twenty four, just over forty five percent of new Oxford graduate students got full or partial funding. Apply by your course's December or January deadline."},
+ {"type":"cta","kit":"Oxford Graduate Study and Clarendon Kit","say":"The Oxford and Clarendon Kit is at scholardossier.com"}
+]}
