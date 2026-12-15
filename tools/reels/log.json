@@ -105,5 +105,43 @@
    },
    "plan": "plan 18/12-16/01 écrit dans plan/"
   }
+ },
+ "2026-12-15": {
+  "reel-A": {
+   "sujet": "Italie visa nomade numérique : revenu minimum 24 789 €/an (3x seuil d'exonération santé)",
+   "source": "consnewyork.esteri.it (chiffre 2024)",
+   "kit": "https://getvisablueprint.com/italy/digital-nomad-visa-kit"
+  },
+  "reel-B": {
+   "sujet": "Visa of the Day #28 : Ireland Join Family, frais 0 € pour conjoints de citoyens irlandais (60/100 € sinon)",
+   "source": "irishimmigration.ie (fees, join family visa)",
+   "kit": "https://getvisablueprint.com/ireland/join-family-visa-kit",
+   "news": "aucune nouvelle officielle < 48 h (HC 791 du 10/12 hors fenêtre)"
+  },
+  "carousel": {
+   "sujet": "Checklist Canada citizenship by descent (preuve de citoyenneté, 9 slides)",
+   "source": "canada.ca proof-citizenship/apply (modifié 2026-07-17), about (75 $), backgrounder Bill C-3",
+   "kit": "https://getvisablueprint.com/canada/citizenship-by-descent-kit"
+  },
+  "paws": {
+   "sujet": "Mythe USA -> Australie : groupe 3, quarantaine 10 jours avec contrôle USDA (30 sans)",
+   "source": "agriculture.gov.au (guide groupe 3, stakeholder response, fiche DAFF USA mars 2025)",
+   "kit": "https://clearedpaws.com/kits/usa-to-australia"
+  },
+  "scholar": {
+   "sujet": "Australia Awards : dernière fenêtre 1 fév. - 30 avril 2026, pas d'évaluation au fil de l'eau ; prochaines dates non publiées",
+   "source": "dfat.gov.au FAQ, oasis.dfat.gov.au",
+   "kit": "https://scholardossier.com/kits/australia-awards",
+   "ecart_plan": "compte-à-rebours sans date future officielle : présenté comme calendrier de la dernière session"
+  },
+  "queue_commit": "64702aa",
+  "shorts": "programmés 09:45 (trig_01J3L62C4ntwCkQvuber4sG5)",
+  "pin": "programmée 11:30 (trig_01T3FFy6vqEC2RTcR9Ks4aaf), paws",
+  "ig_14_permalinks": {
+   "reel-A": "Dg7g0uqz1Rw",
+   "scholar-reel": "Dg7ukpsgJkE",
+   "carousel": "Dg78WAgj5zD",
+   "scholar-carousel": "Dg8KEeRjjHL"
+  }
  }
 }
