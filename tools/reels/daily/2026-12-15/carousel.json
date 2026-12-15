@@ -1,0 +1,11 @@
+{"brand":"visa","out_dir":"out/2026-12-15","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"Canada citizenship by descent: what goes in your proof of citizenship file","emph":["descent"],"sub":"From IRCC's own application page. Swipe and save."},
+ {"type":"item","n":1,"title":"Pick the right application","fact":"Proof of citizenship","body":"You ask IRCC to confirm you are already a citizen and issue a citizenship certificate. Bill C-3 took effect on 15 December 2025 and removed the first-generation limit."},
+ {"type":"item","n":2,"title":"Every generation","fact":"Parent, grandparent and up","body":"IRCC wants authentic, reliable and verifiable documents for every generation between you and your Canadian ancestor."},
+ {"type":"item","n":3,"title":"Original authority","fact":"No third-party records alone","body":"Documents must come from the authority that issued them, such as a provincial birth certificate or a citizenship certificate."},
+ {"type":"item","n":4,"title":"Missing a record?","fact":"Explain it in writing","body":"If you cannot get an original document, explain why in writing and include proof that you tried."},
+ {"type":"item","n":5,"title":"Copies and translations","fact":"Colour, clear, translated","body":"Send clear colour copies. Anything not in English or French needs a translation plus the translator's affidavit. Family members cannot translate."},
+ {"type":"item","n":6,"title":"The fee","fact":"$75 per person","body":"Pay online. There is no refund once processing starts. Online applicants have 60 days to submit once they start."},
+ {"type":"item","n":7,"title":"Born on or after 15 Dec 2025?","fact":"1,095 days","body":"Your Canadian parent born abroad must have spent 1,095 days in Canada before your birth to pass on citizenship."},
+ {"type":"cta","kit":"Canada Citizenship by Descent Kit","rows":[],"line":"Link in bio"}
+]}

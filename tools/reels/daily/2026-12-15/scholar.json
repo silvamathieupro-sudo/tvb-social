@@ -1,0 +1,9 @@
+{"brand":"scholar","out":"out/2026-12-15/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Australia Awards","text":"Australia Awards: your countdown","emph":["countdown"],
+  "say":"Australia Awards: your countdown."},
+ {"type":"timeline","title":"Australia Awards Scholarships","items":[["Now","Check your country is eligible, pick a CRICOS course"],["1 February","The last round opened on OASIS"],["30 April","The last round closed, 2 pm AEST"],["After closing","No rolling review: all assessed together"]],
+  "reveal":["February","April.","rolling"],
+  "say":"Now: check your country is eligible and pick your course. The last round opened on 1 February and closed on 30 April. Applications are not assessed on a rolling basis.",
+  "tts":"Now: check your country is eligible and pick your course. The last round opened on the first of February and closed on the thirtieth of April. Applications are not assessed on a rolling basis."},
+ {"type":"cta","kit":"Australia Awards Kit","say":"The Australia Awards Kit is at scholardossier.com"}
+]}

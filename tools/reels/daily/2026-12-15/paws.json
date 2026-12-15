@@ -1,0 +1,8 @@
+{"brand":"paws","out":"out/2026-12-15/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to Australia","text":"Can US pets even move to Australia?","emph":["even"],
+  "say":"Can US pets even move to Australia? Yes."},
+ {"type":"myth","myth":"US pets face months of quarantine in Australia","fact":"With a USDA identity check, the minimum is 10 days (30 without)","label":"FACT",
+  "reveal":"Fact:",
+  "say":"Myth: US pets face months of quarantine. Fact: the US is a Group 3 country, and with a USDA identity check the minimum quarantine is ten days, not thirty."},
+ {"type":"cta","kit":"USA to Australia Kit","say":"USA to Australia Kit at clearedpaws.com"}
+]}

@@ -1,0 +1,29 @@
+{
+ "brand": "visa",
+ "out": "out/2026-12-15/reel-A.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "Italy digital nomad visa",
+   "text": "The income bar for Italy's digital nomad visa",
+   "emph": [
+    "income",
+    "bar"
+   ],
+   "say": "The income you need for Italy's digital nomad visa."
+  },
+  {
+   "type": "stat",
+   "eyebrow": "Minimum income per year",
+   "value": "€24,789",
+   "label": "3x Italy's healthcare-exemption level (Consulate General in New York)",
+   "say": "It is three times Italy's healthcare-exemption level. The New York consulate puts it at €24,789 a year, for highly skilled workers only.",
+   "tts": "It is three times Italy's healthcare exemption level. The New York consulate puts it at twenty four thousand, seven hundred and eighty nine euros a year, for highly skilled workers only."
+  },
+  {
+   "type": "cta",
+   "kit": "Italy Digital Nomad Visa Kit",
+   "say": "Italy Digital Nomad Visa Kit at getvisablueprint.com"
+  }
+ ]
+}

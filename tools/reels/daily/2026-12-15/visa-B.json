@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-15/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #28","text":"Ireland's Join Family visa","emph":["Join","Family"],
+  "say":"Visa of the day: Ireland's Join Family visa."},
+ {"type":"stat","eyebrow":"Visa fee for spouses","value":"€0","label":"for spouses of Irish citizens with the required documents (normally €60 or €100)",
+  "say":"Visa-required spouses of Irish citizens need a long stay D visa to live in Ireland. The fee: zero for spouses, instead of 60 or 100 euros.",
+  "tts":"Visa required spouses of Irish citizens need a long stay D visa to live in Ireland. The fee: zero for spouses, instead of sixty or one hundred euros."},
+ {"type":"cta","kit":"Ireland Join Family Visa Kit","say":"Ireland Join Family Kit at getvisablueprint.com"}
+]}
