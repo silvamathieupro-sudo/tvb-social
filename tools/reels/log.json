@@ -135,7 +135,12 @@
    "ecart_plan": "compte-à-rebours sans date future officielle : présenté comme calendrier de la dernière session"
   },
   "queue_commit": "64702aa",
-  "shorts": "programmés 09:45 (trig_01J3L62C4ntwCkQvuber4sG5)",
+  "shorts": {
+   "visa-A": "h7yEcBvXe00",
+   "visa-B": "UsvrMuJHm6U",
+   "paws": "jFPa_1m9cgc",
+   "scholar": "DwSQqH8UlUw"
+  },
   "pin": "programmée 11:30 (trig_01T3FFy6vqEC2RTcR9Ks4aaf), paws",
   "ig_14_permalinks": {
    "reel-A": "Dg7g0uqz1Rw",
