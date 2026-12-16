@@ -3973,8 +3973,9 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "error",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Visa of the Day #28: Ireland's Join Family visa, and the fee most spouses never pay.\n\nWho it is for: visa-required family members who want to live in Ireland for more than 3 months with an Irish family member apply for a long stay (Join Family) D visa.\nThe numbers: the standard visa fee is €60 single entry or €100 multi entry, but spouses of Irish citizens are exempt on production of the required documents (Irish Immigration Service).\n\nSend this to someone planning a move to Ireland. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#IrelandVisa #JoinFamilyVisa #SpouseVisa #MovingToIreland"
+  "fb_caption": "Visa of the Day #28: Ireland's Join Family visa, and the fee most spouses never pay.\n\nWho it is for: visa-required family members who want to live in Ireland for more than 3 months with an Irish family member apply for a long stay (Join Family) D visa.\nThe numbers: the standard visa fee is €60 single entry or €100 multi entry, but spouses of Irish citizens are exempt on production of the required documents (Irish Immigration Service).\n\nSend this to someone planning a move to Ireland. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#IrelandVisa #JoinFamilyVisa #SpouseVisa #MovingToIreland",
+  "error": "médias introuvables sur GitHub Pages depuis 3 h"
  }
 ]
