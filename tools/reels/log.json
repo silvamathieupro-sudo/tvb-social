@@ -148,5 +148,37 @@
    "carousel": "Dg78WAgj5zD",
    "scholar-carousel": "Dg8KEeRjjHL"
   }
+ },
+ "2026-12-19": {
+  "reel-A": {
+   "sujet": "Australie : évaluation des compétences valable 3 ans maximum (2 ans pour AITSL)",
+   "source": "AITSL (après l'évaluation), VETASSESS, règle de 2014 (3 ans ou moins)",
+   "kit": "https://getvisablueprint.com/australia/skills-assessment-reference-kit"
+  },
+  "reel-B": {
+   "sujet": "Visa of the Day #32 : Visitor 600 Tourist, 250 AUD hors d'Australie, séjour 3, 6 ou 12 mois",
+   "source": "tarifs Home Affairs au 1er juillet 2026 (relevés par plusieurs sources)",
+   "kit": "https://getvisablueprint.com/australia/visitor-visa-kit",
+   "news": "aucune annonce officielle < 48 h trouvée"
+  },
+  "carousel": {
+   "sujet": "Checklist visa nomade numérique Italie (10 slides)",
+   "source": "consulats d'Italie New York, Washington, Canberra, Toronto, Zagreb",
+   "kit": "https://getvisablueprint.com/italy/digital-nomad-visa-kit"
+  },
+  "paws": {
+   "sujet": "Mythe USA -> Japon : quarantaine de 12 h au plus si les règles sont remplies, 180 jours d'attente avant le départ, préavis de 40 jours",
+   "source": "maff.go.jp/aqs",
+   "kit": "https://clearedpaws.com/kits/usa-to-japan"
+  },
+  "scholar": {
+   "sujet": "Chevening : shortlist mi-février 2027, entretiens mars-avril, documents 7 jours ouvrés avant",
+   "source": "chevening.org (timeline, interviews, references)",
+   "kit": "https://scholardossier.com/kits/chevening-interview"
+  },
+  "queue_commit": "ead0f71",
+  "shorts": "programmés 09:45 (trig_01NgZAwJm4ZeL7fzKuUr3RGH)",
+  "pin": "programmée 11:30, scholar (trig_013KAHRdE8CqnS7cNLznqZhb)",
+  "incident": "16, 17 et 18/12 non produits (tâche du 16/12 livrée le 18/12). 15/12 : 4 réels en erreur « médias introuvables sur GitHub Pages », relancés (scholar 19/12 19:00 UTC IG+FB, reel A 19/12 11:00 UTC FB, reel B 20/12 11:00 UTC FB, paws 20/12 18:00 UTC FB) ; délai porté à 12 h dans publish.py."
  }
 }
