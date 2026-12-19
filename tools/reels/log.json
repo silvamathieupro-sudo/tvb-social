@@ -177,8 +177,14 @@
    "kit": "https://scholardossier.com/kits/chevening-interview"
   },
   "queue_commit": "ead0f71",
-  "shorts": "programmés 09:45 (trig_01NgZAwJm4ZeL7fzKuUr3RGH)",
-  "pin": "programmée 11:30, scholar (trig_013KAHRdE8CqnS7cNLznqZhb)",
+  "shorts": {
+   "visa-A": "8TGHdjXazVg",
+   "visa-B": "UYMd-1IkbEk",
+   "paws": "eaycdPhpRQE",
+   "scholar": "XNrRtf5AdM0",
+   "note": "Brave injoignable à 9:45, publiés à 11:35 après l épingle"
+  },
+  "pin": "892909063660990295 (scholar, Fully Funded Masters Scholarships, lien kits/chevening-interview + UTM vérifié)",
   "incident": "16, 17 et 18/12 non produits (tâche du 16/12 livrée le 18/12). 15/12 : 4 réels en erreur « médias introuvables sur GitHub Pages », relancés (scholar 19/12 19:00 UTC IG+FB, reel A 19/12 11:00 UTC FB, reel B 20/12 11:00 UTC FB, paws 20/12 18:00 UTC FB) ; délai porté à 12 h dans publish.py."
  }
 }
