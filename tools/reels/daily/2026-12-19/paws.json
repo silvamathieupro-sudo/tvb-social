@@ -1,0 +1,9 @@
+{"brand":"paws","out":"out/2026-12-19/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to Japan","text":"Does your pet face 6 months of quarantine in Japan?","emph":["6","months"],
+  "say":"Does your pet face six months of quarantine in Japan?"},
+ {"type":"myth","myth":"Pets from the US sit in Japanese quarantine for 6 months","fact":"Meet the rules and quarantine is within 12 hours. The 180 days are a wait at home","label":"FACT",
+  "reveal":"Fact:",
+  "say":"Myth: six months of quarantine. Fact: meet the rules and it is within twelve hours. The 180 days are a wait after the blood test, done before you fly.",
+  "tts":"Myth: six months of quarantine. Fact: meet the rules and it is within twelve hours. The one hundred and eighty days are a wait after the blood test, done before you fly."},
+ {"type":"cta","kit":"USA to Japan Kit","say":"USA to Japan Kit at clearedpaws.com"}
+]}

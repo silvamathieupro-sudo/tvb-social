@@ -1,0 +1,28 @@
+{
+ "brand": "visa",
+ "out": "out/2026-12-19/reel-B.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "Visa of the Day #32",
+   "text": "Australia's Visitor visa, subclass 600",
+   "emph": [
+    "600"
+   ],
+   "say": "Visa of the day: Australia's Visitor visa, subclass 600."
+  },
+  {
+   "type": "stat",
+   "eyebrow": "Tourist stream, offshore",
+   "value": "AUD 250",
+   "label": "for a stay of 3, 6 or 12 months (from 1 July 2026)",
+   "say": "For tourists, cruises and family visits. Applying from outside Australia costs 250 Australian dollars, for a stay of three, six or twelve months.",
+   "tts": "For tourists, cruises and family visits. Applying from outside Australia costs two hundred and fifty Australian dollars, for a stay of three, six or twelve months."
+  },
+  {
+   "type": "cta",
+   "kit": "Australia Visitor Visa Kit",
+   "say": "Australia Visitor Visa Kit at getvisablueprint.com"
+  }
+ ]
+}

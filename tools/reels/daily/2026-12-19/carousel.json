@@ -1,0 +1,79 @@
+{
+ "brand": "visa",
+ "out_dir": "out/2026-12-19",
+ "prefix": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "The checklist",
+   "title": "Italy digital nomad visa: the documents Italian consulates ask for",
+   "emph": [
+    "digital",
+    "nomad"
+   ],
+   "sub": "From Italian consulate checklists. Lists vary slightly by consulate. Swipe and save."
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "The application form",
+   "fact": "National (type D) visa form",
+   "body": "For a stay over 90 days, the national visa form, plus a passport photo that meets ICAO rules."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Your passport",
+   "fact": "3 months beyond departure",
+   "body": "Valid for at least three months after the date you plan to leave Italy."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Proof of income",
+   "fact": "3x healthcare exemption",
+   "body": "The New York consulate put it at €24,789 a year (its 2024 figure). Other consulates quote about €27,000 to €28,000."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "title": "Health insurance",
+   "fact": "Medical and hospital cover",
+   "body": "Valid in Italy for your whole stay. New York asks for at least €30,000 of cover, and an insurance card alone is not proof."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "title": "Where you will live",
+   "fact": "Proof of accommodation",
+   "body": "A lease, a rental contract or a deed for property in Italy."
+  },
+  {
+   "type": "item",
+   "n": 6,
+   "title": "Work experience",
+   "fact": "6 months minimum",
+   "body": "At least six months of previous experience in the work you will do as a digital nomad or remote worker."
+  },
+  {
+   "type": "item",
+   "n": 7,
+   "title": "Highly qualified work",
+   "fact": "Proof of your profession",
+   "body": "The visa is for highly qualified workers, so consulates ask for proof that your profession qualifies."
+  },
+  {
+   "type": "item",
+   "n": 8,
+   "title": "After you land",
+   "fact": "Permesso di soggiorno",
+   "body": "Once in Italy on the visa, you apply for a residence permit at the local Questura."
+  },
+  {
+   "type": "cta",
+   "kit": "Italy Digital Nomad Visa Kit",
+   "rows": [],
+   "line": "Link in bio"
+  }
+ ]
+}

@@ -208,8 +208,8 @@ def main():
                 item.update(status="error", error=str(e)[:500])
             continue
         if not media_online(item["media"]):
-            if now - when > dt.timedelta(hours=3):
-                item.update(status="error", error="médias introuvables sur GitHub Pages depuis 3 h")
+            if now - when > dt.timedelta(hours=12):
+                item.update(status="error", error="médias introuvables sur GitHub Pages depuis 12 h")
                 changed = True
             else:
                 print(f"[attente] {item['id']} : médias pas encore en ligne")

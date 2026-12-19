@@ -1,0 +1,46 @@
+{
+ "brand": "scholar",
+ "out": "out/2026-12-19/scholar-reel.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "Chevening 2027",
+   "text": "3 Chevening interview dates to know",
+   "emph": [
+    "3"
+   ],
+   "style": "bold",
+   "say": "Three Chevening interview dates to know."
+  },
+  {
+   "type": "point",
+   "title": "Chevening interviews",
+   "rows": [
+    [
+     "Mid-Feb",
+     "Interview shortlist"
+    ],
+    [
+     "Mar to Apr",
+     "Interviews at British embassies"
+    ],
+    [
+     "7 working days",
+     "Before yours: upload ID, degree, 2 references"
+    ]
+   ],
+   "reveal": [
+    "February:",
+    "April:",
+    "Seven"
+   ],
+   "say": "Mid February: the shortlist. March to April: interviews at British embassies. Seven working days before yours: upload your ID, degree certificate and two reference letters.",
+   "tts": "Mid February: the shortlist. March to April: interviews at British embassies. Seven working days before yours: upload your I D, degree certificate and two reference letters."
+  },
+  {
+   "type": "cta",
+   "kit": "Chevening Interview Kit",
+   "say": "The Chevening Interview Kit is at scholardossier.com"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-19/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Australia skills assessment","text":"Your skills assessment has an expiry date","emph":["expiry","date"],
+  "say":"Your Australian skills assessment has an expiry date."},
+ {"type":"stat","eyebrow":"Points-tested visas","value":"3 years","label":"at most, or less if the authority says so. AITSL teacher outcomes: 2 years",
+  "say":"For points-tested visas it counts for three years at most, or less if your assessing authority says so. Teacher assessments from AITSL last two years.",
+  "tts":"For points tested visas it counts for three years at most, or less if your assessing authority says so. Teacher assessments from A I T S L last two years."},
+ {"type":"cta","kit":"Australia Skills Assessment Reference Kit","say":"Skills Assessment Reference Kit at getvisablueprint.com"}
+]}
