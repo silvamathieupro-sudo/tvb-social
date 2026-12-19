@@ -4089,9 +4089,10 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "error",
   "note": "Relance le 19/12 : erreur du 15/12 « médias introuvables sur GitHub Pages », médias vérifiés en ligne le 19/12.",
-  "fb_caption": "Italy's digital nomad visa has an income floor, and it is not a round number: €24,789 a year.\n\nThe rule is three times the minimum level that exempts you from Italian healthcare costs. The Italian Consulate General in New York puts that at €24,789 a year (its 2024 figure), and the visa is only for highly skilled workers. Some consulates quote a slightly different number, so check the one that handles your file.\n\nSave this before you start your paperwork. The Italy Digital Nomad Visa Kit is ready. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ItalyDigitalNomadVisa #DigitalNomadVisa #MoveToItaly #RemoteWork"
+  "fb_caption": "Italy's digital nomad visa has an income floor, and it is not a round number: €24,789 a year.\n\nThe rule is three times the minimum level that exempts you from Italian healthcare costs. The Italian Consulate General in New York puts that at €24,789 a year (its 2024 figure), and the visa is only for highly skilled workers. Some consulates quote a slightly different number, so check the one that handles your file.\n\nSave this before you start your paperwork. The Italy Digital Nomad Visa Kit is ready. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ItalyDigitalNomadVisa #DigitalNomadVisa #MoveToItaly #RemoteWork",
+  "error": "médias introuvables sur GitHub Pages depuis 12 h"
  },
  {
   "id": "2026-12-15-reel-B-relance",
