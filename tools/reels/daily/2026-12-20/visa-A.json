@@ -1,0 +1,9 @@
+{"brand":"visa","out":"out/2026-12-20/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Canada citizenship by descent","text":"How long proof of citizenship takes now","emph":["now"],
+  "say":"How long proof of Canadian citizenship takes now."},
+ {"type":"timeline","title":"IRCC processing estimate","items":[["Jan 2026","10 months"],["Aug 2026","25 months"],["Sep 2026","33 months"],["Dec 2026","About 35 months"]],
+  "reveal":["January:","August:","September:","December:"],
+  "say":"January: ten months. August: twenty five. September: thirty three. December: about thirty five months, since Bill C-3 opened citizenship by descent.",
+  "tts":"January: ten months. August: twenty five. September: thirty three. December: about thirty five months, since Bill C 3 opened citizenship by descent."},
+ {"type":"cta","kit":"Canada Citizenship by Descent Kit","say":"Citizenship by Descent Kit at getvisablueprint.com"}
+]}

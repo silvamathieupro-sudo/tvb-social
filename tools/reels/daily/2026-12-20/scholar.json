@@ -1,0 +1,11 @@
+{"brand":"scholar","out":"out/2026-12-20/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Commonwealth Scholarships","text":"The Commonwealth deadline most applicants miss","emph":["deadline"],
+  "say":"The Commonwealth Scholarship deadline most applicants miss."},
+ {"type":"compare","title":"Commonwealth Master's","vs":"vs",
+  "bad":["Mistake","Applying only to the CSC by its deadline"],
+  "good":["Right","Also apply through your nominating agency, which can close earlier"],
+  "reveal":"Right:",
+  "say":"Mistake: applying only to the CSC by its deadline. Right: also apply through your nominating agency. It can close earlier, and you must meet both.",
+  "tts":"Mistake: applying only to the C S C by its deadline. Right: also apply through your nominating agency. It can close earlier, and you must meet both."},
+ {"type":"cta","kit":"Commonwealth Scholarship Kit","say":"The Commonwealth Scholarship Kit is at scholardossier.com"}
+]}

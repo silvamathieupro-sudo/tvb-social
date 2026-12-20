@@ -4095,7 +4095,7 @@
     "media": [
       "queue/2026-12-19/reel-B.mp4"
     ],
-    "publish_at": "2026-12-20T15:30:00Z",
+    "publish_at": "2026-12-22T11:00:00Z",
     "instagram": false,
     "story": false,
     "facebook": true,
@@ -4126,7 +4126,7 @@
     "media": [
       "queue/2026-12-15/reel-A.mp4"
     ],
-    "publish_at": "2026-12-21T15:30:00Z",
+    "publish_at": "2026-12-23T11:00:00Z",
     "instagram": false,
     "story": false,
     "facebook": true,
@@ -4163,5 +4163,102 @@
     "status": "pending",
     "note": "Relance le 20/12 : le champ media était une chaîne au lieu d'une liste (erreur de Claude depuis le 15/12), le robot testait donc une mauvaise adresse.",
     "fb_caption": "Moving your dog or cat from the US to Australia? It is possible, and quarantine is not months.\n\nThe US is a Group 3 country for Australian pet imports. If a USDA official vet does the identity check at the start, the minimum quarantine at Mickleham, near Melbourne, drops from 30 days to 10 (Australian Department of Agriculture). Rabies vaccination and a rabies blood test (RNATT) are required, and the sample must reach the lab at least 180 days before export.\n\nSave this before you book anything.\n\nhttps://clearedpaws.com/kits/usa-to-australia?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToAustralia #DogsOfAustralia"
+  },
+  {
+    "id": "2026-12-20-reel-A",
+    "account": "tvb",
+    "type": "reel",
+    "media": [
+      "queue/2026-12-20/reel-A.mp4"
+    ],
+    "publish_at": "2026-12-20T13:00:00Z",
+    "instagram": true,
+    "story": true,
+    "facebook": true,
+    "status": "pending",
+    "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+    "caption": "Applying for proof of Canadian citizenship by descent? Expect to wait close to three years.\n\nIRCC's processing estimate for a citizenship certificate was 10 months in January 2026. It reached 25 months in August, 33 months in September, and about 35 months in December, after Bill C-3 removed the first-generation limit and applications surged. The clock only starts once IRCC has a complete application.\n\nSave this and get your file complete the first time. Link in bio.\n\n#CanadianCitizenship #CitizenshipByDescent #BillC3 #LostCanadians",
+    "fb_caption": "Applying for proof of Canadian citizenship by descent? Expect to wait close to three years.\n\nIRCC's processing estimate for a citizenship certificate was 10 months in January 2026. It reached 25 months in August, 33 months in September, and about 35 months in December, after Bill C-3 removed the first-generation limit and applications surged. The clock only starts once IRCC has a complete application.\n\nSave this and get your file complete the first time. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#CanadianCitizenship #CitizenshipByDescent #BillC3 #LostCanadians"
+  },
+  {
+    "id": "2026-12-20-scholar-reel",
+    "account": "scholar",
+    "type": "reel",
+    "media": [
+      "queue/2026-12-20/scholar-reel.mp4"
+    ],
+    "publish_at": "2026-12-20T15:00:00Z",
+    "instagram": true,
+    "story": true,
+    "facebook": true,
+    "status": "pending",
+    "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+    "caption": "Applying for a Commonwealth Master's Scholarship? There are two deadlines, and the earlier one is easy to miss.\n\nThe CSC does not accept direct applications for these scholarships: you apply through a nominating agency in your home country as well as through the CSC's online system. Your agency can set its own, earlier closing date and extra criteria, and you must meet both (Commonwealth Scholarship Commission).\n\nSave this and send it to a friend applying next year. Link in bio.\n\n#CommonwealthScholarship #FullyFunded #StudyInTheUK #Scholarships",
+    "fb_caption": "Applying for a Commonwealth Master's Scholarship? There are two deadlines, and the earlier one is easy to miss.\n\nThe CSC does not accept direct applications for these scholarships: you apply through a nominating agency in your home country as well as through the CSC's online system. Your agency can set its own, earlier closing date and extra criteria, and you must meet both (Commonwealth Scholarship Commission).\n\nSave this and send it to a friend applying next year. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#CommonwealthScholarship #FullyFunded #StudyInTheUK #Scholarships"
+  },
+  {
+    "id": "2026-12-20-carousel",
+    "account": "tvb",
+    "type": "carousel",
+    "media": [
+      "queue/2026-12-20/carousel-01.jpg",
+      "queue/2026-12-20/carousel-02.jpg",
+      "queue/2026-12-20/carousel-03.jpg",
+      "queue/2026-12-20/carousel-04.jpg",
+      "queue/2026-12-20/carousel-05.jpg",
+      "queue/2026-12-20/carousel-06.jpg",
+      "queue/2026-12-20/carousel-07.jpg",
+      "queue/2026-12-20/carousel-08.jpg",
+      "queue/2026-12-20/carousel-09.jpg"
+    ],
+    "publish_at": "2026-12-20T17:00:00Z",
+    "instagram": true,
+    "story": false,
+    "facebook": true,
+    "status": "pending",
+    "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+    "caption": "Italy student visa: the documents Italian consulates ask for when you enrol at a university.\n\n1. National (type D) visa form and an ICAO photo\n2. Passport valid beyond your course (Mumbai: 3 months after the programme)\n3. Universitaly pre-enrolment summary, validated by the university\n4. Declaration of Value or CIMEA statement, if your pre-enrolment asks for it\n5. Proof of financial means, plus funds to fly home\n6. Proof of accommodation in Italy\n7. The cut-off: 30 November 2026 for 2026/27 enrolment at several consulates\n\nSource: Italian consulate and embassy checklists (Mumbai, Belgrade, Ankara, Abu Dhabi, Moscow). Requirements vary by consulate.\n\nSave this before you book your appointment. Link in bio.\n\n#ItalyStudentVisa #StudyInItaly #Universitaly #StudyAbroad",
+    "fb_caption": "Italy student visa: the documents Italian consulates ask for when you enrol at a university.\n\n1. National (type D) visa form and an ICAO photo\n2. Passport valid beyond your course (Mumbai: 3 months after the programme)\n3. Universitaly pre-enrolment summary, validated by the university\n4. Declaration of Value or CIMEA statement, if your pre-enrolment asks for it\n5. Proof of financial means, plus funds to fly home\n6. Proof of accommodation in Italy\n7. The cut-off: 30 November 2026 for 2026/27 enrolment at several consulates\n\nSource: Italian consulate and embassy checklists (Mumbai, Belgrade, Ankara, Abu Dhabi, Moscow). Requirements vary by consulate.\n\nSave this before you book your appointment. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ItalyStudentVisa #StudyInItaly #Universitaly #StudyAbroad",
+    "alt_text": [
+      "Cover: Italy student visa, the documents Italian consulates ask for.",
+      "1. National type D visa form and ICAO photo.",
+      "2. Passport valid beyond your course.",
+      "3. Universitaly pre-enrolment summary validated by the university.",
+      "4. Declaration of Value or CIMEA statement if requested.",
+      "5. Proof of financial means and funds to fly home.",
+      "6. Proof of accommodation in Italy.",
+      "7. Deadline: 30 November 2026 for 2026/27 enrolment at several consulates.",
+      "Italy Student Visa Kit, link in bio."
+    ]
+  },
+  {
+    "id": "2026-12-20-paws-reel",
+    "account": "paws",
+    "type": "reel",
+    "media": [
+      "queue/2026-12-20/paws-reel.mp4"
+    ],
+    "publish_at": "2026-12-20T21:00:00Z",
+    "instagram": false,
+    "story": false,
+    "facebook": true,
+    "status": "pending",
+    "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+    "fb_caption": "Moving your dog or cat from the US to New Zealand? Here is the countdown.\n\nThe mainland US is a Category 3 country for New Zealand. The rabies titre test has to be done at least three months before shipment, you book quarantine and apply for the import permit (processed within 10 working days), and you contact MPI at least 72 hours before travel. On arrival, your pet spends at least 10 days in quarantine.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-new-zealand?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToNewZealand #DogsOfNZ"
+  },
+  {
+    "id": "2026-12-20-reel-B",
+    "account": "tvb",
+    "type": "reel",
+    "media": [
+      "queue/2026-12-20/reel-B.mp4"
+    ],
+    "publish_at": "2026-12-20T23:00:00Z",
+    "instagram": false,
+    "story": false,
+    "facebook": true,
+    "status": "pending",
+    "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+    "fb_caption": "Visa of the Day #33: Canada's Federal Skilled Worker Program, through Express Entry.\n\nWho it is for: skilled workers with foreign work experience who want permanent residence.\nThe numbers: CLB 7 in all four language abilities, at least one year of continuous, paid, full-time (or equivalent) skilled work in the last 10 years, and 67 points on the selection grid (IRCC).\n\nSend this to someone planning Express Entry. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ExpressEntry #FederalSkilledWorker #CanadaPR #MoveToCanada"
   }
 ]

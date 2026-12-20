@@ -1,0 +1,72 @@
+{
+ "brand": "visa",
+ "out_dir": "out/2026-12-20",
+ "prefix": "carousel",
+ "slides": [
+  {
+   "type": "cover",
+   "eyebrow": "The checklist",
+   "title": "Italy student visa: the documents Italian consulates ask for",
+   "emph": [
+    "student",
+    "visa"
+   ],
+   "sub": "From Italian consulate checklists for university enrolment. Lists vary by consulate. Swipe and save."
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "title": "The application form",
+   "fact": "National (type D) visa form",
+   "body": "Completed and signed, plus one recent passport photo that meets ICAO rules."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "title": "Your passport",
+   "fact": "Valid beyond your course",
+   "body": "Mumbai asks for 3 months beyond the whole study programme. Some consulates ask for more, so check yours."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "title": "Universitaly pre-enrolment",
+   "fact": "Validated by the university",
+   "body": "Print the pre-enrolment summary from Universitaly. If it is still under condition, you cannot apply for the visa yet."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "title": "Your diploma",
+   "fact": "Declaration of Value",
+   "body": "If your pre-enrolment asks for it, bring a Declaration of Value or a CIMEA statement for your previous degree."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "title": "Money to live on",
+   "fact": "Proof of financial means",
+   "body": "Personal or family funds, or a guarantee or scholarship from an institution. Consulates also ask for funds to fly home."
+  },
+  {
+   "type": "item",
+   "n": 6,
+   "title": "Where you will live",
+   "fact": "Proof of accommodation",
+   "body": "Consulates ask for suitable accommodation in Italy for your stay."
+  },
+  {
+   "type": "item",
+   "n": 7,
+   "title": "The deadline",
+   "fact": "30 November",
+   "body": "For 2026/27 enrolment, consulates in Ankara, Belgrade and Abu Dhabi set 30 November 2026 as the last day to apply. Plan for a similar cut-off."
+  },
+  {
+   "type": "cta",
+   "kit": "Italy Student Visa Kit",
+   "rows": [],
+   "line": "Link in bio"
+  }
+ ]
+}

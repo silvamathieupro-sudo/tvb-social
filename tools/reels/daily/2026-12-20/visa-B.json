@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-20/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #33","text":"Canada's Federal Skilled Worker Program","emph":["Skilled","Worker"],
+  "say":"Visa of the day: Canada's Federal Skilled Worker Program."},
+ {"type":"stat","eyebrow":"Minimum to apply","value":"CLB 7","label":"in all 4 language skills, plus 1 year of continuous skilled work in the last 10 years",
+  "say":"For skilled workers with foreign experience. You need CLB 7 in all four language skills and one year of continuous skilled work.",
+  "tts":"For skilled workers with foreign experience. You need C L B 7 in all four language skills and one year of continuous skilled work."},
+ {"type":"cta","kit":"Express Entry Reference Letter Kit","say":"Reference Letter Kit at getvisablueprint.com"}
+]}
