@@ -4308,8 +4308,13 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Visa of the Day #33: Canada's Federal Skilled Worker Program, through Express Entry.\n\nWho it is for: skilled workers with foreign work experience who want permanent residence.\nThe numbers: CLB 7 in all four language abilities, at least one year of continuous, paid, full-time (or equivalent) skilled work in the last 10 years, and 67 points on the selection grid (IRCC).\n\nSend this to someone planning Express Entry. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ExpressEntry #FederalSkilledWorker #CanadaPR #MoveToCanada"
+  "fb_caption": "Visa of the Day #33: Canada's Federal Skilled Worker Program, through Express Entry.\n\nWho it is for: skilled workers with foreign work experience who want permanent residence.\nThe numbers: CLB 7 in all four language abilities, at least one year of continuous, paid, full-time (or equivalent) skilled work in the last 10 years, and 67 points on the selection grid (IRCC).\n\nSend this to someone planning Express Entry. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ExpressEntry #FederalSkilledWorker #CanadaPR #MoveToCanada",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2065501644118480",
+  "published_at": "2026-12-20T23:40:04.764589+00:00"
  }
 ]
