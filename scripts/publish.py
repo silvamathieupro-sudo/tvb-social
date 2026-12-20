@@ -191,6 +191,10 @@ def main():
                 acc = it.get("account", "tvb")
                 blocked[acc] = max(blocked.get(acc, t), t)
     for item in queue:
+        if isinstance(item.get("media"), str):  # un seul fichier : toujours une liste
+            item["media"] = [item["media"]]
+        if isinstance(item.get("alt_text"), str):  # un seul texte : le même pour chaque slide
+            item["alt_text"] = [item["alt_text"]] * len(item["media"])
         if item.get("status", "pending") != "pending":
             continue
         when = dt.datetime.fromisoformat(item["publish_at"].replace("Z", "+00:00"))
