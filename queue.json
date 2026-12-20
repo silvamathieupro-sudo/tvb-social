@@ -4165,9 +4165,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Relance le 20/12 : le champ media était une chaîne au lieu d'une liste (erreur de Claude depuis le 15/12), le robot testait donc une mauvaise adresse.",
-  "fb_caption": "Moving your dog or cat from the US to Australia? It is possible, and quarantine is not months.\n\nThe US is a Group 3 country for Australian pet imports. If a USDA official vet does the identity check at the start, the minimum quarantine at Mickleham, near Melbourne, drops from 30 days to 10 (Australian Department of Agriculture). Rabies vaccination and a rabies blood test (RNATT) are required, and the sample must reach the lab at least 180 days before export.\n\nSave this before you book anything.\n\nhttps://clearedpaws.com/kits/usa-to-australia?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToAustralia #DogsOfAustralia"
+  "fb_caption": "Moving your dog or cat from the US to Australia? It is possible, and quarantine is not months.\n\nThe US is a Group 3 country for Australian pet imports. If a USDA official vet does the identity check at the start, the minimum quarantine at Mickleham, near Melbourne, drops from 30 days to 10 (Australian Department of Agriculture). Rabies vaccination and a rabies blood test (RNATT) are required, and the sample must reach the lab at least 180 days before export.\n\nSave this before you book anything.\n\nhttps://clearedpaws.com/kits/usa-to-australia?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToAustralia #DogsOfAustralia",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1198813109265489",
+  "published_at": "2026-12-20T18:01:18.898389+00:00"
  },
  {
   "id": "2026-12-20-reel-A",
