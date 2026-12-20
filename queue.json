@@ -4288,9 +4288,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving your dog or cat from the US to New Zealand? Here is the countdown.\n\nThe mainland US is a Category 3 country for New Zealand. The rabies titre test has to be done at least three months before shipment, you book quarantine and apply for the import permit (processed within 10 working days), and you contact MPI at least 72 hours before travel. On arrival, your pet spends at least 10 days in quarantine.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-new-zealand?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToNewZealand #DogsOfNZ"
+  "fb_caption": "Moving your dog or cat from the US to New Zealand? Here is the countdown.\n\nThe mainland US is a Category 3 country for New Zealand. The rabies titre test has to be done at least three months before shipment, you book quarantine and apply for the import permit (processed within 10 working days), and you contact MPI at least 72 hours before travel. On arrival, your pet spends at least 10 days in quarantine.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-new-zealand?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToNewZealand #DogsOfNZ",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1173744912049622",
+  "published_at": "2026-12-20T21:01:16.622485+00:00"
  },
  {
   "id": "2026-12-20-reel-B",
