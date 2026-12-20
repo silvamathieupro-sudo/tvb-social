@@ -186,5 +186,36 @@
   },
   "pin": "892909063660990295 (scholar, Fully Funded Masters Scholarships, lien kits/chevening-interview + UTM vérifié)",
   "incident": "16, 17 et 18/12 non produits (tâche du 16/12 livrée le 18/12). 15/12 : 4 réels en erreur « médias introuvables sur GitHub Pages », relancés (scholar 19/12 19:00 UTC IG+FB, reel A 19/12 11:00 UTC FB, reel B 20/12 11:00 UTC FB, paws 20/12 18:00 UTC FB) ; délai porté à 12 h dans publish.py."
+ },
+ "2026-12-20": {
+  "reel-A": {
+   "sujet": "Preuve de citoyenneté canadienne : estimation IRCC 10 mois (janv.) -> 25 (août) -> 33 (sept.) -> environ 35 (déc.)",
+   "source": "outil de délais IRCC, relevés publiés par CIC News (21/11, 08/12) et immigration.ca",
+   "kit": "https://getvisablueprint.com/canada/citizenship-by-descent-kit"
+  },
+  "reel-B": {
+   "sujet": "Visa of the Day #33 : Federal Skilled Worker, CLB 7 + 1 an de travail qualifié continu en 10 ans",
+   "source": "canada.ca (FSWP, six facteurs)",
+   "kit": "https://getvisablueprint.com/canada/express-entry-reference-letter-kit"
+  },
+  "carousel": {
+   "sujet": "Checklist visa étudiant Italie (9 slides)",
+   "source": "listes consulaires Mumbai, Belgrade, Ankara, Abu Dhabi, Moscou, Kuala Lumpur",
+   "kit": "https://getvisablueprint.com/italy/student-visa-kit"
+  },
+  "paws": {
+   "sujet": "Compte à rebours USA -> Nouvelle-Zélande : titrage 3 mois avant, permis et quarantaine, MPI 72 h avant, 10 jours de quarantaine",
+   "source": "APHIS (fiche NZ, 08/01/2026), MPI, govt.nz",
+   "kit": "https://clearedpaws.com/kits/usa-to-new-zealand"
+  },
+  "scholar": {
+   "sujet": "Commonwealth Master's : postuler aussi via l'agence de nomination, dont la date limite peut être plus tôt",
+   "source": "FAQ CSC, pages universitaires (Cranfield, Dundee)",
+   "kit": "https://scholardossier.com/kits/commonwealth"
+  },
+  "queue_commit": "0dbe509",
+  "shorts": "programmés 09:45",
+  "pin": "dimanche, pas d'épingle",
+  "incident": "Cause des échecs des 15 et 19/12 trouvée : media écrit en chaîne au lieu de liste par Claude ; le robot testait une mauvaise adresse. Robot corrigé (fb3039a), file réparée, réels relancés et étalés."
  }
 }
