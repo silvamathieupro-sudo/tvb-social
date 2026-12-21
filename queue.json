@@ -4468,9 +4468,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Flying your dog or cat to Hawaii? Four things decide whether it skips the 120-day quarantine.\n\nUnder the 5 Day Or Less program: a microchip, at least two rabies vaccinations, a passing FAVN rabies blood test followed by a 30-day wait, and your documents received by the Animal Quarantine Station 10 days or more before arrival (Hawaii Department of Agriculture). Miss one and your pet can be held for up to 120 days.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-hawaii?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #HawaiiWithDogs #MovingToHawaii"
+  "fb_caption": "Flying your dog or cat to Hawaii? Four things decide whether it skips the 120-day quarantine.\n\nUnder the 5 Day Or Less program: a microchip, at least two rabies vaccinations, a passing FAVN rabies blood test followed by a 30-day wait, and your documents received by the Animal Quarantine Station 10 days or more before arrival (Hawaii Department of Agriculture). Miss one and your pet can be held for up to 120 days.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-hawaii?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #HawaiiWithDogs #MovingToHawaii",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1762824062236739",
+  "published_at": "2026-12-21T21:01:22.135549+00:00"
  },
  {
   "id": "2026-12-21-reel-B",
