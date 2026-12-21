@@ -4359,10 +4359,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "About 80 Gates Cambridge Scholarships a year, for applicants from every country outside the UK.\n\nThe awards cover the full cost of postgraduate study at Cambridge. About two-thirds go to PhD students, and US citizens living in the US apply in a separate, earlier round. The international round closes with your course's funding deadline: 8 December 2026 or 6 January 2027 for 2027/28 entry.\n\nSave this and send it to a friend aiming for Cambridge. Link in bio.\n\n#GatesCambridge #Cambridge #FullyFunded #PhDScholarship",
-  "fb_caption": "About 80 Gates Cambridge Scholarships a year, for applicants from every country outside the UK.\n\nThe awards cover the full cost of postgraduate study at Cambridge. About two-thirds go to PhD students, and US citizens living in the US apply in a separate, earlier round. The international round closes with your course's funding deadline: 8 December 2026 or 6 January 2027 for 2027/28 entry.\n\nSave this and send it to a friend aiming for Cambridge. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#GatesCambridge #Cambridge #FullyFunded #PhDScholarship"
+  "fb_caption": "About 80 Gates Cambridge Scholarships a year, for applicants from every country outside the UK.\n\nThe awards cover the full cost of postgraduate study at Cambridge. About two-thirds go to PhD students, and US citizens living in the US apply in a separate, earlier round. The international round closes with your course's funding deadline: 8 December 2026 or 6 January 2027 for 2027/28 entry.\n\nSave this and send it to a friend aiming for Cambridge. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#GatesCambridge #Cambridge #FullyFunded #PhDScholarship",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "17963060037272753",
+  "permalink": "https://www.instagram.com/reel/DhNwIEOBjfU/",
+  "story_id": "18148485271609046",
+  "fb_id": "1819961235723549",
+  "published_at": "2026-12-21T15:01:18.787947+00:00"
  },
  {
   "id": "2026-12-21-carousel",
