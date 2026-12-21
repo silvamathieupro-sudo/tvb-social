@@ -4436,7 +4436,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Scholarship radar: fully funded deadlines between now and February 2027.\n\n1. Gates Cambridge: 6 January 2027 for courses with a January funding deadline\n2. Erasmus Mundus: each joint master sets its own deadline, most between October and January\n3. Türkiye Bursları: general application period 10 January to 20 February\n4. Chevening: applications closed, shortlists in mid-February 2027, interviews March to April\n\nChecked on the official sites on 21 December 2026.\n\nSave this and send it to a friend applying this season. Link in bio.\n\n#ScholarshipDeadlines #FullyFunded #TurkiyeBurslari #ErasmusMundus",
   "fb_caption": "Scholarship radar: fully funded deadlines between now and February 2027.\n\n1. Gates Cambridge: 6 January 2027 for courses with a January funding deadline\n2. Erasmus Mundus: each joint master sets its own deadline, most between October and January\n3. Türkiye Bursları: general application period 10 January to 20 February\n4. Chevening: applications closed, shortlists in mid-February 2027, interviews March to April\n\nChecked on the official sites on 21 December 2026.\n\nSave this and send it to a friend applying this season. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#ScholarshipDeadlines #FullyFunded #TurkiyeBurslari #ErasmusMundus",
@@ -4447,7 +4447,15 @@
    "3. Türkiye Bursları, 10 January to 20 February.",
    "4. Chevening, shortlists mid-February 2027.",
    "Türkiye Bursları Kit, link in bio."
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "17905303011610976",
+  "permalink": "https://www.instagram.com/p/DhOLpkrDLeb/",
+  "fb_id": "1513418011847330_122120437773544487",
+  "published_at": "2026-12-21T19:01:20.845781+00:00"
  },
  {
   "id": "2026-12-21-paws-reel",
