@@ -257,7 +257,12 @@
    "kit": "https://scholardossier.com/kits/gates-cambridge"
   },
   "queue_commit": "bbaa479",
-  "shorts": "programmés 09:45",
+  "shorts": {
+   "visa-A": "KTOP4NEUmvo",
+   "visa-B": "5bpHE2yn1f0",
+   "paws": "1edDmHWu8kY",
+   "scholar": "APyTWgJTjdw"
+  },
   "pin": "programmée 11:30, paws"
  }
 }
