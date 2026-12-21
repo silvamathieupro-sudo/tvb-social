@@ -216,6 +216,48 @@
   "queue_commit": "0dbe509",
   "shorts": "non publiés : Brave injoignable à 9:45 et 11:50, fichiers et textes envoyés à Mathieu",
   "pin": "dimanche, pas d'épingle",
-  "incident": "Cause des échecs des 15 et 19/12 trouvée : media écrit en chaîne au lieu de liste par Claude ; le robot testait une mauvaise adresse. Robot corrigé (fb3039a), file réparée, réels relancés et étalés."
+  "incident": "Cause des échecs des 15 et 19/12 trouvée : media écrit en chaîne au lieu de liste par Claude ; le robot testait une mauvaise adresse. Robot corrigé (fb3039a), file réparée, réels relancés et étalés.",
+  "ig": {
+   "reel-A": "DhK9mXMHQ4r",
+   "scholar-reel": "DhLLbhUywEK",
+   "carousel": "DhLZIerCf8J",
+   "19/12 scholar-reel": "DhLqA2kgm5A"
+  }
+ },
+ "2026-12-21": {
+  "followers_getvisablueprint": 5,
+  "reel-A": {
+   "sujet": "Quiz parrainage du conjoint au Canada : engagement de 3 ans hors Québec",
+   "source": "canada.ca (undertaking), IRCC help centre",
+   "kit": "https://getvisablueprint.com/canada/spousal-sponsorship-kit"
+  },
+  "reel-B": {
+   "sujet": "Visa of the Day #34 : Opportunity Card allemande, 1 an, 20 h/semaine, 6 points",
+   "source": "make-it-in-germany.com, digital.diplo.de",
+   "kit": "https://getvisablueprint.com/germany/opportunity-card-kit",
+   "ecart_plan": "plan = Super Visa, déjà traité au #27 le 14/12 : remplacé par l'Opportunity Card"
+  },
+  "carousel": {
+   "sujet": "Checklist visa partenaire Pays-Bas (8 slides)",
+   "source": "ind.nl (conditions, montants au 1/7/2026, examen d'intégration)",
+   "kit": "https://getvisablueprint.com/netherlands/partner-visa-kit"
+  },
+  "scholar-carousel": {
+   "sujet": "Radar : Gates 6/1/2027, Erasmus Mundus oct.-janv., Türkiye Bursları 10/1-20/2, Chevening mi-février",
+   "source": "gatescambridge.org, postgraduate.study.cam.ac.uk, erasmus-plus.ec.europa.eu, turkiyeburslari.gov.tr, chevening.org"
+  },
+  "paws": {
+   "sujet": "Liste Hawaï 5 Day Or Less : puce, 2 vaccins, FAVN + 30 jours, documents 10 jours avant",
+   "source": "hdoa.hawaii.gov",
+   "kit": "https://clearedpaws.com/kits/usa-to-hawaii"
+  },
+  "scholar": {
+   "sujet": "Gates Cambridge : environ 80 bourses par an, deux tiers en PhD",
+   "source": "student-funding.cam.ac.uk, gatescambridge.org (calendrier)",
+   "kit": "https://scholardossier.com/kits/gates-cambridge"
+  },
+  "queue_commit": "bbaa479",
+  "shorts": "programmés 09:45",
+  "pin": "programmée 11:30, paws"
  }
 }
