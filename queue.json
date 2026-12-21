@@ -4488,8 +4488,13 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Visa of the Day #34: Germany's Opportunity Card, a visa to look for work in Germany.\n\nWho it is for: skilled workers who want to job hunt on the ground in Germany.\nThe numbers: it is issued for up to one year, you can work part-time up to 20 hours a week while you search, and without a recognised qualification you need at least 6 points (Make it in Germany).\n\nSend this to someone thinking about a move to Germany. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#OpportunityCard #Chancenkarte #WorkInGermany #MoveToGermany"
+  "fb_caption": "Visa of the Day #34: Germany's Opportunity Card, a visa to look for work in Germany.\n\nWho it is for: skilled workers who want to job hunt on the ground in Germany.\nThe numbers: it is issued for up to one year, you can work part-time up to 20 hours a week while you search, and without a recognised qualification you need at least 6 points (Make it in Germany).\n\nSend this to someone thinking about a move to Germany. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#OpportunityCard #Chancenkarte #WorkInGermany #MoveToGermany",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1241419591903402",
+  "published_at": "2026-12-21T23:01:18.961895+00:00"
  }
 ]
