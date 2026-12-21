@@ -4097,9 +4097,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Relance le 20/12 : le champ media était une chaîne au lieu d'une liste (erreur de Claude depuis le 15/12), le robot testait donc une mauvaise adresse.",
-  "fb_caption": "Moving your dog or cat from the US to Japan? The quarantine is not six months.\n\nIf your pet meets Japan's import requirements, the quarantine on arrival is within 12 hours (Animal Quarantine Service, MAFF). The 180 days is a waiting period counted from the rabies blood test, served before you fly. You also have to notify the Animal Quarantine Service at least 40 days before arrival.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-japan?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToJapan #DogsOfJapan"
+  "fb_caption": "Moving your dog or cat from the US to Japan? The quarantine is not six months.\n\nIf your pet meets Japan's import requirements, the quarantine on arrival is within 12 hours (Animal Quarantine Service, MAFF). The 180 days is a waiting period counted from the rabies blood test, served before you fly. You also have to notify the Animal Quarantine Service at least 40 days before arrival.\n\nSave this before you book flights.\n\nhttps://clearedpaws.com/kits/usa-to-japan?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToJapan #DogsOfJapan",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2383653739122335",
+  "published_at": "2026-12-21T18:01:18.864994+00:00"
  },
  {
   "id": "2026-12-19-reel-B",
