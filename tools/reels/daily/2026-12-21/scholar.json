@@ -1,0 +1,29 @@
+{
+ "brand": "scholar",
+ "out": "out/2026-12-21/scholar-reel.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "Gates Cambridge",
+   "text": "How many Gates Cambridge scholarships exist each year?",
+   "emph": [
+    "How",
+    "many"
+   ],
+   "say": "How many Gates Cambridge scholarships exist each year?"
+  },
+  {
+   "type": "stat",
+   "eyebrow": "Full-cost awards per year",
+   "value": "About 80",
+   "label": "for the whole world outside the UK, about two-thirds for PhDs",
+   "say": "About eighty full-cost awards, for applicants from every country outside the UK. About two-thirds go to PhD students, and US residents apply in an earlier round.",
+   "tts": "About eighty full cost awards, for applicants from every country outside the U K. About two thirds go to P h D students, and U S residents apply in an earlier round."
+  },
+  {
+   "type": "cta",
+   "kit": "Gates Cambridge Kit",
+   "say": "The Gates Cambridge Kit is at scholardossier.com"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"brand":"paws","out":"out/2026-12-21/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to Hawaii","text":"4 things your pet needs to skip Hawaii's 120-day quarantine","emph":["120-day"],"style":"bold",
+  "say":"Four things your pet needs to skip Hawaii's 120 day quarantine.",
+  "tts":"Four things your pet needs to skip Hawaii's one hundred and twenty day quarantine."},
+ {"type":"point","title":"5 Day Or Less program","rows":[["1","Microchip"],["2","At least 2 rabies shots"],["3","FAVN blood test, then a 30-day wait"],["4","Documents in 10 days before arrival"]],
+  "reveal":["Microchip.","shots.","wait.","arrival."],
+  "say":"Microchip. At least two rabies shots. A FAVN blood test, then a 30 day wait. Documents received ten days before arrival.",
+  "tts":"Microchip. At least two rabies shots. A FAVN blood test, then a thirty day wait. Documents received ten days before arrival."},
+ {"type":"cta","kit":"USA to Hawaii Kit","say":"USA to Hawaii Kit at clearedpaws.com"}
+]}

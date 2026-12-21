@@ -1,0 +1,7 @@
+{"brand":"visa","out":"out/2026-12-21/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Canada spousal sponsorship","text":"Quiz: how long do you support a sponsored spouse?","emph":["how","long"],"style":"bold",
+  "say":"Quiz: how long do you financially support a spouse you sponsor to Canada?"},
+ {"type":"quiz","question":"Outside Quebec, the undertaking lasts...","options":["1 year","3 years","10 years"],"answer":1,"reveal":"Three",
+  "say":"One year, three years, or ten? Three years, from the day they become a permanent resident, even if they become a citizen."},
+ {"type":"cta","kit":"Canada Spousal Sponsorship Kit","say":"Spousal Sponsorship Kit at getvisablueprint.com"}
+]}

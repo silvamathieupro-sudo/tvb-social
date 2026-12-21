@@ -214,7 +214,7 @@
    "kit": "https://scholardossier.com/kits/commonwealth"
   },
   "queue_commit": "0dbe509",
-  "shorts": "programmés 09:45",
+  "shorts": "non publiés : Brave injoignable à 9:45 et 11:50, fichiers et textes envoyés à Mathieu",
   "pin": "dimanche, pas d'épingle",
   "incident": "Cause des échecs des 15 et 19/12 trouvée : media écrit en chaîne au lieu de liste par Claude ; le robot testait une mauvaise adresse. Robot corrigé (fb3039a), file réparée, réels relancés et étalés."
  }

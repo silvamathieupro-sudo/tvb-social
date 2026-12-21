@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-21/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #34","text":"Germany's Opportunity Card","emph":["Opportunity"],
+  "say":"Visa of the day: Germany's Opportunity Card."},
+ {"type":"stat","eyebrow":"Job search in Germany","value":"1 year","label":"to look for work, with part-time jobs up to 20 hours a week. Points route: 6 points minimum",
+  "say":"For skilled workers who want to job hunt in Germany. It lasts up to one year, and you can work part-time up to 20 hours a week.",
+  "tts":"For skilled workers who want to job hunt in Germany. It lasts up to one year, and you can work part time up to twenty hours a week."},
+ {"type":"cta","kit":"Germany Opportunity Card Kit","say":"Opportunity Card Kit at getvisablueprint.com"}
+]}
