@@ -4137,10 +4137,18 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Relance le 20/12 : le champ media était une chaîne au lieu d'une liste (erreur de Claude depuis le 15/12), le robot testait donc une mauvaise adresse.",
   "caption": "Australia Awards Scholarships run on one short window a year. Miss it and you wait twelve months.\n\nThe last round opened on 1 February 2026 at 9am AEDT and closed on 30 April 2026 at 2pm AEST, through OASIS (DFAT). Applications are not assessed on a rolling basis: everything is reviewed after closing. Dates for the next round have not been published yet, so use the time now to confirm your country is eligible and pick your course.\n\nSave this and send it to a friend who wants to study in Australia. Link in bio.\n\n#AustraliaAwards #FullyFundedScholarship #StudyInAustralia #Scholarships",
-  "fb_caption": "Australia Awards Scholarships run on one short window a year. Miss it and you wait twelve months.\n\nThe last round opened on 1 February 2026 at 9am AEDT and closed on 30 April 2026 at 2pm AEST, through OASIS (DFAT). Applications are not assessed on a rolling basis: everything is reviewed after closing. Dates for the next round have not been published yet, so use the time now to confirm your country is eligible and pick your course.\n\nSave this and send it to a friend who wants to study in Australia. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#AustraliaAwards #FullyFundedScholarship #StudyInAustralia #Scholarships"
+  "fb_caption": "Australia Awards Scholarships run on one short window a year. Miss it and you wait twelve months.\n\nThe last round opened on 1 February 2026 at 9am AEDT and closed on 30 April 2026 at 2pm AEST, through OASIS (DFAT). Applications are not assessed on a rolling basis: everything is reviewed after closing. Dates for the next round have not been published yet, so use the time now to confirm your country is eligible and pick your course.\n\nSave this and send it to a friend who wants to study in Australia. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#AustraliaAwards #FullyFundedScholarship #StudyInAustralia #Scholarships",
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18101232173159122",
+  "permalink": "https://www.instagram.com/reel/DhQwawoA0wz/",
+  "fb_id": "1186941003917476",
+  "published_at": "2026-12-22T19:01:20.058861+00:00"
  },
  {
   "id": "2026-12-15-reel-A-relance",
