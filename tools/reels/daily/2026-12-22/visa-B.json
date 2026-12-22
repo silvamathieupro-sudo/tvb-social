@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-22/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #35","text":"Germany's freelance visa","emph":["freelance"],
+  "say":"Visa of the day: Germany's freelance visa."},
+ {"type":"stat","eyebrow":"For liberal professions","value":"3 years","label":"maximum first permit. Over 45? Prove adequate pension provision",
+  "say":"For freelancers in the liberal professions. The first permit lasts up to three years, and over 45 you must prove an adequate pension.",
+  "tts":"For freelancers in the liberal professions. The first permit lasts up to three years, and over forty five you must prove an adequate pension."},
+ {"type":"cta","kit":"Germany Freelance Visa Kit","say":"Freelance Visa Kit at getvisablueprint.com"}
+]}

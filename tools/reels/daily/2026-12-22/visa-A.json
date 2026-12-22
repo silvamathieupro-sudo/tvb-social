@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-22/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Canada visitor visa","text":"Your visa expiry date is not your leave date","emph":["leave","date"],"style":"bold",
+  "say":"Your Canada visitor visa expiry date is not the date you have to leave."},
+ {"type":"myth","myth":"A 10-year visitor visa lets you stay until it expires","fact":"The expiry date is the last day you can arrive. Most visitors can stay up to 6 months","label":"FACT",
+  "reveal":"Fact:",
+  "say":"Myth: you can stay until the visa expires. Fact: that is the last day you can arrive. A border officer sets your stay, usually up to six months."},
+ {"type":"cta","kit":"Canada Visitor Visa Kit","say":"Canada Visitor Visa Kit at getvisablueprint.com"}
+]}

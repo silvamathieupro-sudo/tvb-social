@@ -1,0 +1,8 @@
+{"brand":"scholar","out":"out/2026-12-22/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Rhodes Scholarship","text":"The Rhodes Scholarship in 4 numbers","emph":["4","numbers"],"style":"bold",
+  "say":"The Rhodes Scholarship in four numbers."},
+ {"type":"point","title":"Ranked, smallest to biggest","rows":[["2","years of Oxford study, fees and stipend paid"],["24","constituencies you can apply from"],["27","the oldest age limit, in some places"],["100+","Scholars selected every year"]],
+  "reveal":["paid.","constituencies.","some.","year."],
+  "say":"Two years at Oxford, fees and stipend paid. Twenty four constituencies. Age limits up to twenty seven in some. Over one hundred Scholars a year."},
+ {"type":"cta","kit":"Rhodes Scholarship Kit","say":"The Rhodes Scholarship Kit is at scholardossier.com"}
+]}

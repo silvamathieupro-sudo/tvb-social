@@ -1,0 +1,11 @@
+{"brand":"paws","out":"out/2026-12-22/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to Singapore","text":"The rabies test timing that can delay your move","emph":["timing"],
+  "say":"Moving a pet from the US to Singapore? Watch the rabies test timing."},
+ {"type":"compare","title":"Rabies blood test for Singapore","vs":"vs",
+  "bad":["Mistake","Testing the week before you fly"],
+  "good":["Right","Test 90+ days before export, 28+ days after the shot"],
+  "reveal":"Right:",
+  "say":"Mistake: testing the week before you fly. Right: draw the blood at least 90 days before export, 28 days or more after the rabies shot.",
+  "tts":"Mistake: testing the week before you fly. Right: draw the blood at least ninety days before export, twenty eight days or more after the rabies shot."},
+ {"type":"cta","kit":"USA to Singapore Kit","say":"USA to Singapore Kit at clearedpaws.com"}
+]}

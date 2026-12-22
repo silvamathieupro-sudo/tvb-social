@@ -1,0 +1,10 @@
+{"brand":"visa","out_dir":"out/2026-12-22","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"Portugal D2 visa: the documents the consulate asks for","emph":["D2","visa"],"sub":"From Portugal's official consular checklist. Swipe and save."},
+ {"type":"item","n":1,"title":"The application form","fact":"Signed + 2 photos","body":"The national visa form, completed in full and signed, with two identical passport photos."},
+ {"type":"item","n":2,"title":"Your passport","fact":"3+ months extra","body":"Valid for at least three months beyond the stay you plan, plus a copy of the photo page."},
+ {"type":"item","n":3,"title":"Travel insurance","fact":"Medical + repatriation","body":"Cover for medical expenses, urgent care and possible repatriation."},
+ {"type":"item","n":4,"title":"Criminal record","fact":"Apostilled","body":"From your country of nationality, or any country where you lived more than a year, with an Apostille or legalisation."},
+ {"type":"item","n":5,"title":"Your activity","fact":"Contract or investment","body":"Freelancers: a service contract, a written proposal or a company contract. Entrepreneurs: your investment in Portugal, or funds available there."},
+ {"type":"item","n":6,"title":"Fee and timing","fact":"€90, 60 days","body":"The visa costs €90 and the decision deadline is 60 days, according to gov.pt."},
+ {"type":"cta","kit":"Portugal D2 Entrepreneur Visa Kit","rows":[],"line":"Link in bio"}
+]}
