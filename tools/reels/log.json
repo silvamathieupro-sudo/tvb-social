@@ -276,7 +276,13 @@
   "news": "aucun changement officiel annoncé en moins de 48 h trouvé : réel B = Visa of the Day #35",
   "echanges": "aucun",
   "queue_commit": "25a4404",
-  "pin": "en attente (11:30, scholar)",
-  "shorts": "en attente (09:45)"
+  "pin": "892909063661081436 (scholar Rhodes, Fully Funded Masters Scholarships, lien kits/rhodes + UTM vérifié)",
+  "shorts": {
+   "visa-A": "https://youtube.com/shorts/qbF3Ls_PaEk",
+   "visa-B": "https://youtube.com/shorts/N_cQUoGwxxM",
+   "paws": "https://youtube.com/shorts/dpfrRZyml9k",
+   "scholar": "https://youtube.com/shorts/GdiuM4_Zc4g",
+   "note": "Brave injoignable à 09:45, publiés vers 11:40 Paris"
+  }
  }
 }
