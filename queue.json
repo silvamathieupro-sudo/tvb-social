@@ -4539,10 +4539,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "The Rhodes Scholarship in 4 numbers, ranked.\n\n2 years of study at Oxford with fees and a stipend paid. 24 constituencies to apply from. Age limits up to 27 in some of them. Over 100 Scholars selected every year (Rhodes Trust).\n\nSend this to a friend who should apply next cycle. Link in bio.\n\n#RhodesScholarship #Oxford #Scholarships #StudyInTheUK",
-  "fb_caption": "The Rhodes Scholarship in 4 numbers, ranked.\n\n2 years of study at Oxford with fees and a stipend paid. 24 constituencies to apply from. Age limits up to 27 in some of them. Over 100 Scholars selected every year (Rhodes Trust).\n\nSend this to a friend who should apply next cycle. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#RhodesScholarship #Oxford #Scholarships #StudyInTheUK"
+  "fb_caption": "The Rhodes Scholarship in 4 numbers, ranked.\n\n2 years of study at Oxford with fees and a stipend paid. 24 constituencies to apply from. Age limits up to 27 in some of them. Over 100 Scholars selected every year (Rhodes Trust).\n\nSend this to a friend who should apply next cycle. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#RhodesScholarship #Oxford #Scholarships #StudyInTheUK",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18130507496475921",
+  "permalink": "https://www.instagram.com/reel/DhQU7PyhSA_/",
+  "story_id": "17989800813152931",
+  "fb_id": "1001263409436256",
+  "published_at": "2026-12-22T15:01:21.852296+00:00"
  },
  {
   "id": "2026-12-22-carousel",
