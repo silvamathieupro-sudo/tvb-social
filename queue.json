@@ -4117,9 +4117,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Relance le 20/12 : le champ media était une chaîne au lieu d'une liste (erreur de Claude depuis le 15/12), le robot testait donc une mauvaise adresse.",
-  "fb_caption": "Visa of the Day #32: Australia's Visitor visa (subclass 600) costs AUD 250 from outside Australia.\n\nWho it is for: tourists, cruise passengers and people visiting family and friends.\nThe numbers: the Tourist stream costs AUD 250 when you apply from outside Australia (AUD 630 from inside), at the rates in force since 1 July 2026, and Home Affairs may grant a stay of 3, 6 or 12 months.\n\nSend this to someone planning a trip to Australia. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#AustraliaVisa #VisitorVisa #Subclass600 #TravelAustralia"
+  "fb_caption": "Visa of the Day #32: Australia's Visitor visa (subclass 600) costs AUD 250 from outside Australia.\n\nWho it is for: tourists, cruise passengers and people visiting family and friends.\nThe numbers: the Tourist stream costs AUD 250 when you apply from outside Australia (AUD 630 from inside), at the rates in force since 1 July 2026, and Home Affairs may grant a stay of 3, 6 or 12 months.\n\nSend this to someone planning a trip to Australia. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post.\n\n#AustraliaVisa #VisitorVisa #Subclass600 #TravelAustralia",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2252308188720266",
+  "published_at": "2026-12-22T11:01:23.476397+00:00"
  },
  {
   "id": "2026-12-15-scholar-reel-relance",
