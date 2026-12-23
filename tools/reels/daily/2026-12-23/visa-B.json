@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-23/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #36","text":"Germany's spouse reunion visa","emph":["spouse"],
+  "say":"Visa of the day: Germany's spouse reunion visa."},
+ {"type":"stat","eyebrow":"For spouses joining a partner","value":"A1","label":"German, proven before you arrive. Some exceptions, like a spouse on an EU Blue Card",
+  "say":"For spouses joining a partner in Germany. You usually prove A1 German before arrival, with exceptions, such as a spouse on an EU Blue Card.",
+  "tts":"For spouses joining a partner in Germany. You usually prove A one German before arrival, with exceptions, such as a spouse on an E U Blue Card."},
+ {"type":"cta","kit":"Germany Spouse Reunion Visa Kit","say":"Spouse Reunion Kit at getvisablueprint.com"}
+]}

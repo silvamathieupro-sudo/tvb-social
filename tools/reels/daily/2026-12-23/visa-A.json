@@ -1,0 +1,9 @@
+{"brand":"visa","out":"out/2026-12-23/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Germany Opportunity Card","text":"Your countdown to a job search in Germany","emph":["countdown"],
+  "say":"Job hunting in Germany? Your Opportunity Card countdown."},
+ {"type":"timeline","title":"Opportunity Card, step by step","items":[["3","Score 6 points, or hold a recognised degree"],["2","Show €1,091 a month in funds (2026)"],["1","Arrive: trial work up to 2 weeks per employer"]],
+  "reveal":["degree.","funds.","employer."],
+  "say":"Three: score six points, or hold a recognised degree. Two: show 1,091 euros a month in funds. One: arrive, and do trial work up to two weeks per employer.",
+  "tts":"Three: score six points, or hold a recognised degree. Two: show one thousand and ninety one euros a month in funds. One: arrive, and do trial work up to two weeks per employer."},
+ {"type":"cta","kit":"Germany Opportunity Card Kit","say":"Opportunity Card Kit at getvisablueprint.com"}
+]}

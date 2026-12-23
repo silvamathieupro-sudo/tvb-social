@@ -1,0 +1,8 @@
+{"brand":"paws","out":"out/2026-12-23/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to UAE","text":"The UAE pet limit most owners miss","emph":["limit"],
+  "say":"Moving to the UAE with pets? There is a limit most owners miss."},
+ {"type":"stat","eyebrow":"Pets allowed per year","value":"2","label":"2 cats, 2 dogs, or 1 of each. The import permit is valid for 30 days",
+  "say":"Only two a year: two cats, two dogs, or one of each. And your import permit is only valid for 30 days.",
+  "tts":"Only two a year: two cats, two dogs, or one of each. And your import permit is only valid for thirty days."},
+ {"type":"cta","kit":"USA to UAE Kit","say":"USA to UAE Kit at clearedpaws.com"}
+]}

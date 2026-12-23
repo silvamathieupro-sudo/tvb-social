@@ -1,0 +1,9 @@
+{"brand":"scholar","out":"out/2026-12-23/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Clarendon Fund, Oxford","text":"Quiz: how many new Clarendon scholarships?","emph":["how","many"],"style":"bold",
+  "say":"Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?",
+  "tts":"Quiz: how many new Clarendon scholarships did Oxford offer for twenty twenty five, twenty six?"},
+ {"type":"quiz","question":"New Clarendon scholarships, 2025-26","options":["About 50","About 100","Over 230"],"answer":2,"reveal":"230,",
+  "say":"About fifty, about one hundred, or over two hundred thirty? Over 230, covering course fees in full plus a living grant.",
+  "tts":"About fifty, about one hundred, or over two hundred thirty? Over two hundred thirty, covering course fees in full plus a living grant."},
+ {"type":"cta","kit":"Oxford Graduate Study and Clarendon Kit","say":"The Oxford and Clarendon Kit is at scholardossier.com"}
+]}
