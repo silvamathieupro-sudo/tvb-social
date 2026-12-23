@@ -4686,10 +4686,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?\n\nOver 230, according to the Clarendon Fund. Each one covers course fees in full and adds a grant for living expenses, and you are considered automatically when you apply to your course by the December or January deadline (University of Oxford).\n\nSend this to a friend applying to Oxford. Link in bio.\n\n#ClarendonScholarship #Oxford #FullyFunded #GradSchool",
-  "fb_caption": "Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?\n\nOver 230, according to the Clarendon Fund. Each one covers course fees in full and adds a grant for living expenses, and you are considered automatically when you apply to your course by the December or January deadline (University of Oxford).\n\nSend this to a friend applying to Oxford. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#ClarendonScholarship #Oxford #FullyFunded #GradSchool"
+  "fb_caption": "Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?\n\nOver 230, according to the Clarendon Fund. Each one covers course fees in full and adds a grant for living expenses, and you are considered automatically when you apply to your course by the December or January deadline (University of Oxford).\n\nSend this to a friend applying to Oxford. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#ClarendonScholarship #Oxford #FullyFunded #GradSchool",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "18004820619017990",
+  "permalink": "https://www.instagram.com/reel/DhS50yjT8ZK/",
+  "story_id": "17982842625182296",
+  "fb_id": "3862150023935191",
+  "published_at": "2026-12-23T15:01:14.956305+00:00"
  },
  {
   "id": "2026-12-23-carousel",
