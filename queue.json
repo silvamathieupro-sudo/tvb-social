@@ -4753,9 +4753,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving to the UAE with your pets? There is a yearly limit most owners do not know about.\n\nOnly 2 cats, 2 dogs, or 1 cat and 1 dog can be imported per year, and the MOCCAE import permit is valid for just 30 days, so time your application with your flight (USDA APHIS, UAE requirements).\n\nSave this before you book.\n\nhttps://clearedpaws.com/kits/usa-to-uae?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToDubai #PetsInUAE"
+  "fb_caption": "Moving to the UAE with your pets? There is a yearly limit most owners do not know about.\n\nOnly 2 cats, 2 dogs, or 1 cat and 1 dog can be imported per year, and the MOCCAE import permit is valid for just 30 days, so time your application with your flight (USDA APHIS, UAE requirements).\n\nSave this before you book.\n\nhttps://clearedpaws.com/kits/usa-to-uae?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToDubai #PetsInUAE",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1160212079931647",
+  "published_at": "2026-12-23T21:01:14.275728+00:00"
  },
  {
   "id": "2026-12-23-reel-B",
