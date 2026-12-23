@@ -4643,5 +4643,101 @@
   ],
   "fb_id": "1646860993430282",
   "published_at": "2026-12-22T23:01:20.158664+00:00"
+ },
+ {
+  "id": "2026-12-23-reel-A",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-23/reel-A.mp4"
+  ],
+  "publish_at": "2026-12-23T13:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Job hunting in Germany? Your Opportunity Card countdown, in 3 steps.\n\n3. Score at least 6 points, or hold a degree or vocational qualification recognised in Germany.\n2. Show enough money to live on: €1,091 a month in 2026, for example in a blocked account (Federal Employment Agency).\n1. Arrive and start looking. You can do trial work for up to 2 weeks per employer and part-time jobs up to 20 hours a week (Make it in Germany).\n\nSave this for your move. Link in bio.\n\n#OpportunityCard #Chancenkarte #MoveToGermany #GermanyJobs",
+  "fb_caption": "Job hunting in Germany? Your Opportunity Card countdown, in 3 steps.\n\n3. Score at least 6 points, or hold a degree or vocational qualification recognised in Germany.\n2. Show enough money to live on: €1,091 a month in 2026, for example in a blocked account (Federal Employment Agency).\n1. Arrive and start looking. You can do trial work for up to 2 weeks per employer and part-time jobs up to 20 hours a week (Make it in Germany).\n\nSave this for your move. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#OpportunityCard #Chancenkarte #MoveToGermany #GermanyJobs"
+ },
+ {
+  "id": "2026-12-23-scholar-reel",
+  "account": "scholar",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-23/scholar-reel.mp4"
+  ],
+  "publish_at": "2026-12-23T15:00:00Z",
+  "instagram": true,
+  "story": true,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?\n\nOver 230, according to the Clarendon Fund. Each one covers course fees in full and adds a grant for living expenses, and you are considered automatically when you apply to your course by the December or January deadline (University of Oxford).\n\nSend this to a friend applying to Oxford. Link in bio.\n\n#ClarendonScholarship #Oxford #FullyFunded #GradSchool",
+  "fb_caption": "Quiz: how many new Clarendon scholarships did Oxford offer for 2025-26?\n\nOver 230, according to the Clarendon Fund. Each one covers course fees in full and adds a grant for living expenses, and you are considered automatically when you apply to your course by the December or January deadline (University of Oxford).\n\nSend this to a friend applying to Oxford. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#ClarendonScholarship #Oxford #FullyFunded #GradSchool"
+ },
+ {
+  "id": "2026-12-23-carousel",
+  "account": "tvb",
+  "type": "carousel",
+  "media": [
+   "queue/2026-12-23/carousel-01.jpg",
+   "queue/2026-12-23/carousel-02.jpg",
+   "queue/2026-12-23/carousel-03.jpg",
+   "queue/2026-12-23/carousel-04.jpg",
+   "queue/2026-12-23/carousel-05.jpg",
+   "queue/2026-12-23/carousel-06.jpg",
+   "queue/2026-12-23/carousel-07.jpg",
+   "queue/2026-12-23/carousel-08.jpg"
+  ],
+  "publish_at": "2026-12-23T17:00:00Z",
+  "instagram": true,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Portugal D8 digital nomad visa: the documents the consulate asks for, in one list.\n\n1. Signed visa form, 2 photos, passport valid 3 months beyond your stay\n2. Proof of remote work: contract, employer declaration or client contracts\n3. Average income over the last 3 months of at least 4x the minimum wage: €3,680 a month in 2026\n4. Tax residence certificate\n5. Police clearance with an Apostille\n6. Travel insurance with medical and repatriation cover\n\nHeads up: the income bar follows the minimum wage. Portugal's government approved €970 for 2027 on 16 December, which would put it at €3,880 a month.\n\nSave this before your appointment. Link in bio.\n\n#PortugalD8Visa #DigitalNomadVisa #MoveToPortugal #RemoteWork",
+  "fb_caption": "Portugal D8 digital nomad visa: the documents the consulate asks for, in one list.\n\n1. Signed visa form, 2 photos, passport valid 3 months beyond your stay\n2. Proof of remote work: contract, employer declaration or client contracts\n3. Average income over the last 3 months of at least 4x the minimum wage: €3,680 a month in 2026\n4. Tax residence certificate\n5. Police clearance with an Apostille\n6. Travel insurance with medical and repatriation cover\n\nHeads up: the income bar follows the minimum wage. Portugal's government approved €970 for 2027 on 16 December, which would put it at €3,880 a month.\n\nSave this before your appointment. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PortugalD8Visa #DigitalNomadVisa #MoveToPortugal #RemoteWork",
+  "alt_text": [
+   "Cover: Portugal D8 digital nomad visa, what the consulate asks for",
+   "Item 1: signed form, two photos, passport valid three months beyond the stay",
+   "Item 2: proof of remote work, contract or clients",
+   "Item 3: income of 3,680 euros a month, four times the 2026 minimum wage",
+   "Item 4: tax residence certificate",
+   "Item 5: police clearance with an Apostille",
+   "Item 6: travel insurance with medical and repatriation cover",
+   "Portugal D8 Digital Nomad Visa Kit, link in bio"
+  ]
+ },
+ {
+  "id": "2026-12-23-paws-reel",
+  "account": "paws",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-23/paws-reel.mp4"
+  ],
+  "publish_at": "2026-12-23T21:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "fb_caption": "Moving to the UAE with your pets? There is a yearly limit most owners do not know about.\n\nOnly 2 cats, 2 dogs, or 1 cat and 1 dog can be imported per year, and the MOCCAE import permit is valid for just 30 days, so time your application with your flight (USDA APHIS, UAE requirements).\n\nSave this before you book.\n\nhttps://clearedpaws.com/kits/usa-to-uae?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToDubai #PetsInUAE"
+ },
+ {
+  "id": "2026-12-23-reel-B",
+  "account": "tvb",
+  "type": "reel",
+  "media": [
+   "queue/2026-12-23/reel-B.mp4"
+  ],
+  "publish_at": "2026-12-23T23:00:00Z",
+  "instagram": false,
+  "story": false,
+  "facebook": true,
+  "status": "pending",
+  "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
+  "caption": "Visa of the Day #36: Germany's spouse reunion visa, for spouses joining a partner who lives in Germany.\n\nThe condition: you usually have to prove basic German at level A1 before you arrive. There are exceptions, for example when your spouse holds an EU Blue Card (German missions abroad).\n\nSend this to someone planning to join their partner in Germany. Link in bio.\n\n#GermanySpouseVisa #FamilyReunion #MoveToGermany #A1German",
+  "fb_caption": "Visa of the Day #36: Germany's spouse reunion visa, for spouses joining a partner who lives in Germany.\n\nThe condition: you usually have to prove basic German at level A1 before you arrive. There are exceptions, for example when your spouse holds an EU Blue Card (German missions abroad).\n\nSend this to someone planning to join their partner in Germany. https://getvisablueprint.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#GermanySpouseVisa #FamilyReunion #MoveToGermany #A1German"
  }
 ]
