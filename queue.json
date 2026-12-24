@@ -4820,10 +4820,20 @@
   "instagram": true,
   "story": true,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Think Fulbright is only for Americans? About 4,000 foreign students get a Fulbright grant every year.\n\nThe Fulbright Foreign Student Program funds master's, PhD and research study in the US. You do not apply in the US: applications go through the Fulbright Commission or US Embassy in your home country, and each country sets its own dates (Fulbright, US Department of State).\n\nSend this to a friend who wants to study in the US. Link in bio.\n\n#Fulbright #StudyInUSA #Scholarships #GradSchool",
-  "fb_caption": "Think Fulbright is only for Americans? About 4,000 foreign students get a Fulbright grant every year.\n\nThe Fulbright Foreign Student Program funds master's, PhD and research study in the US. You do not apply in the US: applications go through the Fulbright Commission or US Embassy in your home country, and each country sets its own dates (Fulbright, US Department of State).\n\nSend this to a friend who wants to study in the US. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#Fulbright #StudyInUSA #Scholarships #GradSchool"
+  "fb_caption": "Think Fulbright is only for Americans? About 4,000 foreign students get a Fulbright grant every year.\n\nThe Fulbright Foreign Student Program funds master's, PhD and research study in the US. You do not apply in the US: applications go through the Fulbright Commission or US Embassy in your home country, and each country sets its own dates (Fulbright, US Department of State).\n\nSend this to a friend who wants to study in the US. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#Fulbright #StudyInUSA #Scholarships #GradSchool",
+  "done": [
+   "ig",
+   "story",
+   "fb"
+  ],
+  "media_id": "17983372773161165",
+  "permalink": "https://www.instagram.com/reel/DhVeiVppkqA/",
+  "story_id": "18129246562900661",
+  "fb_id": "1195421242926177",
+  "published_at": "2026-12-24T15:01:31.591006+00:00"
  },
  {
   "id": "2026-12-24-carousel",
