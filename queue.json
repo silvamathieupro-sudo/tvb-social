@@ -4892,7 +4892,7 @@
   "instagram": true,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "Government scholarships to apply for this winter, checked on 24 December 2026.\n\n1. Stipendium Hungaricum: deadline 15 January 2027, 2 pm CET\n2. Türkiye Bursları: official window 10 January to 20 February\n3. Chinese Government Scholarship: the 2027/28 call is out, apply on campuschina.org, deadlines set by each embassy or university\n4. Global Korea Scholarship: in 2026 the graduate embassy track ran 12 to 25 February\n\nSave this and set your reminders. Link in bio.\n\n#FullyFundedScholarships #StipendiumHungaricum #CSCScholarship #GKS",
   "fb_caption": "Government scholarships to apply for this winter, checked on 24 December 2026.\n\n1. Stipendium Hungaricum: deadline 15 January 2027, 2 pm CET\n2. Türkiye Bursları: official window 10 January to 20 February\n3. Chinese Government Scholarship: the 2027/28 call is out, apply on campuschina.org, deadlines set by each embassy or university\n4. Global Korea Scholarship: in 2026 the graduate embassy track ran 12 to 25 February\n\nSave this and set your reminders. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#FullyFundedScholarships #StipendiumHungaricum #CSCScholarship #GKS",
@@ -4903,7 +4903,15 @@
    "Item 3: Chinese Government Scholarship, 2027/28 call is out",
    "Item 4: Global Korea Scholarship, watch February",
    "Chinese Government Scholarship Kit, link in bio"
-  ]
+  ],
+  "done": [
+   "ig",
+   "fb"
+  ],
+  "media_id": "18123774845087896",
+  "permalink": "https://www.instagram.com/p/DhV6BVOjQg9/",
+  "fb_id": "1513418011847330_122121192393544487",
+  "published_at": "2026-12-24T19:01:14.576565+00:00"
  },
  {
   "id": "2026-12-24-paws-reel",
