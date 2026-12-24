@@ -4924,9 +4924,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Bringing your dog from the US to the UK? Do these 3 steps in this order.\n\n1. Microchip first: it must be done before the rabies vaccination.\n2. Rabies vaccine, then wait at least 21 days before travelling.\n3. Dogs need tapeworm treatment no less than 24 hours and no more than 5 days before arrival (GOV.UK).\n\nSave this before you book.\n\nhttps://clearedpaws.com/kits/usa-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToTheUK #DogsOfInstagram"
+  "fb_caption": "Bringing your dog from the US to the UK? Do these 3 steps in this order.\n\n1. Microchip first: it must be done before the rabies vaccination.\n2. Rabies vaccine, then wait at least 21 days before travelling.\n3. Dogs need tapeworm treatment no less than 24 hours and no more than 5 days before arrival (GOV.UK).\n\nSave this before you book.\n\nhttps://clearedpaws.com/kits/usa-to-uk?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#PetTravel #MovingToTheUK #DogsOfInstagram",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1167204249010751",
+  "published_at": "2026-12-24T21:01:13.569248+00:00"
  },
  {
   "id": "2026-12-24-reel-B",
