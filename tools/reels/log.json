@@ -316,7 +316,12 @@
   "news": "aucun changement officiel annoncé en moins de 48 h : réel B = Visa of the Day #37",
   "echanges": "aucun",
   "queue_commit": "8ed91ea",
-  "shorts": "en attente (09:45)",
+  "shorts": {
+   "visa-A": "https://youtube.com/shorts/jvSwT1GDwdg",
+   "visa-B": "https://youtube.com/shorts/T1126Y7uLjY",
+   "paws": "https://youtube.com/shorts/Xk9KN9S7jNQ",
+   "scholar": "https://youtube.com/shorts/uVxjQRHACTs"
+  },
   "pin": "en attente (11:30, paws)"
  }
 }
