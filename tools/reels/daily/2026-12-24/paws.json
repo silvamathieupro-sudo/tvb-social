@@ -1,0 +1,9 @@
+{"brand":"paws","out":"out/2026-12-24/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"USA to UK","text":"Bringing a dog to the UK: the 3 steps, in order","emph":["in","order"],"style":"bold",
+  "say":"Bringing your dog from the US to the UK? Three steps, in order."},
+ {"type":"point","title":"Ranked by when to do them","rows":[["1","Microchip, before the rabies shot"],["2","Rabies vaccine, then wait 21 days"],["3","Tapeworm: 1 to 5 days before arrival"]],
+  "reveal":["shot.","days.","arrival."],
+  "say":"One: microchip first, before the rabies shot. Two: vaccinate, then wait 21 days. Three: tapeworm treatment one to five days before arrival.",
+  "tts":"One: microchip first, before the rabies shot. Two: vaccinate, then wait twenty one days. Three: tapeworm treatment one to five days before arrival."},
+ {"type":"cta","kit":"USA to UK Kit","say":"USA to UK Kit at clearedpaws.com"}
+]}

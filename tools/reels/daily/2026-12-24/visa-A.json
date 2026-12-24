@@ -1,0 +1,9 @@
+{"brand":"visa","out":"out/2026-12-24/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Germany student visa","text":"The blocked account, in 3 lines","emph":["3","lines"],"style":"bold",
+  "say":"Studying in Germany? Your blocked account in three lines."},
+ {"type":"point","title":"Germany student blocked account","rows":[["1","Pay in €11,904 for the year"],["2","Withdraw €992 a month"],["3","Open it before you apply"]],
+  "reveal":["year.","month.","visa."],
+  "say":"One: pay in 11,904 euros for the year. Two: you can withdraw 992 euros a month. Three: open it before you apply for the visa.",
+  "tts":"One: pay in eleven thousand nine hundred and four euros for the year. Two: you can withdraw nine hundred and ninety two euros a month. Three: open it before you apply for the visa."},
+ {"type":"cta","kit":"Germany Student Visa Kit","say":"Student Visa Kit at getvisablueprint.com"}
+]}

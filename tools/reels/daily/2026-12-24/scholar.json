@@ -1,0 +1,8 @@
+{"brand":"scholar","out":"out/2026-12-24/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Fulbright","text":"Think Fulbright is only for Americans?","emph":["only"],
+  "say":"Think Fulbright is only for Americans? Think again."},
+ {"type":"myth","myth":"Fulbright is only for American students","fact":"About 4,000 foreign students get a Fulbright grant to study in the US each year","label":"FACT","reveal":"Fact:",
+  "say":"Myth: it is only for Americans. Fact: about 4,000 foreign students get one each year. You apply through the Fulbright office in your country.",
+  "tts":"Myth: it is only for Americans. Fact: about four thousand foreign students get one each year. You apply through the Fulbright office in your country."},
+ {"type":"cta","kit":"Fulbright Foreign Student Kit","say":"The Fulbright Kit is at scholardossier.com"}
+]}

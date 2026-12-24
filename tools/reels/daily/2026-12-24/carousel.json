@@ -1,0 +1,10 @@
+{"brand":"visa","out_dir":"out/2026-12-24","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"Spain residence for family of a Spanish citizen: the documents","emph":["Spanish","citizen"],"sub":"From Spain's official information sheet 18 (April 2026). Swipe and save."},
+ {"type":"item","n":1,"title":"Your passport","fact":"Full copy","body":"A complete copy of your valid passport or travel document."},
+ {"type":"item","n":2,"title":"Criminal record","fact":"Last 5 years","body":"A police certificate covering the previous five years. Not needed if you apply from inside Spain."},
+ {"type":"item","n":3,"title":"Proof of the family link","fact":"Marriage, partnership, birth","body":"Documents proving your relationship with the Spanish citizen. Stable partners also prove the relationship and time living together."},
+ {"type":"item","n":4,"title":"From your Spanish family member","fact":"DNI or passport","body":"A copy of their DNI or passport. Spouses and partners: their signed declaration that they do not live with another spouse or partner in Spain."},
+ {"type":"item","n":5,"title":"Translations","fact":"Sworn + Apostille","body":"Foreign documents translated by a sworn translator and legalised or apostilled."},
+ {"type":"item","n":6,"title":"Cost and timing","fact":"Free, 2 months","body":"The procedure is free. The office has two months to decide, and the permit lasts five years."},
+ {"type":"cta","kit":"Spain Family of Spanish Citizen Kit","rows":[],"line":"Link in bio"}
+]}
