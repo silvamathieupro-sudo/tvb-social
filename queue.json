@@ -5058,9 +5058,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Flying your dog or cat from the US to the EU? The EU animal health certificate must be issued by an official vet no more than 10 days before your pet arrives.\n\nPlan the vet visit backwards from your arrival date, after the rabies vaccine has had its 21 days. Source: European Commission, Your Europe.\n\nThe USA to EU Kit: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #dogtravel #movingabroadwithpets"
+  "fb_caption": "Flying your dog or cat from the US to the EU? The EU animal health certificate must be issued by an official vet no more than 10 days before your pet arrives.\n\nPlan the vet visit backwards from your arrival date, after the rabies vaccine has had its 21 days. Source: European Commission, Your Europe.\n\nThe USA to EU Kit: https://clearedpaws.com/kits/usa-to-eu?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #dogtravel #movingabroadwithpets",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "4949657305255813",
+  "published_at": "2026-12-25T21:01:16.012586+00:00"
  },
  {
   "id": "2026-12-25-reel-B",
