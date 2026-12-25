@@ -1,0 +1,9 @@
+{"brand":"scholar","out":"out/2026-12-25/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Knight-Hennessy Scholars","text":"Stanford's Knight-Hennessy, counted down","emph":["counted","down"],"style":"bold",
+  "say":"Stanford's Knight-Hennessy Scholars, counted down."},
+ {"type":"timeline","title":"The 2026 cohort","items":[["87","new scholars"],["31","countries"],["7","Stanford schools"],["3","years of funding"]],
+  "reveal":["scholars.","countries.","schools.","funding."],
+  "say":"87 new scholars. 31 countries. Seven Stanford schools. And up to three years of funding.",
+  "tts":"Eighty seven new scholars. Thirty one countries. Seven Stanford schools. And up to three years of funding."},
+ {"type":"cta","kit":"Knight-Hennessy Scholars Kit","say":"The Knight-Hennessy Kit is at scholardossier.com"}
+]}

@@ -1,0 +1,33 @@
+{
+ "brand": "paws",
+ "out": "out/2026-12-25/paws-reel.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "USA to the EU",
+   "text": "Quiz: the EU pet certificate deadline",
+   "emph": [
+    "deadline"
+   ],
+   "say": "Flying your pet from the US to the EU? Quick quiz on the health certificate."
+  },
+  {
+   "type": "quiz",
+   "question": "Issued by an official vet, it must be used for entry within...",
+   "options": [
+    "10 days",
+    "30 days",
+    "4 months"
+   ],
+   "answer": 0,
+   "reveal": "Ten",
+   "say": "Ten days, thirty days, or four months? Ten days. Your pet must arrive within 10 days of issue.",
+   "tts": "Ten days, thirty days, or four months? Ten days. Your pet must arrive within ten days of issue."
+  },
+  {
+   "type": "cta",
+   "kit": "USA to EU Kit",
+   "say": "USA to EU Kit at clearedpaws.com"
+  }
+ ]
+}

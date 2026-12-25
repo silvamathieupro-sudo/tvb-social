@@ -1,0 +1,12 @@
+{"brand":"visa","out":"out/2026-12-25/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Ireland Join Family visa","text":"The 30-day mistake that sinks Join Family visas","emph":["30-day"],
+  "say":"Applying to join family in Ireland? Do not make the 30-day mistake.",
+  "tts":"Applying to join family in Ireland? Do not make the thirty day mistake."},
+ {"type":"compare","title":"After the online form","vs":"vs",
+  "bad":["Mistake","Fill in the form, then wait"],
+  "good":["Right","Send documents and fee to the right office within 30 days"],
+  "reveal":"Right:",
+  "say":"Mistake: filling in the online form and waiting. Right: send your passport, documents and fee to the correct office within 30 days.",
+  "tts":"Mistake: filling in the online form and waiting. Right: send your passport, documents and fee to the correct office within thirty days."},
+ {"type":"cta","kit":"Ireland Join Family Visa Kit","say":"Join Family Visa Kit at getvisablueprint.com"}
+]}

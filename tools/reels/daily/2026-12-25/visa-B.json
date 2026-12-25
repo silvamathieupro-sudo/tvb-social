@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-25/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #38","text":"Irish citizenship by naturalisation","emph":["naturalisation"],
+  "say":"Visa of the day: Irish citizenship by naturalisation."},
+ {"type":"stat","eyebrow":"For long-term residents","value":"1,826","label":"days of residence in 9 years, the last year continuous",
+  "say":"For adults living in Ireland. You need 1,826 days of reckonable residence in the last nine years, including one continuous year.",
+  "tts":"For adults living in Ireland. You need one thousand eight hundred and twenty six days of reckonable residence in the last nine years, including one continuous year."},
+ {"type":"cta","kit":"Ireland Naturalisation Kit","say":"Naturalisation Kit at getvisablueprint.com"}
+]}

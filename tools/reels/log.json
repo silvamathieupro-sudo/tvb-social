@@ -323,5 +323,21 @@
    "scholar": "https://youtube.com/shorts/uVxjQRHACTs"
   },
   "pin": "892909063661143510 (paws USA to UK, Pet Health Certificates & Passports, lien kits/usa-to-uk + UTM vérifié)"
+ },
+ "2026-12-25": {
+  "reels": {
+   "visa-A": "Ireland Join Family: 30 jours pour envoyer documents et frais (irishimmigration.ie)",
+   "visa-B": "Visa of the Day #38: naturalisation Irlande, 1825/1826 jours sur 9 ans dont 1 an continu, 175 € + 950 €",
+   "paws": "USA vers UE: certificat sanitaire UE délivré au plus 10 jours avant l arrivée (europa.eu)",
+   "scholar": "Knight-Hennessy: 87 lauréats 2026, 31 pays, 7 écoles, 3 ans (news.stanford.edu)"
+  },
+  "carousel": "Spain student visa checklist (consulats exteriores.gob.es)",
+  "news": "aucun changement officiel < 48 h sur les sujets du jour",
+  "queue_commit": "3275b51",
+  "triggers": {
+   "next_run": "trig_01Mr5Br87g8SqxD4pX3FVdNP",
+   "shorts": "trig_01ApLuR5KEhrWFVPWxthCsmU",
+   "pinterest": "trig_01LvWSPisL7JLbmQ1YnJsb1R"
+  }
  }
 }

@@ -1,0 +1,10 @@
+{"brand":"visa","out_dir":"out/2026-12-25","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"Spain student visa: what the consulate asks for","emph":["student","visa"],"sub":"From Spanish consulate requirement lists. Swipe and save."},
+ {"type":"item","n":1,"title":"Form and passport","fact":"Valid for your studies","body":"The national visa application form and a passport valid for the whole period of study."},
+ {"type":"item","n":2,"title":"Your admission","fact":"Full-time course","body":"Admission to a full-time programme at an authorised school, university or training centre."},
+ {"type":"item","n":3,"title":"Means of support","fact":"100% IPREM a month","body":"Funds equal to 100% of Spain's IPREM index for each month, unless your housing is already paid for the whole stay."},
+ {"type":"item","n":4,"title":"Health insurance","fact":"No co-pay, no limit","body":"Medical insurance from an insurer authorised in Spain, with no waiting periods, no co-payment and no coverage limit."},
+ {"type":"item","n":5,"title":"Over 180 days?","fact":"Medical + police","body":"A medical certificate and a criminal record certificate for the countries where you lived in the last five years."},
+ {"type":"item","n":6,"title":"Translations","fact":"Sworn + Apostille","body":"Foreign documents legalised or apostilled, with an official Spanish translation where needed."},
+ {"type":"cta","kit":"Spain Student Visa Kit","rows":[],"line":"Link in bio"}
+]}
