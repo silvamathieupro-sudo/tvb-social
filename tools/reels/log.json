@@ -347,5 +347,21 @@
    "note": "Brave injoignable a 09:45, publies vers 11:40 quand Brave est revenu"
   },
   "pin": "892909063661170801"
+ },
+ "2026-12-26": {
+  "reels": {
+   "visa-A": "Ireland Stamp 0: revenu individuel 50 000 € par an + somme forfaitaire (irishimmigration.ie)",
+   "visa-B": "Visa of the Day #39: visa étudiant Irlande, 10 000 € disponibles pour un cursus de plus de 8 mois (irishimmigration.ie)",
+   "paws": "UK vers Australie: quarantaine minimum 10 jours avec contrôle d identité avant le test RNAT (agriculture.gov.au)",
+   "scholar": "Erasmus Mundus: 1 400 € par mois jusqu a 24 mois, 2 pays minimum (erasmus-plus.ec.europa.eu)"
+  },
+  "carousel": "UK fiancé visa checklist (gov.uk)",
+  "news": "aucun changement officiel < 48 h",
+  "queue_commit": "0b54510",
+  "triggers": {
+   "next_run": "trig_01CfvfgxKCUErD5oSwV6hjvM",
+   "shorts": "trig_01Vk6d6tvyfZZEX6fsEG1DDn",
+   "pinterest": "trig_01SZ3NMuWMhyRL3C5rJaVnr2"
+  }
  }
 }

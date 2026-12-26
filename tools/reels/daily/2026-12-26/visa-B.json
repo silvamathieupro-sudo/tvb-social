@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-26/reel-B.mp4","scenes":[
+ {"type":"hook","eyebrow":"Visa of the Day #39","text":"Ireland study visa","emph":["study"],
+  "say":"Visa of the day: the Ireland study visa."},
+ {"type":"stat","eyebrow":"For non-EU students, courses over 8 months","value":"€10,000","label":"immediate access, on top of course fees",
+  "say":"For non-EU students on courses over eight months. You must show immediate access to 10,000 euros, on top of your fees.",
+  "tts":"For non-EU students on courses over eight months. You must show immediate access to ten thousand euros, on top of your fees."},
+ {"type":"cta","kit":"Ireland Study Visa Kit","say":"Study Visa Kit at getvisablueprint.com"}
+]}

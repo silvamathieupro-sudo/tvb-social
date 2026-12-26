@@ -1,0 +1,8 @@
+{"brand":"visa","out":"out/2026-12-26/reel-A.mp4","scenes":[
+ {"type":"hook","eyebrow":"Ireland Stamp 0","text":"The income you need to retire to Ireland","emph":["retire"],
+  "say":"Want to retire to Ireland on Stamp 0? Here is the number."},
+ {"type":"stat","eyebrow":"Per person, every year","value":"€50,000","label":"individual income, plus a lump sum for major expenses",
+  "say":"50,000 euros of income a year, per person. Plus a lump sum for big expenses, for example the price of a home.",
+  "tts":"Fifty thousand euros of income a year, per person. Plus a lump sum for big expenses, for example the price of a home."},
+ {"type":"cta","kit":"Ireland Stamp 0 Kit","say":"Stamp 0 Kit at getvisablueprint.com"}
+]}

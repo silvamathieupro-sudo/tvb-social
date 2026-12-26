@@ -1,0 +1,8 @@
+{"brand":"scholar","out":"out/2026-12-26/scholar-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"Erasmus Mundus","text":"What an Erasmus Mundus scholarship pays","emph":["pays"],
+  "say":"What does an Erasmus Mundus scholarship actually pay?"},
+ {"type":"point","title":"The EU scholarship","rows":[["1","€1,400 a month, up to 24 months"],["2","Participation costs covered"],["3","Study in at least 2 countries"]],"reveal":["month,","covered.","countries."],
+  "say":"1,400 euros a month, for up to 24 months. Participation costs covered. And you study in at least two countries.",
+  "tts":"Fourteen hundred euros a month, for up to twenty four months. Participation costs covered. And you study in at least two countries."},
+ {"type":"cta","kit":"Erasmus Mundus Kit","say":"The Erasmus Mundus Kit is at scholardossier.com"}
+]}

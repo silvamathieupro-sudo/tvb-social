@@ -1,0 +1,8 @@
+{"brand":"paws","out":"out/2026-12-26/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"UK to Australia","text":"Moving your pet to Australia? One myth to drop","emph":["myth"],
+  "say":"Moving your dog or cat from the UK to Australia? Drop this myth."},
+ {"type":"myth","myth":"UK pets always do 30 days of quarantine","fact":"With an ID check before the rabies blood test: minimum 10 days","label":"Mickleham, Victoria","reveal":"Fact:",
+  "say":"Myth: UK pets always do 30 days. Fact: with an identity check before the rabies blood test, the minimum is 10 days.",
+  "tts":"Myth: UK pets always do thirty days. Fact: with an identity check before the rabies blood test, the minimum is ten days."},
+ {"type":"cta","kit":"UK to Australia Kit","say":"UK to Australia Kit at clearedpaws.com"}
+]}
