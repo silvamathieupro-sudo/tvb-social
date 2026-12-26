@@ -5190,9 +5190,14 @@
   "instagram": false,
   "story": false,
   "facebook": true,
-  "status": "pending",
+  "status": "published",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
-  "fb_caption": "Moving your dog or cat from the UK to Australia? The 30-day quarantine is no longer the rule.\n\nWith an identity check before the rabies blood test, UK pets are eligible for a minimum 10-day quarantine at Mickleham. The 180-day wait after the test still applies. Source: Australian Department of Agriculture.\n\nThe UK to Australia Kit: https://clearedpaws.com/kits/uk-to-australia?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #dogsofaustralia #movingabroadwithpets"
+  "fb_caption": "Moving your dog or cat from the UK to Australia? The 30-day quarantine is no longer the rule.\n\nWith an identity check before the rabies blood test, UK pets are eligible for a minimum 10-day quarantine at Mickleham. The 180-day wait after the test still applies. Source: Australian Department of Agriculture.\n\nThe UK to Australia Kit: https://clearedpaws.com/kits/uk-to-australia?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#pettravel #dogsofaustralia #movingabroadwithpets",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "2234697047465930",
+  "published_at": "2026-12-26T21:01:15.535081+00:00"
  },
  {
   "id": "2026-12-26-reel-B",
