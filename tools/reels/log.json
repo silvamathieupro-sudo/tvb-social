@@ -346,7 +346,8 @@
    "scholar": "qeuucA5nhJ0",
    "note": "Brave injoignable a 09:45, publies vers 11:40 quand Brave est revenu"
   },
-  "pin": "892909063661170801"
+  "pin": "892909063661170801",
+  "pin_fix": "lien corrigé le 26/12 en utm_campaign=video_pin (statistiques d engagement de l épingle remises à zéro, 4 impressions)"
  },
  "2026-12-26": {
   "reels": {
@@ -368,6 +369,7 @@
    "visa-B": "s06WbzXTU30",
    "paws": "B-m-OIDVb1E",
    "scholar": "bFQ7i5zUqs8"
-  }
+  },
+  "pin": "892909063661200426"
  }
 }
