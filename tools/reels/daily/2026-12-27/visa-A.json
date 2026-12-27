@@ -1,0 +1,47 @@
+{
+ "brand": "visa",
+ "out": "out/2026-12-27/reel-A.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "Ireland visit visa",
+   "text": "Ireland visit visa: the 3 numbers that matter",
+   "emph": [
+    "3",
+    "numbers"
+   ],
+   "style": "bold",
+   "say": "Visiting Ireland and need a visa? Here are the three numbers that matter most."
+  },
+  {
+   "type": "point",
+   "title": "Ranked",
+   "rows": [
+    [
+     "1",
+     "Up to 90 days per visit"
+    ],
+    [
+     "2",
+     "€60 single entry, €100 multiple"
+    ],
+    [
+     "3",
+     "Apply about 3 months ahead"
+    ]
+   ],
+   "reveal": [
+    "days.",
+    "multiple.",
+    "ahead."
+   ],
+   "say": "Up to 90 days. 60 euros single entry, 100 multiple. And apply about three months ahead.",
+   "tts": "Up to ninety days. Sixty euros single entry, one hundred multiple. And apply about three months ahead."
+  },
+  {
+   "type": "cta",
+   "kit": "Ireland Visit Visa Kit",
+   "say": "Visit Visa Kit at getvisablueprint.com"
+  }
+ ]
+}

@@ -371,5 +371,21 @@
    "scholar": "bFQ7i5zUqs8"
   },
   "pin": "892909063661200426"
+ },
+ "2026-12-27": {
+  "reels": {
+   "visa-A": "Ireland visit visa: 90 jours, 60 € / 100 €, demande 3 mois avant (irishimmigration.ie)",
+   "visa-B": "Visa of the Day #40: Italie nomade numérique, revenu d environ 28 000 € (esteri.it)",
+   "paws": "UK vers Nouvelle-Zélande: puce, vaccin et titrage, permis MPI, quarantaine 10 jours minimum (mpi.govt.nz)",
+   "scholar": "DAAD EPOS: candidature envoyée au cursus, pas au DAAD, 3 cursus max (daad.de)"
+  },
+  "carousel": "UK FLR(M) checklist (gov.uk)",
+  "news": "aucun changement officiel < 48 h",
+  "pinterest": "dimanche, pas d épingle",
+  "queue_commit": "d3d22e2",
+  "triggers": {
+   "next_run": "trig_01KtVfrgKZXeP8AEyvgV4He9",
+   "shorts": "trig_01G3GHxS3Y3TazoZJq7FLtXV"
+  }
  }
 }

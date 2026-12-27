@@ -1,0 +1,36 @@
+{
+ "brand": "scholar",
+ "out": "out/2026-12-27/scholar-reel.mp4",
+ "scenes": [
+  {
+   "type": "hook",
+   "eyebrow": "DAAD EPOS",
+   "text": "The DAAD EPOS mistake to avoid",
+   "emph": [
+    "mistake"
+   ],
+   "say": "Applying for a DAAD EPOS scholarship? Avoid this mistake."
+  },
+  {
+   "type": "compare",
+   "title": "Where to send it",
+   "vs": "vs",
+   "bad": [
+    "Mistake",
+    "Send it to the DAAD"
+   ],
+   "good": [
+    "Right",
+    "Send it to the course itself"
+   ],
+   "reveal": "Right:",
+   "say": "Mistake: sending it to the DAAD, which will not forward it. Right: send it directly to each course, up to three.",
+   "tts": "Mistake: sending it to the D A A D, which will not forward it. Right: send it directly to each course, up to three."
+  },
+  {
+   "type": "cta",
+   "kit": "DAAD EPOS Kit",
+   "say": "The DAAD EPOS Kit is at scholardossier.com"
+  }
+ ]
+}

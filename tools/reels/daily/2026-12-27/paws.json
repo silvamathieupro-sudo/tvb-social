@@ -1,0 +1,8 @@
+{"brand":"paws","out":"out/2026-12-27/paws-reel.mp4","scenes":[
+ {"type":"hook","eyebrow":"UK to New Zealand","text":"UK to New Zealand with your pet: the countdown","emph":["countdown"],"style":"bold",
+  "say":"Taking your dog or cat from the UK to New Zealand? Here is the countdown."},
+ {"type":"timeline","title":"In this order","items":[["4","Microchip first"],["3","Rabies vaccine and titre test"],["2","Import permit from MPI"],["1","10 days of quarantine"]],"reveal":["first.","test.","MPI.","quarantine."],
+  "say":"Microchip first. Then the rabies vaccine and titre test. Then the import permit from MPI. Then at least 10 days of quarantine.",
+  "tts":"Microchip first. Then the rabies vaccine and titre test. Then the import permit from M P I. Then at least ten days of quarantine."},
+ {"type":"cta","kit":"UK to New Zealand Kit","say":"UK to New Zealand Kit at clearedpaws.com"}
+]}

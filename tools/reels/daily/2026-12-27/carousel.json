@@ -1,0 +1,9 @@
+{"brand":"visa","out_dir":"out/2026-12-27","prefix":"carousel","slides":[
+ {"type":"cover","eyebrow":"The checklist","title":"UK partner visa extension: what to prove","emph":["extension"],"sub":"FLR(M), from GOV.UK family visa rules. Swipe and save."},
+ {"type":"item","n":1,"title":"Apply in time","fact":"From inside the UK","body":"You apply online from inside the UK, before your current permission runs out."},
+ {"type":"item","n":2,"title":"Income","fact":"£29,000 a year","body":"A combined income of at least £29,000, or £18,600 if you first applied before 11 April 2024."},
+ {"type":"item","n":3,"title":"English","fact":"Level A2","body":"The extension needs English at level A2 in speaking and listening, one step above the first visa."},
+ {"type":"item","n":4,"title":"Your relationship","fact":"Still genuine","body":"Evidence that you still live together, such as joint bills, tenancy or post at the same address."},
+ {"type":"item","n":5,"title":"What you get","fact":"30 more months","body":"The extension is usually granted for 2 years and 6 months, the next step towards settlement."},
+ {"type":"cta","kit":"UK Partner Extension FLR(M) Kit","rows":[],"line":"Link in bio"}
+]}
