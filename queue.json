@@ -5260,7 +5260,16 @@
   "status": "pending",
   "note": "Rythme normal depuis le 02/12 (fin de la reprise).",
   "caption": "DAAD EPOS scholarship: the mistake that wastes your application. Do not send it to the DAAD.\n\nThe DAAD does not forward applications. You send your full application directly to each EPOS course you choose, up to three. Source: DAAD EPOS FAQ.\n\nSave this for your EPOS application. Link in bio.\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarships",
-  "fb_caption": "DAAD EPOS scholarship: the mistake that wastes your application. Do not send it to the DAAD.\n\nThe DAAD does not forward applications. You send your full application directly to each EPOS course you choose, up to three. Source: DAAD EPOS FAQ.\n\nSave this for your EPOS application. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarships"
+  "fb_caption": "DAAD EPOS scholarship: the mistake that wastes your application. Do not send it to the DAAD.\n\nThe DAAD does not forward applications. You send your full application directly to each EPOS course you choose, up to three. Source: DAAD EPOS FAQ.\n\nSave this for your EPOS application. https://scholardossier.com/?utm_source=facebook&utm_medium=social&utm_campaign=page_post\n\n#daad #daadscholarship #studyingermany #fullyfundedscholarships",
+  "done": [
+   "fb"
+  ],
+  "fb_id": "1712480037335468",
+  "errors": {
+   "ig": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"A4W4TEjv16SDwf6fLdf",
+   "story": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"Ay4-998hQ8ICqJtFJF5"
+  },
+  "attempts": 1
  },
  {
   "id": "2026-12-27-carousel",
