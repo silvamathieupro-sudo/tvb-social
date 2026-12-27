@@ -5266,10 +5266,10 @@
   ],
   "fb_id": "1712480037335468",
   "errors": {
-   "ig": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"A4W4TEjv16SDwf6fLdf",
-   "story": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"Ay4-998hQ8ICqJtFJF5"
+   "ig": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"AFVUCVe0GT9Rn6XnG6O",
+   "story": "POST 17841467311335357/media -> 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841467311335357' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethodException\",\"error_subcode\":33,\"fbtrace_id\":\"A0Z0tOtKDuOFYehGHST"
   },
-  "attempts": 1
+  "attempts": 2
  },
  {
   "id": "2026-12-27-carousel",
